@@ -1630,12 +1630,7 @@
     "providers": []
   },
   "11796": {
-    "providers": [
-      "Belas Artes à La Carte"
-    ],
-    "urls": {
-      "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/"
-    }
+    "providers": []
   },
   "1182861": {
     "providers": []
@@ -1819,14 +1814,12 @@
     "providers": [
       "Amazon Prime Video",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Netflix"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d5-bc3f-73a3-e41f-a82b4ff83e67",
       "HBO Max": "https://play.hbomax.com/show/fb9f961f-6302-4776-91d7-f1b7a69fb61d",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d5-bc3f-73a3-e41f-a82b4ff83e67",
-      "Netflix": "https://www.netflix.com/title/60004480"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d5-bc3f-73a3-e41f-a82b4ff83e67"
     }
   },
   "1202033": {
@@ -2598,7 +2591,7 @@
     "urls": {
       "Oldflix": "https://www.oldflix.com.br/title/play/60d3dd6c12129a45e25797ca",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bdbc85c6-436f-4d27-a540-180787105c70",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7a403381-8cc6-4155-a589-f01fab5245f2"
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d4ba28bb-caaa-50ec-0e1c-3ead25e8b2e9"
     }
   },
   "1368314": {
@@ -2802,9 +2795,6 @@
     }
   },
   "1400731": {
-    "providers": []
-  },
-  "1400756": {
     "providers": []
   },
   "1400794": {
@@ -3412,6 +3402,14 @@
     ],
     "urls": {
       "Disney Plus": "https://www.disneyplus.com/browse/entity-d4b87168-7d0b-49bc-b138-457ab7723feb"
+    }
+  },
+  "15080": {
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/80092922"
     }
   },
   "15121": {
@@ -7876,7 +7874,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ESES",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     }
   },
@@ -8028,7 +8026,7 @@
     ],
     "urls": {
       "Cultpix": "https://www.cultpix.com/movie/triumph-des-willens/250",
-      "Looke": "https://www.looke.com.br/detalhes/380499",
+      "Looke": "https://www.looke.com.br/detalhes/126863",
       "NetMovies": "https://www.netmovies.com.br/filmes/126863"
     }
   },
@@ -9777,7 +9775,12 @@
     "providers": []
   },
   "528115": {
-    "providers": []
+    "providers": [
+      "Filmzie"
+    ],
+    "urls": {
+      "Filmzie": "https://filmzie.com/content/wall"
+    }
   },
   "529203": {
     "providers": [
@@ -11919,7 +11922,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEQ523",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GX9UQGJ4Z",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7501adcf-3dff-4a06-95e0-f16b73b52406"
     }
   },
@@ -13738,7 +13741,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GJWU29988",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UD22PN",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
