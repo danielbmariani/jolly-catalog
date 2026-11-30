@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -9,7 +9,7 @@
       "url": "https://www.rogerebert.com/reviews/minotaur-film-review-2026"
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -17,7 +17,7 @@
       "url": "https://www.rogerebert.com/reviews/elsinore-andrew-scott-olivia-colman-film-review-2026"
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -7837,6 +7837,41 @@
       "offers": [
         {
           "audio": [
+            "cs",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "hi",
+            "hu",
+            "it",
+            "ja",
+            "pl",
+            "pt",
+            "th",
+            "tr",
+            "uk"
+          ],
+          "audio_pt": true,
+          "channel": null,
+          "host": null,
+          "kind": "rent",
+          "links": {
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.56bf57bc-6f3b-4cec-9d30-6ab7b71f977b",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.56bf57bc-6f3b-4cec-9d30-6ab7b71f977b&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.56bf57bc-6f3b-4cec-9d30-6ab7b71f977b&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.56bf57bc-6f3b-4cec-9d30-6ab7b71f977b"
+          },
+          "price": "9,90 R$",
+          "provider": "Amazon Video",
+          "quality": "SD",
+          "state": "trusted",
+          "sub_pt": true,
+          "tech": "amazon",
+          "until": "2026-12-02"
+        },
+        {
+          "audio": [
             "en",
             "pt"
           ],
@@ -7908,7 +7943,7 @@
             "tvos": "https://tv.apple.com/br/movie/dia-d/umc.cmc.1i56xrk36gdembwgd2qfll4qi?playableId=tvs.sbd.9001%3A1896826363",
             "web": "https://tv.apple.com/br/movie/dia-d/umc.cmc.1i56xrk36gdembwgd2qfll4qi?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1896826363"
           },
-          "price": "29,90 R$",
+          "price": "49,90 R$",
           "provider": "Apple TV Store",
           "quality": "_4K",
           "state": "trusted",
@@ -9304,7 +9339,7 @@
             "tvos": "https://tv.apple.com/br/movie/bob-esponja-em-busca-da-calca-quadrada/umc.cmc.1hhuyv8kcrbhhw877t5lawd0w?playableId=tvs.sbd.9001%3A1854387800",
             "web": "https://tv.apple.com/br/movie/bob-esponja-em-busca-da-calca-quadrada/umc.cmc.1hhuyv8kcrbhhw877t5lawd0w?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1854387800"
           },
-          "price": "24,90 R$",
+          "price": "37,90 R$",
           "provider": "Apple TV Store",
           "quality": "_4K",
           "state": "trusted",
@@ -9680,6 +9715,78 @@
     ],
     "title": "Lanterns",
     "tmdb_id": 95350,
+    "watch": {
+      "offers": [
+        {
+          "audio": [
+            "en",
+            "es",
+            "fr",
+            "pt"
+          ],
+          "audio_pt": true,
+          "channel": null,
+          "host": null,
+          "kind": "included",
+          "links": {
+            "android": "https://play.hbomax.com/video/watch/bb988e99-2948-4cfe-b9e0-3d41f95380bf",
+            "androidtv": "intent://play.hbomax.com/video/watch/bb988e99-2948-4cfe-b9e0-3d41f95380bf?utm_source=universal_search#Intent;launchFlags=0x00800000;scheme=https;end",
+            "tvos": "https://play.hbomax.com/video/watch/bb988e99-2948-4cfe-b9e0-3d41f95380bf?utm_source=universal_search",
+            "web": "https://play.hbomax.com/video/watch/bb988e99-2948-4cfe-b9e0-3d41f95380bf"
+          },
+          "price": null,
+          "provider": "HBO Max",
+          "quality": "_4K",
+          "state": "verified",
+          "sub_pt": true,
+          "tech": "max",
+          "until": null
+        },
+        {
+          "audio": [
+            "cs",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "hu",
+            "it",
+            "pl",
+            "pt",
+            "ru",
+            "sk",
+            "th",
+            "tr",
+            "uk"
+          ],
+          "audio_pt": true,
+          "channel": "HBO Max",
+          "host": "Prime Video",
+          "kind": "channel",
+          "links": {
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.38bce32c-8377-4467-b4bf-0545d2aa759c",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.38bce32c-8377-4467-b4bf-0545d2aa759c&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.38bce32c-8377-4467-b4bf-0545d2aa759c&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.38bce32c-8377-4467-b4bf-0545d2aa759c"
+          },
+          "price": null,
+          "provider": "HBO Max Amazon Channel",
+          "quality": "_4K",
+          "state": "verified",
+          "sub_pt": true,
+          "tech": "amazonhbomax",
+          "until": null
+        }
+      ],
+      "providers": [
+        "HBO Max",
+        "HBO Max Amazon Channel"
+      ],
+      "urls": {
+        "HBO Max": "https://play.hbomax.com/video/watch/bb988e99-2948-4cfe-b9e0-3d41f95380bf",
+        "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.38bce32c-8377-4467-b4bf-0545d2aa759c"
+      }
+    },
     "year": 2026
   },
   "tt26598805": {
@@ -13735,7 +13842,7 @@
     "poster": "/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
     "recs": [
       {
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/josephine-netflix-animated-film-review-2026"
@@ -19696,7 +19803,7 @@
     "poster": "/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
     "recs": [
       {
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/minotaur-film-review-2026"
@@ -19944,7 +20051,7 @@
     "poster": "/mTd1B0Nq4vwMRilsf7eGNpdGIrv.jpg",
     "recs": [
       {
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/elsinore-andrew-scott-olivia-colman-film-review-2026"

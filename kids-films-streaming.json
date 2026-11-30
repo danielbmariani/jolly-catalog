@@ -114,15 +114,18 @@
   "101299": {
     "providers": [
       "Lionsgate+ Amazon Channel",
-      "Sony One Amazon Channel"
+      "Sony One Amazon Channel",
+      "Universal+ Amazon Channel"
     ],
     "urls": {
       "Lionsgate+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2f5a750f-526c-44d2-8884-ae484b3e9dec",
-      "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2f5a750f-526c-44d2-8884-ae484b3e9dec"
+      "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2f5a750f-526c-44d2-8884-ae484b3e9dec",
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92b77f80-8815-8995-6dbd-f8feb023c67a"
     },
     "verified": [
       "Lionsgate+ Amazon Channel",
-      "Sony One Amazon Channel"
+      "Sony One Amazon Channel",
+      "Universal+ Amazon Channel"
     ]
   },
   "10144": {
@@ -382,7 +385,7 @@
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/b22d075e-d037-4c61-9b03-2e406f293b0e",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.72e041dc-573e-4d1d-87a0-c79ddb7004bd"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bdb5d3fc-a0e1-4fa1-8216-36702e47efa2"
     },
     "verified": [
       "HBO Max",
@@ -1285,7 +1288,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     },
     "verified": [
@@ -2072,7 +2075,6 @@
     },
     "verified": [
       "Amazon Prime Video",
-      "MUBI",
       "MUBI Amazon Channel"
     ]
   },
@@ -2986,7 +2988,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ESES",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ITIT",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     },
     "verified": [
@@ -3422,15 +3424,12 @@
   },
   "44896": {
     "providers": [
-      "Netflix",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Netflix": "https://www.netflix.com/title/70137742",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4780c5ee-4e16-44af-a4d3-9dd0283e7b0d"
     },
     "verified": [
-      "Netflix",
       "Universal+ Amazon Channel"
     ]
   },
@@ -5687,7 +5686,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UD22PN",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZXXWP",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"

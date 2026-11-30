@@ -708,7 +708,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GK9U353V4",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZ7D00",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd4b5aab-b901-4620-abc7-a476190a00ef"
     },
     "verified": [
@@ -1336,7 +1336,15 @@
     ]
   },
   "tt12190580": {
-    "providers": []
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/80201728"
+    },
+    "verified": [
+      "Netflix"
+    ]
   },
   "tt1220617": {
     "providers": []
@@ -1636,7 +1644,7 @@
       "Paramount Plus Premium": "https://www.paramountplus.com/shows/rupauls-drag-race/video/moYKZo8bTgcdGPuwfRJM9x9_824Hpa47/rupaul-s-drag-race-drag-on-a-dime?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f162756e-ffa3-4b33-9043-f5a75474bf05",
       "Pluto TV": "https://pluto.tv/on-demand/series/rupauls-drag-race-br/season/1/episode/drag-de-um-centavo-2008-1-1",
-      "WOW Presents Plus": "https://www.wowpresentsplus.com/rupaul-s-drag-race-2"
+      "WOW Presents Plus": "https://www.wowpresentsplus.com/rupaul-s-drag-race-lip-syncs"
     },
     "verified": [
       "Paramount Plus Apple TV channel",
@@ -3033,7 +3041,7 @@
       "The Great Courses Signature Collection Amazon Channel"
     ],
     "urls": {
-      "The Great Courses Signature Collection Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a5a3a6e5-a2e9-4fc4-a9bb-fb8f3ed32440"
+      "The Great Courses Signature Collection Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ab92ba3-f8e5-1486-5e6d-cfe1b2c45d88"
     },
     "verified": [
       "The Great Courses Signature Collection Amazon Channel"
@@ -3708,7 +3716,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GG1UXW8P5",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G0DUMG7EX",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
