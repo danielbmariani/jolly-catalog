@@ -708,7 +708,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZ7D00",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GY79X321R",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd4b5aab-b901-4620-abc7-a476190a00ef"
     },
     "verified": [
@@ -1048,14 +1048,17 @@
   },
   "tt11280740": {
     "providers": [
+      "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92c7e5ed-9cf4-4e34-93a8-3beb40f7b279",
       "Apple TV": "https://tv.apple.com/br/episode/boas-noticias-sobre-o-inferno/umc.cmc.s80mx1ic96pu6ewupz8pfasf?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AVSEVR0560101&showId=umc.cmc.1srk2goyh2q2zdxcx605w8vtx",
       "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92c7e5ed-9cf4-4e34-93a8-3beb40f7b279"
     },
     "verified": [
+      "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel"
     ]
@@ -3007,14 +3010,17 @@
   },
   "tt22202452": {
     "providers": [
+      "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4ed8e28-5afd-4318-bc40-3b3f4db06fbd",
       "Apple TV": "https://tv.apple.com/br/episode/nos-somos-nos/umc.cmc.3qfbkp7tcby9ylcjpx2km05p7?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AA0152501001&showId=umc.cmc.37axgovs2yozlyh3c2cmwzlza",
       "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4ed8e28-5afd-4318-bc40-3b3f4db06fbd"
     },
     "verified": [
+      "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel"
     ]
@@ -3041,7 +3047,7 @@
       "The Great Courses Signature Collection Amazon Channel"
     ],
     "urls": {
-      "The Great Courses Signature Collection Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ab92ba3-f8e5-1486-5e6d-cfe1b2c45d88"
+      "The Great Courses Signature Collection Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deba82c5-122e-4cf8-e041-76a116d9846c"
     },
     "verified": [
       "The Great Courses Signature Collection Amazon Channel"
@@ -3716,7 +3722,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G0DUMG7EX",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UNXQ3W",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",

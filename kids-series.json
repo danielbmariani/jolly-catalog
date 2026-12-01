@@ -2076,6 +2076,30 @@
       },
       {
         "audio": [
+          "en",
+          "es",
+          "pt"
+        ],
+        "audio_pt": true,
+        "channel": null,
+        "host": null,
+        "kind": "free",
+        "links": {
+          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.5018bf1d-4739-40af-8486-d73fe5e618e0",
+          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.5018bf1d-4739-40af-8486-d73fe5e618e0&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.5018bf1d-4739-40af-8486-d73fe5e618e0&territory=BR",
+          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5018bf1d-4739-40af-8486-d73fe5e618e0"
+        },
+        "price": null,
+        "provider": "Amazon Prime Video",
+        "quality": "HD",
+        "state": "verified",
+        "sub_pt": false,
+        "tech": "amazonprimevideo",
+        "until": "2027-01-01"
+      },
+      {
+        "audio": [
           "pt"
         ],
         "audio_pt": true,
@@ -6484,10 +6508,10 @@
         "host": "Prime Video",
         "kind": "channel",
         "links": {
-          "android": null,
-          "androidtv": null,
-          "tvos": null,
-          "web": null
+          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.4de4f914-3a59-4ca6-9c31-78d3e653c207",
+          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.4de4f914-3a59-4ca6-9c31-78d3e653c207&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.4de4f914-3a59-4ca6-9c31-78d3e653c207&territory=BR",
+          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4de4f914-3a59-4ca6-9c31-78d3e653c207"
         },
         "price": null,
         "provider": "Gloob Amazon Channel",
@@ -6797,10 +6821,10 @@
         "host": "Prime Video",
         "kind": "channel",
         "links": {
-          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a",
-          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a&territory=BR",
-          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a"
+          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12",
+          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12&territory=BR",
+          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12"
         },
         "price": null,
         "provider": "Discovery Kids Amazon Channel",
@@ -6820,10 +6844,10 @@
         "host": "Prime Video",
         "kind": "channel",
         "links": {
-          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a",
-          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a&territory=BR",
-          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a"
+          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12",
+          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12&territory=BR",
+          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12"
         },
         "price": null,
         "provider": "HBO Max Amazon Channel",
@@ -9769,60 +9793,8 @@
         "year": 2021
       }
     ],
-    "offers": [
-      {
-        "audio": [
-          "ar",
-          "cs",
-          "da",
-          "de",
-          "el",
-          "en",
-          "es",
-          "es-419",
-          "fi",
-          "fr",
-          "he",
-          "hu",
-          "id",
-          "it",
-          "ja",
-          "ko",
-          "ms",
-          "nl",
-          "no",
-          "pl",
-          "pt",
-          "pt-BR",
-          "ro",
-          "sv",
-          "th",
-          "tr"
-        ],
-        "audio_pt": true,
-        "channel": null,
-        "host": null,
-        "kind": "included",
-        "links": {
-          "android": "https://www.disneyplus.com/play/073e38d5-eb7a-4da7-9f14-6222d79e68cf",
-          "androidtv": "intent://www.disneyplus.com/play/073e38d5-eb7a-4da7-9f14-6222d79e68cf#Intent;launchFlags=0x00800000;scheme=https;end",
-          "tvos": "https://www.disneyplus.com/play/073e38d5-eb7a-4da7-9f14-6222d79e68cf",
-          "web": "https://www.disneyplus.com/browse/entity-37f02ccf-ad68-4ee1-b5a1-4dc153a39560"
-        },
-        "price": null,
-        "provider": "Disney Plus",
-        "quality": "HD",
-        "state": "verified",
-        "sub_pt": false,
-        "tech": "disneyplus",
-        "until": null
-      }
-    ],
     "poster": "/mKO39v4anUjh73s9NIIRp8HKlqm.jpg",
     "providers": [
-      "Disney Plus"
-    ],
-    "providers_verified": [
       "Disney Plus"
     ],
     "status": "ended",

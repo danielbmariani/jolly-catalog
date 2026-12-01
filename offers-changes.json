@@ -1,184 +1,75 @@
 {
- "_generated": "2026-11-30",
- "_previous": "2026-11-29",
+ "_generated": "2026-12-01",
+ "_previous": "2026-11-30",
  "aho": {
   "movies": {
-   "in": {},
+   "in": {
+    "1451021": "Caída do Céu",
+    "600": "Full Metal Jacket - Nascido Para Matar",
+    "9340": "Os Goonies"
+   },
    "out": {
-    "1417059": "Mountainhead"
+    "10040": "Miss Detective 2: Armada e Fabulosa",
+    "103": "Motorista de Táxi",
+    "1134346": "Desapareceu Bunny Lake",
+    "1147710": "Sequestro 1971",
+    "117251": "Ataque ao Poder",
+    "1235499": "A Última Showgirl",
+    "12690": "Appaloosa",
+    "1562": "Extermínio 2",
+    "173897": "Resident Evil - Capítulo Final",
+    "207932": "Inferno",
+    "221": "Fúria de Viver",
+    "223702": "Salsicha Party",
+    "257445": "Goosebumps: Arrepios",
+    "28894": "O Rancho das Paixões",
+    "32499": "Cativos do Mal",
+    "383585": "Pássaros Amarelos",
+    "41216": "Lenda dos Guardiões",
+    "436257": "Caída do Céu",
+    "4512": "O Assassinato de Jesse James pelo Covarde Robert Ford",
+    "475351": "Troll e o Reino de Ervod",
+    "4970": "Gothika",
+    "6069": "As Bruxas de Eastwick",
+    "678616": "Full Metal Jacket - Nascido Para Matar",
+    "71677": "Assassinos e Rivais",
+    "76757": "Ascensão de Jupiter",
+    "9040": "Serpico",
+    "93": "Anatomia de um Crime",
+    "9530": "Com a Casa às Costas",
+    "9593": "O Último Grande Herói"
    }
   },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "228696": "Karters",
-    "259812": "Leyla - Sombras do Passado",
-    "300787": "Presas na Bolívia",
-    "34057": "Floribella",
-    "93588": "Lucas, a Aranha",
-    "95350": "Lanternas",
-    "95613": "Acampamento Mágico"
+    "138116": "Vilanesco"
    },
    "out": {
-    "153492": "Lucas, a Aranha",
-    "195859": "Floribella",
-    "207271": "Casa dos Tubarões",
-    "342122": "Lanternas",
-    "81665": "Acampamento Mágico"
+    "95249": "Garota do Blog",
+    "98214": "Vilanesco"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "1169368": "Guerra ao Tráfico",
-    "15414": "Terra de Cegos",
-    "395444": "Perseguição",
-    "526242": "Michelangelo - Infinito"
+    "253380": "S. Bernardo",
+    "76195": "Centopeias Gigantes",
+    "923857": "Rebeldes aos 16"
    },
    "out": {
-    "11636": "Polícia em Fúria",
-    "21430": "Enigma do Poder",
-    "496049": "Lembro Mais dos Corvos",
-    "634166": "Terra de Cegos"
+    "10990": "Brigada de Elite",
+    "1169368": "Guerra ao Tráfico",
+    "27331": "Ferro em Brasa"
    }
   },
-  "name": "Looke Amazon Channel",
-  "shows": {
-   "in": {
-    "95711": "Linha Tênue - Transtornos da Mente"
-   },
-   "out": {
-    "286625": "Linha Tênue - Transtornos da Mente"
-   }
-  }
+  "name": "Looke Amazon Channel"
  },
  "amu": {
   "movies": {
-   "in": {
-    "60141": "Lavoura Arcaica"
-   },
-   "out": {
-    "1391084": "Lavoura Arcaica"
-   }
-  },
-  "name": "MUBI Amazon Channel"
- },
- "atl": {
-  "movies": {
-   "in": {
-    "1066143": "Rapunzel",
-    "246449": "Uma Aventura Animal"
-   },
-   "out": {}
-  },
-  "name": "Telecine Amazon Channel"
- },
- "bac": {
-  "movies": {
    "in": {},
    "out": {
-    "557493": "Aconteceu na Quarta-Feira"
-   }
-  },
-  "name": "Belas Artes à La Carte"
- },
- "cru": {
-  "movies": {
-   "in": {
-    "390634": "Fate-stay night - Heaven's Feel - II. Lost Butterfly",
-    "550080": "Eureka Seven - Hi-Evolution 2: Anemone"
-   },
-   "out": {}
-  },
-  "name": "Crunchyroll",
-  "shows": {
-   "in": {
-    "210355": "Mecha-Ude: Mechanical Arms",
-    "34158": "Guerreiras Mágicas de Rayearth",
-    "94196": "Battle Athletess Daiundoukai Restart!",
-    "94614": "The Quintessential Quintuplets"
-   },
-   "out": {
-    "84669": "The Quintessential Quintuplets",
-    "85426": "Mecha-Ude: Mechanical Arms",
-    "9407": "Battle Athletess Daiundoukai Restart!"
-   }
-  }
- },
- "dnp": {
-  "movies": {
-   "in": {
-    "1824693": "Bobby Lee: Finally",
-    "1849821": "Os Descendentes: Viagem ao Mundo Sombrio"
-   },
-   "out": {
-    "1318621": "Os Descendentes: Viagem ao Mundo Sombrio"
-   }
-  },
-  "name": "Disney Plus",
-  "shows": {
-   "in": {
-    "203884": "Zombies: O Mistério Monstruoso de Addison",
-    "93698": "Argentina Selvagem",
-    "95739": "Mistérios da Antiguidade com Albert Lin",
-    "95755": "Europa vista de cima"
-   },
-   "out": {
-    "111974": "Zombies: O Mistério Monstruoso de Addison",
-    "135110": "América do Sul: Animais Extraordinários",
-    "228825": "Europa vista de cima",
-    "231301": "Mistérios da Antiguidade com Albert Lin",
-    "232564": "Argentina Selvagem"
-   }
-  }
- },
- "gop": {
-  "movies": {
-   "in": {
-    "1066143": "Rapunzel",
-    "1847313": "Uma Jornada pelo Design Thinking",
-    "246449": "Uma Aventura Animal"
-   },
-   "out": {}
-  },
-  "name": "Globoplay",
-  "shows": {
-   "in": {
-    "230890": "O Tempo e o Vento",
-    "291521": "Deus Salve o Rei",
-    "95498": "Baila Comigo"
-   },
-   "out": {
-    "42867": "Baila Comigo",
-    "75768": "Deus Salve o Rei",
-    "85582": "O Tempo e o Vento"
-   }
-  }
- },
- "lke": {
-  "movies": {
-   "in": {
-    "1169368": "Guerra ao Tráfico",
-    "13197": "O Bairro da Mafia",
-    "15414": "Terra de Cegos"
-   },
-   "out": {
-    "56840": "Muita Calma Nessa Hora",
-    "634166": "Terra de Cegos",
-    "776586": "Paixões Entrelaçadas"
-   }
-  },
-  "name": "Looke"
- },
- "mbi": {
-  "movies": {
-   "in": {
-    "60141": "Lavoura Arcaica"
-   },
-   "out": {
-    "1059319": "A Sensação de Que o Tempo para Fazer Algo Já Passou",
-    "1391084": "Lavoura Arcaica",
     "1541": "Thelma e Louise",
     "19": "Metrópolis",
     "239": "Quanto Mais Quente Melhor",
@@ -188,137 +79,480 @@
     "9090": "Para Wong Foo, Obrigado Por Tudo! Julie Newmar"
    }
   },
-  "name": "MUBI"
+  "name": "MUBI Amazon Channel"
  },
- "mxx": {
+ "atl": {
+  "movies": {
+   "in": {
+    "296271": "A Profecia do Mal",
+    "60555": "A Vingança de um Pistoleiro"
+   },
+   "out": {
+    "11011": "Riquinho",
+    "12139": "Dennis, o Pimentinha",
+    "169917": "O Caminho Entre o Bem e o Mal",
+    "18823": "Confronto de Titãs",
+    "1909": "Don Juan DeMarco",
+    "1949": "Zodíaco",
+    "1954": "Efeito Borboleta",
+    "22881": "Um Sonho Possível",
+    "2300": "Space Jam - O Jogo do Século",
+    "289": "Casablanca",
+    "3114": "Rastros de Ódio",
+    "333339": "Ready Player One - Jogador 1",
+    "375588": "Robin Hood: A Origem",
+    "448779": "Uma floresta muito louca",
+    "455207": "Asiáticos Doidos e Ricos",
+    "480042": "Plano de Fuga 3",
+    "4922": "O Estranho Caso de Benjamin Button",
+    "500916": "Primal: Instinto Predador",
+    "5255": "Polar Express",
+    "527400": "Era Uma Vez...",
+    "551499": "Códigos Ocultos",
+    "586742": "A Fábrica dos Sonhos",
+    "588921": "Ainbo - Espírito da Amazónia",
+    "616": "O Último Samurai",
+    "619": "O Guarda-Costas",
+    "6479": "Eu Sou a Lenda",
+    "648572": "Vic o Viking: A Espada Mágica",
+    "72545": "Viagem ao Centro da Terra 2 - A Ilha Misteriosa",
+    "770": "E Tudo o Vento Levou",
+    "78": "Blade Runner: Perigo Iminente",
+    "795": "A Cidade dos Anjos",
+    "825997": "Refém Rebelde",
+    "88751": "Viagem ao Centro da Terra",
+    "907": "Doutor Jivago",
+    "9268": "Queima de Arquivo",
+    "9340": "Os Goonies",
+    "941": "Arma Mortífera",
+    "942605": "Sem Fôlego",
+    "942647": "Distrito 666",
+    "9739": "Homem Demolidor",
+    "984": "A Fúria da Razão",
+    "9874": "Cobra - O Braço Forte da Lei",
+    "9884": "Danos Colaterais"
+   }
+  },
+  "name": "Telecine Amazon Channel"
+ },
+ "avl": {
+  "movies": {
+   "in": {
+    "180": "Relatório Minoritário",
+    "607": "MIB - Homens de Negro"
+   },
+   "out": {
+    "12102": "Kramer Contra Kramer"
+   }
+  },
+  "name": "Apple TV Amazon Channel"
+ },
+ "bac": {
+  "movies": {
+   "in": {
+    "10631": "Almas do Outro Mundo",
+    "1341804": "Idda",
+    "15265": "O Balão Vermelho",
+    "24010": "Paragem de Autocarro",
+    "25832": "Ária",
+    "26036": "Atrás do Espelho",
+    "28176": "Tucker: O Homem e o Seu Sonho",
+    "28307": "Hammett, Detetive Privado",
+    "35705": "Diabo no Corpo",
+    "55819": "Daniel, Passado Sem Resgate",
+    "57969": "O Ferroviário",
+    "7548": "O Libertino",
+    "8009": "Duelo Imortal"
+   },
+   "out": {}
+  },
+  "name": "Belas Artes à La Carte"
+ },
+ "cru": {
   "movies": {
    "in": {},
    "out": {
-    "1417059": "Mountainhead"
+    "16364": "Robotech - The Shadow Chronicles"
+   }
+  },
+  "name": "Crunchyroll",
+  "shows": {
+   "in": {
+    "97250": "Princesa Psíquica"
+   },
+   "out": {
+    "84737": "Princesa Psíquica"
+   }
+  }
+ },
+ "dnp": {
+  "movies": {
+   "in": {
+    "120": "O Senhor dos Anéis - A Irmandade do Anel",
+    "121": "O Senhor dos Anéis: As Duas Torres",
+    "122": "O Senhor dos Anéis: O Regresso do Rei",
+    "180": "Relatório Minoritário",
+    "1844859": "The Wonderful World of Disney: Holiday Spectacular",
+    "1851672": "Taylor Swift \"I Knew It, I Knew You\" | \"Toy Story 5\" Music Video",
+    "20352": "Meu Malvado Favorito",
+    "211672": "Mínimos",
+    "279641": "Whiskey Tango Foxtrot",
+    "300668": "Aniquilação",
+    "324852": "Gru - O Maldisposto 3",
+    "39451": "Não Há Família Pior!",
+    "41630": "Sexo Sem Compromisso",
+    "438799": "Operação Overlord",
+    "472815": "Jogos Entre Amigos",
+    "491418": "Família Instantânea",
+    "526019": "Quem é Que Manda Aqui?",
+    "72334": "Os Chimpanzés",
+    "93456": "Gru - O Maldisposto 2"
+   },
+   "out": {
+    "1500508": "A Academia",
+    "1603284": "The Simpsons Yule Log",
+    "1712798": "Taylor Swift \"I Knew It, I Knew You\" | \"Toy Story 5\" Music Video",
+    "1721723": "Stitch & Angel's Perfect Summer Day",
+    "1845462": "Os Chimpanzés",
+    "919566": "A Familia Craft em O Impostor",
+    "978689": "I Scream, You Scream",
+    "988325": "Tubarão-Fantasma",
+    "988329": "Sky Sharks",
+    "988354": "Sharks That Eat Everything"
+   }
+  },
+  "name": "Disney Plus",
+  "shows": {
+   "in": {
+    "110527": "Muppet Babies",
+    "1981": "As Feiticeiras"
+   },
+   "out": {
+    "77410": "Muppet Babies",
+    "93698": "Argentina Selvagem"
+   }
+  }
+ },
+ "gop": {
+  "name": "Globoplay",
+  "shows": {
+   "in": {
+    "207627": "O Tempo e o Vento",
+    "227045": "Sétimo Sentido"
+   },
+   "out": {
+    "230890": "O Tempo e o Vento"
+   }
+  }
+ },
+ "lke": {
+  "movies": {
+   "in": {
+    "13442": "Conduta Ilegal",
+    "27033": "O Estranho Amor de Martha Ivers",
+    "294935": "1914 - A Primeira Guerra",
+    "639135": "Eve"
+   },
+   "out": {
+    "1169368": "Guerra ao Tráfico",
+    "13255": "Conspiração",
+    "710157": "Teresa de Ávila",
+    "986718": "Quem Está Aí?"
+   }
+  },
+  "name": "Looke"
+ },
+ "mxx": {
+  "movies": {
+   "in": {
+    "600": "Full Metal Jacket - Nascido Para Matar",
+    "9340": "Os Goonies"
+   },
+   "out": {
+    "10040": "Miss Detective 2: Armada e Fabulosa",
+    "103": "Motorista de Táxi",
+    "1134346": "Desapareceu Bunny Lake",
+    "1147710": "Sequestro 1971",
+    "117251": "Ataque ao Poder",
+    "1235499": "A Última Showgirl",
+    "12690": "Appaloosa",
+    "1562": "Extermínio 2",
+    "173897": "Resident Evil - Capítulo Final",
+    "207932": "Inferno",
+    "221": "Fúria de Viver",
+    "223702": "Salsicha Party",
+    "257445": "Goosebumps: Arrepios",
+    "28894": "O Rancho das Paixões",
+    "32499": "Cativos do Mal",
+    "383585": "Pássaros Amarelos",
+    "41216": "Lenda dos Guardiões",
+    "4512": "O Assassinato de Jesse James pelo Covarde Robert Ford",
+    "475351": "Troll e o Reino de Ervod",
+    "4970": "Gothika",
+    "6069": "As Bruxas de Eastwick",
+    "678616": "Full Metal Jacket - Nascido Para Matar",
+    "71677": "Assassinos e Rivais",
+    "76757": "Ascensão de Jupiter",
+    "9040": "Serpico",
+    "93": "Anatomia de um Crime",
+    "9530": "Com a Casa às Costas",
+    "9593": "O Último Grande Herói"
    }
   },
   "name": "HBO Max",
   "shows": {
    "in": {
-    "228696": "Karters",
-    "34057": "Floribella",
-    "93588": "Lucas, a Aranha",
-    "95350": "Lanternas",
-    "95613": "Acampamento Mágico"
+    "138116": "Vilanesco"
    },
    "out": {
-    "153492": "Lucas, a Aranha",
-    "195859": "Floribella",
-    "207271": "Casa dos Tubarões",
-    "342122": "Lanternas",
-    "81665": "Acampamento Mágico"
+    "95249": "Garota do Blog",
+    "98214": "Vilanesco"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1169455": "O Depois",
-    "1403835": "O Som do Caos",
-    "1431735": "Eu, Tu e o Emplastro",
-    "1478484": "O Fantasma e a Arma",
-    "495659": "Bayonet"
+    "172385": "Rio 2",
+    "431580": "Abominável",
+    "448949": "Um Tio Quase Perfeito",
+    "581361": "Vingança",
+    "5951": "O Clube de Leitura de Jane Austen",
+    "615665": "Amor com Data Marcada",
+    "738720": "Memórias de Ontem",
+    "833097": "Uma Quedinha de Natal",
+    "84184": "Celeste e Jesse Para Sempre",
+    "87492": "Foxcatcher"
    },
    "out": {
-    "1057577": "O Som do Caos",
-    "1651233": "O Genro",
-    "1819": "Eu, Tu e o Emplastro",
-    "1846207": "NFL Netflix Gameday: Packers vs. Rams",
-    "462108": "Chris D'Elia: Man on Fire"
+    "1086747": "The Watchers - Eles Veem Tudo",
+    "1110090": "Separados Pelo Casamento",
+    "1169455": "O Depois",
+    "15080": "Memórias de Ontem",
+    "195589": "Má Vizinhança",
+    "325133": "Má Vizinhança 2",
+    "44896": "Rango",
+    "67911": "Dotado para Brilhar",
+    "682110": "Professor Polvo",
+    "76649": "Pompeia"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "114649": "Como Acabar com o Natal",
-    "139799": "Kitz",
-    "34158": "Guerreiras Mágicas de Rayearth",
-    "343585": "As Aventuras de Poliana",
-    "93588": "Lucas, a Aranha",
-    "93736": "A Guerra dos Samurais"
+    "105797": "Feiticeiros: Contos de Arcadia",
+    "204684": "As Bizarras Aventuras de James e Max",
+    "204777": "Como Criar um Quarto do Sexo",
+    "293607": "100 Dias de Mentiras",
+    "294607": "Trinity",
+    "343596": "Os Sete Pecados Capitais: Os Quatro Cavaleiros do Apocalipse",
+    "343634": "Picturelogue ～Escape From Oogiri Labyrinth～"
    },
    "out": {
-    "104711": "Edens Zero",
-    "136125": "Club Istanbul",
-    "153492": "Lucas, a Aranha",
-    "158139": "Guardiões da Mansão do Terror",
-    "303272": "Guerreiras Mágicas de Rayearth",
-    "95997": "As Aventuras de Poliana"
+    "114649": "Como Acabar com o Natal",
+    "217662": "A Riqueza de Gunther",
+    "218843": "Os Sete Pecados Capitais: Os Quatro Cavaleiros do Apocalipse",
+    "254474": "The Princess Royal",
+    "338236": "100 Dias de Mentiras",
+    "94925": "SPRIGGAN",
+    "95638": "Os Segredos de Manscheid"
    }
   }
  },
  "prv": {
   "movies": {
    "in": {
-    "10033": "Apenas Amigos",
-    "1064103": "Como Se Tornar um Homem Moderno",
-    "11358": "Walking Tall - Justiceiro Incorruptível",
-    "11583": "O Grande Ataque ao Comboio d'Ouro",
-    "1166412": "Entrelinhas",
-    "1174618": "Alice no País das Trevas",
-    "17044": "No Campo das Paixões",
-    "172497": "O Cinderelo Trapalhão",
-    "534094": "As Aventuras de Errol Flynn",
-    "567441": "Banjara - The Truck Driver",
-    "724232": "Atrás da Sombra",
-    "742396": "Kakegurui"
+    "10019": "Manequim",
+    "101299": "The Hunger Games: Em Chamas",
+    "10428": "Hackers - Piratas Cibernéticos",
+    "1063190": "Horizontes da Glória",
+    "11000": "Casa de Doidas",
+    "11649": "Os Masters do Universo",
+    "11684": "A gaiola das loucas 2",
+    "11690": "Força Destruidora",
+    "11704": "O Segredo de NIMH",
+    "11780": "Rob Roy",
+    "11850": "A Invasão dos Violadores",
+    "11893": "Comboio em Fuga",
+    "1235499": "A Última Showgirl",
+    "12501": "Da Terra Nascem os Homens",
+    "12914": "Stargate - Linha do Tempo",
+    "131631": "The Hunger Games: A Revolta - Parte 1",
+    "131634": "The Hunger Games: A Revolta - Parte 2",
+    "138697": "Como Não Perder Essa Mulher",
+    "143552": "Os Trapalhões na Serra Pelada",
+    "1438118": "O Apartamento",
+    "1450684": "Stigmatized Properties",
+    "14510": "A Criatura que Veio do Além",
+    "15983": "Invasão EUA",
+    "16337": "Massacre no Texas 2",
+    "1649": "Bill e Ted no outro Mundo",
+    "1700": "Misery: O Capítulo Final",
+    "1725": "Amor Sem Barreiras",
+    "178": "Chuva de Fogo",
+    "187017": "Anjos da Lei 2",
+    "189": "Sin City: Mulher Fatal",
+    "20352": "Meu Malvado Favorito",
+    "2116": "Out of Time - Tempo Limite",
+    "211672": "Mínimos",
+    "2164": "Stargate",
+    "2246": "Malícia",
+    "246449": "Uma Aventura Animal",
+    "271969": "Ben-Hur",
+    "2759": "Priscilla, Rainha do Deserto",
+    "283227": "Nos Jardins do Rei",
+    "287": "Jogo a Três Mãos",
+    "3089": "O Rio Vermelho",
+    "3112": "A Sombra do Caçador",
+    "3116": "O Cowboy da Meia-Noite",
+    "324852": "Gru - O Maldisposto 3",
+    "338967": "Zombieland: Tiro Duplo",
+    "38365": "Miúdos e Graúdos",
+    "389": "Doze Homens em Fúria",
+    "398": "Capote",
+    "435129": "A Ganha-Pão",
+    "4484": "A Gaiola das Malucas",
+    "505600": "Fora de Série",
+    "508": "O Amor Acontece",
+    "5255": "Polar Express",
+    "564251": "Kakegurui",
+    "5693": "Raiva de Vencer",
+    "5825": "Que Paródia de Natal",
+    "5902": "Uma Ponte Longe Demais",
+    "592863": "Respect: A História de Aretha Franklin",
+    "60304": "Hansel & Gretel: Caçadores de Bruxas",
+    "615": "A Paixão de Cristo",
+    "64688": "Agentes Secundários",
+    "712": "Quatro Casamentos e Um Funeral",
+    "72570": "Prometo Amar-te",
+    "776559": "Perto do Apocalipse",
+    "77930": "Magic Mike",
+    "792": "Platoon - Os Bravos do Pelotão",
+    "9313": "O Homem da Mascara de Ferro",
+    "93456": "Gru - O Maldisposto 2",
+    "9594": "Van Damme - Duplo Impacto"
    },
    "out": {
-    "1073": "O Suspeito da Rua Arlington",
-    "10849": "A Rosa Púrpura do Cairo",
-    "11208": "O Apartamento",
-    "13551": "A Rapariga Morta",
-    "14313": "Banquete do Amor",
-    "184323": "Sombras do passado",
-    "25793": "Preciosa: Uma História de Esperança",
-    "315055": "A Virada Errada",
-    "367462": "68 Kill",
-    "38365": "Miúdos e Graúdos",
-    "499170": "A Cura",
-    "564251": "Kakegurui",
-    "881415": "Love Me"
+    "10033": "Apenas Amigos",
+    "10585": "Chucky, o Boneco Diabólico",
+    "1064103": "Como Se Tornar um Homem Moderno",
+    "10750": "O Cerco dos Heróis",
+    "11358": "Walking Tall - Justiceiro Incorruptível",
+    "11449": "Amityville - A Mansão do Diabo",
+    "1147266": "You Will Die in 6 Hours",
+    "11524": "O Ladrão Profissional",
+    "11576": "O Mundo Maluco",
+    "11583": "O Grande Ataque ao Comboio d'Ouro",
+    "11708": "O Calhambeque Mágico",
+    "1174618": "Alice no País das Trevas",
+    "11954": "As Forças do Universo",
+    "1373310": "BABANBA BANBAN VAMPIRE",
+    "1416904": "This Is the Tom Green Documentary",
+    "14729": "O Bando de Jesse James",
+    "14854": "McQuade: O Lobo Solitário",
+    "152599": "A Emigrante",
+    "1541": "Thelma e Louise",
+    "1569364": "ZARA LARSSON - Up Close",
+    "16296": "S.O.S. - Palhaços Assassinos",
+    "1825": "O Lutador",
+    "18487": "Assalto ao Metro 123",
+    "218": "O Exterminador Implacável",
+    "228399": "Pequenas Histórias",
+    "24825": "A Fortaleza Secreta",
+    "259694": "Como Ser Solteira",
+    "261231": "Sir Gawain and The Green Knight",
+    "338970": "Tomb Raider: A Origem",
+    "341244": "O Filme da Minha Vida",
+    "366517": "Pequeno Segredo",
+    "38317": "O Guarda do Zoo",
+    "38410": "As Fitas de Poughkeepsie",
+    "413209": "Olhar de Nise",
+    "420322": "A Glória e a Graça",
+    "42205": "O Comando dos Tigres Negros",
+    "426249": "Mayhem: Senhores do Caos",
+    "426469": "De Volta a América",
+    "448119": "As Aventuras do Dr. Dolittle",
+    "458576": "Monster Hunter",
+    "5241": "Um Toque de Sedução",
+    "532671": "O Prodígio",
+    "534094": "As Aventuras de Errol Flynn",
+    "548473": "A Cor Vinda do Espaço",
+    "567441": "Banjara - The Truck Driver",
+    "575293": "Sob as Estrelas de Paris",
+    "602518": "O diabo de Veneza",
+    "639": "Um Amor Inevitável",
+    "644495": "Casa Gucci",
+    "667682": "Siga Seu Coração",
+    "672647": "Uma Repetição Perfeita",
+    "675531": "Colheita Sombria",
+    "68252": "Haunters",
+    "68730": "Silêncio",
+    "742043": "Stigmatized Properties",
+    "742396": "Kakegurui",
+    "754067": "Victoria e Mistério",
+    "782044": "A Geração do Mal",
+    "824386": "Homens Não Choram",
+    "8488": "Hitch - A Cura para o Homem Comum",
+    "879805": "Eu Sou: Celine Dion",
+    "888001": "O Rio do Terror",
+    "892502": "Uma Comédia Romântica",
+    "900667": "One Piece Film - Red",
+    "947891": "Meu Eu Do Futuro",
+    "957": "A Mais Louca Odisseia no Espaço",
+    "976584": "O Livro de Clarence",
+    "990365": "THE LEGEND & BUTTERFLY"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "119168": "B-Daman Crossfire",
-    "136051": "The Earthshot Prize Awards Night 2026",
-    "274705": "Inazuma Eleven",
-    "337600": "The Boy Who Stole Billions?"
+    "138971": "Billy The Kid",
+    "225171": "Pluribus",
+    "240456": "O Conde de Monte Cristo",
+    "251121": "Acidente?",
+    "41815": "Tropicaliente",
+    "42886": "Belíssima",
+    "4386": "S.O.S. Malibu",
+    "46125": "O Profeta",
+    "47665": "Velas Negras",
+    "63549": "Amor de Aluguel",
+    "80752": "See",
+    "82777": "La Leona",
+    "8361": "O Cravo e a Rosa",
+    "95396": "Separação"
    },
-   "out": {
-    "211418": "B-Daman Crossfire",
-    "42912": "Inazuma Eleven"
-   }
+   "out": {}
   }
  },
  "ptv": {
   "movies": {
-   "in": {
-    "16020": "Risco de Morte"
-   },
+   "in": {},
    "out": {
-    "818524": "Risco de Morte"
+    "11600": "Censurado",
+    "118984": "33 Cartões Postais",
+    "122930": "O Grande Golpe",
+    "130253": "Procura-se um Dono",
+    "139667": "Memória Artificial",
+    "158291": "Seeker e Fetch",
+    "15964": "O Milagre de Natal de Jonathan",
+    "19116": "Asylum - Não Estamos Sozinhos",
+    "205939": "A Coroa e o Dragão",
+    "248401": "Um Acordo Para os Tolos",
+    "251387": "A Equipe da Noite",
+    "257648": "A Bruxa do Cabelo Branco do Reino Lunar",
+    "26125": "O Defensor - Protegendo o Inimigo",
+    "27595": "Tal Pai, Tal Filho",
+    "299618": "Fugly!",
+    "32612": "O Viajante",
+    "411221": "Ozzy - Rápido e Peludo",
+    "487291": "Correr Por Um Sonho",
+    "59145": "O Resgate",
+    "77677": "Perseguição Obsessiva",
+    "83927": "Meu Amigo Harley",
+    "83930": "Paladino: O Caçador de Dragões",
+    "9503": "A Papisa Joana"
    }
   },
-  "name": "Pluto TV",
-  "shows": {
-   "in": {
-    "119168": "B-Daman Crossfire",
-    "274705": "Inazuma Eleven",
-    "94894": "Redenção"
-   },
-   "out": {
-    "211418": "B-Daman Crossfire",
-    "230882": "Redenção",
-    "42912": "Inazuma Eleven"
-   }
-  }
+  "name": "Pluto TV"
  }
 }

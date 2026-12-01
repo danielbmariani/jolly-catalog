@@ -113,17 +113,17 @@
   },
   "101299": {
     "providers": [
-      "Lionsgate+ Amazon Channel",
+      "Amazon Prime Video",
       "Sony One Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Lionsgate+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2f5a750f-526c-44d2-8884-ae484b3e9dec",
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2f5a750f-526c-44d2-8884-ae484b3e9dec",
       "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2f5a750f-526c-44d2-8884-ae484b3e9dec",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92b77f80-8815-8995-6dbd-f8feb023c67a"
     },
     "verified": [
-      "Lionsgate+ Amazon Channel",
+      "Amazon Prime Video",
       "Sony One Amazon Channel",
       "Universal+ Amazon Channel"
     ]
@@ -385,7 +385,7 @@
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/b22d075e-d037-4c61-9b03-2e406f293b0e",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bdb5d3fc-a0e1-4fa1-8216-36702e47efa2"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.72e041dc-573e-4d1d-87a0-c79ddb7004bd"
     },
     "verified": [
       "HBO Max",
@@ -764,15 +764,13 @@
   },
   "11704": {
     "providers": [
-      "MGM Plus Amazon Channel",
-      "MGM+ Apple TV Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3eb4bd63-4e83-41b7-a7a4-74687746102b"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3eb4bd63-4e83-41b7-a7a4-74687746102b"
     },
     "verified": [
-      "MGM Plus Amazon Channel",
-      "MGM+ Apple TV Channel"
+      "Amazon Prime Video"
     ]
   },
   "1175942": {
@@ -901,16 +899,19 @@
   "120": {
     "providers": [
       "Amazon Prime Video",
+      "Disney Plus",
       "HBO Max",
       "HBO Max Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d5-bc3f-73a3-e41f-a82b4ff83e67",
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-06beb913-447a-48c1-b098-22c31358a5d4",
       "HBO Max": "https://play.hbomax.com/show/fb9f961f-6302-4776-91d7-f1b7a69fb61d",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d5-bc3f-73a3-e41f-a82b4ff83e67"
     },
     "verified": [
       "Amazon Prime Video",
+      "Disney Plus",
       "HBO Max",
       "HBO Max Amazon Channel"
     ]
@@ -929,16 +930,19 @@
   "121": {
     "providers": [
       "Amazon Prime Video",
+      "Disney Plus",
       "HBO Max",
       "HBO Max Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a2a9f6ce-d700-f70b-88bf-54f0968a48d5",
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-a536f4a1-d45d-4b3a-b0ae-839c41d3ab90",
       "HBO Max": "https://play.hbomax.com/show/1b73bd19-1229-4e5f-986a-ae38ac0f5476",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a2a9f6ce-d700-f70b-88bf-54f0968a48d5"
     },
     "verified": [
       "Amazon Prime Video",
+      "Disney Plus",
       "HBO Max",
       "HBO Max Amazon Channel"
     ]
@@ -952,16 +956,19 @@
   "122": {
     "providers": [
       "Amazon Prime Video",
+      "Disney Plus",
       "HBO Max",
       "HBO Max Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.91d91081-a2e1-4004-af7d-4efb31e99e27",
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-ecf6cb2a-5ff2-41ec-8ea2-6b4d6f04335d",
       "HBO Max": "https://play.hbomax.com/show/ad704585-6774-4d37-8c61-1bd41154173f",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.91d91081-a2e1-4004-af7d-4efb31e99e27"
     },
     "verified": [
       "Amazon Prime Video",
+      "Disney Plus",
       "HBO Max",
       "HBO Max Amazon Channel"
     ]
@@ -990,13 +997,16 @@
   },
   "122917": {
     "providers": [
-      "Amazon Prime Video"
+      "Amazon Prime Video",
+      "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.36a9f6ce-5fb5-389b-e172-da7a4d4e1865"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.36a9f6ce-5fb5-389b-e172-da7a4d4e1865",
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.36a9f6ce-5fb5-389b-e172-da7a4d4e1865"
     },
     "verified": [
-      "Amazon Prime Video"
+      "Amazon Prime Video",
+      "Universal+ Amazon Channel"
     ]
   },
   "123": {
@@ -1234,18 +1244,15 @@
   "137106": {
     "providers": [
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Universal+ Amazon Channel"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/bb4aad30-222f-4159-a5b9-7cd4e29aa05d",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.caa9f66b-20ba-3a20-9a6c-bdd14d07fbf9",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.caa9f66b-20ba-3a20-9a6c-bdd14d07fbf9"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.caa9f66b-20ba-3a20-9a6c-bdd14d07fbf9"
     },
     "verified": [
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Universal+ Amazon Channel"
+      "HBO Max Amazon Channel"
     ]
   },
   "137113": {
@@ -1435,17 +1442,6 @@
     },
     "verified": [
       "Disney Plus"
-    ]
-  },
-  "15080": {
-    "providers": [
-      "Netflix"
-    ],
-    "urls": {
-      "Netflix": "https://www.netflix.com/title/80092922"
-    },
-    "verified": [
-      "Netflix"
     ]
   },
   "15121": {
@@ -1775,12 +1771,18 @@
   },
   "180": {
     "providers": [
+      "Apple TV Amazon Channel",
+      "Disney Plus",
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cab96ec2-d16f-62b5-f6e6-aa10a07333a9",
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-d7a33237-f308-4e2f-b453-2f2b85cea651",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cab96ec2-d16f-62b5-f6e6-aa10a07333a9"
     },
     "verified": [
+      "Apple TV Amazon Channel",
+      "Disney Plus",
       "Universal+ Amazon Channel"
     ]
   },
@@ -1858,18 +1860,24 @@
   },
   "20352": {
     "providers": [
+      "Amazon Prime Video",
+      "Disney Plus",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aaa9f745-36a7-14a5-440f-3cfc1ee8aa30",
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-bba6d837-053d-4bc6-8610-1e7ff718428d",
       "HBO Max": "https://play.hbomax.com/show/6a368918-b971-4553-9c1e-4f64daf45fbf",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aaa9f745-36a7-14a5-440f-3cfc1ee8aa30",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aaa9f745-36a7-14a5-440f-3cfc1ee8aa30",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aaa9f745-36a7-14a5-440f-3cfc1ee8aa30"
     },
     "verified": [
+      "Amazon Prime Video",
+      "Disney Plus",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Telecine Amazon Channel",
@@ -1915,14 +1923,20 @@
   },
   "211672": {
     "providers": [
+      "Amazon Prime Video",
+      "Disney Plus",
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.94f98717-d3de-47c2-980c-ea7af8b9fc4f",
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-425c04a9-2136-485d-970e-9a364f0a34eb",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.94f98717-d3de-47c2-980c-ea7af8b9fc4f",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.94f98717-d3de-47c2-980c-ea7af8b9fc4f"
     },
     "verified": [
+      "Amazon Prime Video",
+      "Disney Plus",
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ]
@@ -1938,13 +1952,15 @@
   },
   "218": {
     "providers": [
-      "Amazon Prime Video"
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.28a714d9-9c98-4a7b-ab30-9613fee0e89f"
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.28a714d9-9c98-4a7b-ab30-9613fee0e89f"
     },
     "verified": [
-      "Amazon Prime Video"
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel"
     ]
   },
   "22": {
@@ -2035,20 +2051,17 @@
     "providers": [
       "Globoplay",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Telecine Amazon Channel"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "Globoplay": "https://globoplay.globo.com/space-jam-o-jogo-do-seculo/t/ZJtsP7d5SM/",
       "HBO Max": "https://play.hbomax.com/show/911ef770-d719-451b-8ad5-95a15712df90",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb528b8-88c5-21b1-63fc-44cc29dc1c8a",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb528b8-88c5-21b1-63fc-44cc29dc1c8a"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb528b8-88c5-21b1-63fc-44cc29dc1c8a"
     },
     "verified": [
       "Globoplay",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Telecine Amazon Channel"
+      "HBO Max Amazon Channel"
     ]
   },
   "235": {
@@ -2064,18 +2077,13 @@
   },
   "239": {
     "providers": [
-      "Amazon Prime Video",
-      "MUBI",
-      "MUBI Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e02be4f0-2fb0-440e-963d-9435063e86c1",
-      "MUBI": "https://mubi.com/films/some-like-it-hot",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e02be4f0-2fb0-440e-963d-9435063e86c1"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e02be4f0-2fb0-440e-963d-9435063e86c1"
     },
     "verified": [
-      "Amazon Prime Video",
-      "MUBI Amazon Channel"
+      "Amazon Prime Video"
     ]
   },
   "24238": {
@@ -2528,17 +2536,15 @@
   },
   "3112": {
     "providers": [
-      "Belas Artes à La Carte",
-      "MGM Plus Amazon Channel",
-      "MGM+ Apple TV Channel"
+      "Amazon Prime Video",
+      "Belas Artes à La Carte"
     ],
     "urls": {
-      "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8b87d59-4400-59c8-8586-86cd2bcb73c6"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8b87d59-4400-59c8-8586-86cd2bcb73c6",
+      "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/"
     },
     "verified": [
-      "MGM Plus Amazon Channel",
-      "MGM+ Apple TV Channel"
+      "Amazon Prime Video"
     ]
   },
   "31309": {
@@ -2646,18 +2652,24 @@
   },
   "324852": {
     "providers": [
+      "Amazon Prime Video",
+      "Disney Plus",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6cae510c-ed49-0b25-acd2-b75a32d3ba9f",
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-78acab8f-d1c4-40ea-a448-2c64cf555189",
       "HBO Max": "https://play.hbomax.com/show/1b358388-1855-474f-b617-f3c97c81bd59",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6cae510c-ed49-0b25-acd2-b75a32d3ba9f",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6cae510c-ed49-0b25-acd2-b75a32d3ba9f",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6cae510c-ed49-0b25-acd2-b75a32d3ba9f"
     },
     "verified": [
+      "Amazon Prime Video",
+      "Disney Plus",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Telecine Amazon Channel",
@@ -2719,8 +2731,7 @@
       "Apple TV Amazon Channel",
       "Globoplay",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Telecine Amazon Channel"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78b680ff-76d5-f11d-300c-65263d116eaa",
@@ -2728,8 +2739,7 @@
       "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78b680ff-76d5-f11d-300c-65263d116eaa",
       "Globoplay": "https://globoplay.globo.com/jogador-n-1/t/9jpqPsskw9/",
       "HBO Max": "https://play.hbomax.com/show/09d36d79-eff3-4c2d-9300-bbd8ab11eaa5",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78b680ff-76d5-f11d-300c-65263d116eaa",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78b680ff-76d5-f11d-300c-65263d116eaa"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78b680ff-76d5-f11d-300c-65263d116eaa"
     },
     "verified": [
       "Amazon Prime Video",
@@ -2737,8 +2747,7 @@
       "Apple TV Amazon Channel",
       "Globoplay",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Telecine Amazon Channel"
+      "HBO Max Amazon Channel"
     ]
   },
   "335797": {
@@ -2988,7 +2997,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ITIT",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ESES",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     },
     "verified": [
@@ -3566,30 +3575,30 @@
   },
   "49051": {
     "providers": [
-      "Amazon Prime Video"
+      "Amazon Prime Video",
+      "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8a9f6fd-58c9-64dd-15d0-365bdf846db4"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8a9f6fd-58c9-64dd-15d0-365bdf846db4",
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ffcbe39-5f99-492a-936a-eb286832b9f3"
     },
     "verified": [
-      "Amazon Prime Video"
+      "Amazon Prime Video",
+      "Universal+ Amazon Channel"
     ]
   },
   "4922": {
     "providers": [
       "Amazon Prime Video",
-      "Globoplay",
-      "Telecine Amazon Channel"
+      "Globoplay"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b0dd59b8-6899-42dd-8afa-f77ff132aa7e",
-      "Globoplay": "https://globoplay.globo.com/o-curioso-caso-de-benjamin-button/t/PWZXSQw7wT/",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b0dd59b8-6899-42dd-8afa-f77ff132aa7e"
+      "Globoplay": "https://globoplay.globo.com/o-curioso-caso-de-benjamin-button/t/PWZXSQw7wT/"
     },
     "verified": [
       "Amazon Prime Video",
-      "Globoplay",
-      "Telecine Amazon Channel"
+      "Globoplay"
     ]
   },
   "4935": {
@@ -4179,13 +4188,16 @@
   },
   "57158": {
     "providers": [
-      "Amazon Prime Video"
+      "Amazon Prime Video",
+      "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96a9f6e0-1128-c70c-e520-1986b41e8a1d"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96a9f6e0-1128-c70c-e520-1986b41e8a1d",
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96a9f6e0-1128-c70c-e520-1986b41e8a1d"
     },
     "verified": [
-      "Amazon Prime Video"
+      "Amazon Prime Video",
+      "Universal+ Amazon Channel"
     ]
   },
   "573699": {
@@ -4369,16 +4381,19 @@
   },
   "607": {
     "providers": [
+      "Apple TV Amazon Channel",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Sony One Amazon Channel"
     ],
     "urls": {
+      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.11e46da9-fb36-4e33-bc76-9eeb506c65b1",
       "HBO Max": "https://play.hbomax.com/show/1a67084e-9c2b-4c5a-b933-ce02847ca420",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.11e46da9-fb36-4e33-bc76-9eeb506c65b1",
       "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8aa9f73d-2907-2495-3206-6693688b48eb"
     },
     "verified": [
+      "Apple TV Amazon Channel",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Sony One Amazon Channel"
@@ -4430,24 +4445,21 @@
       "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel",
-      "Netflix",
-      "Telecine Amazon Channel"
+      "Netflix"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f72b-588f-f799-c4de-35da9d0f714b",
       "Globoplay": "https://globoplay.globo.com/o-ultimo-samurai/t/2bLDncQDBq/",
       "HBO Max": "https://play.hbomax.com/show/0bbbc3df-3f4c-45c6-928b-5155dd424187",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f72b-588f-f799-c4de-35da9d0f714b",
-      "Netflix": "https://www.netflix.com/title/60031274",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f72b-588f-f799-c4de-35da9d0f714b"
+      "Netflix": "https://www.netflix.com/title/60031274"
     },
     "verified": [
       "Amazon Prime Video",
       "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel",
-      "Netflix",
-      "Telecine Amazon Channel"
+      "Netflix"
     ]
   },
   "61791": {
@@ -4574,22 +4586,19 @@
       "Amazon Prime Video",
       "Globoplay",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Telecine Amazon Channel"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90a9f697-c89f-5246-cd34-886803553c6f",
       "Globoplay": "https://globoplay.globo.com/eu-sou-a-lenda/t/gJBXjYZdLC/",
       "HBO Max": "https://play.hbomax.com/show/489fcfaa-d5f3-4edf-8034-1549790a5b55",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90a9f697-c89f-5246-cd34-886803553c6f",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90a9f697-c89f-5246-cd34-886803553c6f"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90a9f697-c89f-5246-cd34-886803553c6f"
     },
     "verified": [
       "Amazon Prime Video",
       "Globoplay",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Telecine Amazon Channel"
+      "HBO Max Amazon Channel"
     ]
   },
   "652": {
@@ -4947,7 +4956,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GX9UQGJ4Z",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEQ523",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7501adcf-3dff-4a06-95e0-f16b73b52406"
     },
     "verified": [
@@ -5137,20 +5146,17 @@
     "providers": [
       "Amazon Prime Video",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Telecine Amazon Channel"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98a9f73a-f078-b2ed-17d1-91d6ab15b397",
       "HBO Max": "https://play.hbomax.com/show/621bb1a7-4684-4e42-bdc2-7c939e8798b4",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ffbea96-1727-423a-be89-81368ad6f6c1",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98a9f73a-f078-b2ed-17d1-91d6ab15b397"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ffbea96-1727-423a-be89-81368ad6f6c1"
     },
     "verified": [
       "Amazon Prime Video",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Telecine Amazon Channel"
+      "HBO Max Amazon Channel"
     ]
   },
   "781816": {
@@ -5762,31 +5768,40 @@
   "9340": {
     "providers": [
       "Globoplay",
-      "Telecine Amazon Channel"
+      "HBO Max",
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "Globoplay": "https://globoplay.globo.com/os-goonies/t/vHXrYZRWBG/",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f40ce267-4c2e-4155-a005-fb672ff81f74"
+      "HBO Max": "https://play.hbomax.com/show/ac984c7c-76d5-482e-9d5f-ddc21c0f0c3c",
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f40ce267-4c2e-4155-a005-fb672ff81f74"
     },
     "verified": [
       "Globoplay",
-      "Telecine Amazon Channel"
+      "HBO Max",
+      "HBO Max Amazon Channel"
     ]
   },
   "93456": {
     "providers": [
+      "Amazon Prime Video",
+      "Disney Plus",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58a9f6cc-d37f-7c76-e234-22212a166ad2",
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-545aa5f8-fdfb-482b-ba8d-1682f22cbc46",
       "HBO Max": "https://play.hbomax.com/show/22db3677-035f-4793-83b6-0d40643df12c",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58a9f6cc-d37f-7c76-e234-22212a166ad2",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58a9f6cc-d37f-7c76-e234-22212a166ad2",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58a9f6cc-d37f-7c76-e234-22212a166ad2"
     },
     "verified": [
+      "Amazon Prime Video",
+      "Disney Plus",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Telecine Amazon Channel",
