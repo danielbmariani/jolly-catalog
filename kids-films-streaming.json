@@ -1320,15 +1320,18 @@
   "140300": {
     "providers": [
       "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Telecine Amazon Channel",
+      "Universal+ Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deb0a816-b022-8b17-40cf-b862b7952e47",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deb0a816-b022-8b17-40cf-b862b7952e47"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deb0a816-b022-8b17-40cf-b862b7952e47",
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b0637b66-816d-4539-9670-61e4c0af92c2"
     },
     "verified": [
       "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Telecine Amazon Channel",
+      "Universal+ Amazon Channel"
     ]
   },
   "140607": {
@@ -1531,13 +1534,13 @@
   },
   "1579": {
     "providers": [
-      "Lionsgate+ Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Lionsgate+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ab37df9-60df-d8d6-3213-032066932958"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ab37df9-60df-d8d6-3213-032066932958"
     },
     "verified": [
-      "Lionsgate+ Amazon Channel"
+      "Amazon Prime Video"
     ]
   },
   "1585": {
@@ -1771,16 +1774,19 @@
   },
   "180": {
     "providers": [
+      "Apple TV",
       "Apple TV Amazon Channel",
       "Disney Plus",
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Apple TV": "https://tv.apple.com/br/movie/minority-report---a-nova-lei/umc.cmc.4e8pvt0eezl2rnq71x4nx3atn?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
       "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cab96ec2-d16f-62b5-f6e6-aa10a07333a9",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-d7a33237-f308-4e2f-b453-2f2b85cea651",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cab96ec2-d16f-62b5-f6e6-aa10a07333a9"
     },
     "verified": [
+      "Apple TV",
       "Apple TV Amazon Channel",
       "Disney Plus",
       "Universal+ Amazon Channel"
@@ -2035,13 +2041,16 @@
   },
   "228326": {
     "providers": [
-      "Disney Plus"
+      "Disney Plus",
+      "Netflix"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-d24147df-8bb0-430b-a9a6-58cc60c5b2da"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-d24147df-8bb0-430b-a9a6-58cc60c5b2da",
+      "Netflix": "https://www.netflix.com/title/70305898"
     },
     "verified": [
-      "Disney Plus"
+      "Disney Plus",
+      "Netflix"
     ]
   },
   "22843": {
@@ -2049,17 +2058,14 @@
   },
   "2300": {
     "providers": [
-      "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel"
     ],
     "urls": {
-      "Globoplay": "https://globoplay.globo.com/space-jam-o-jogo-do-seculo/t/ZJtsP7d5SM/",
       "HBO Max": "https://play.hbomax.com/show/911ef770-d719-451b-8ad5-95a15712df90",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb528b8-88c5-21b1-63fc-44cc29dc1c8a"
     },
     "verified": [
-      "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel"
     ]
@@ -2729,7 +2735,6 @@
       "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel",
-      "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel"
     ],
@@ -2737,7 +2742,6 @@
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78b680ff-76d5-f11d-300c-65263d116eaa",
       "Apple TV": "https://tv.apple.com/br/movie/jogador-n%C2%BA-1/umc.cmc.295lpojxtonf6dqc4za2i97lr?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
       "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78b680ff-76d5-f11d-300c-65263d116eaa",
-      "Globoplay": "https://globoplay.globo.com/jogador-n-1/t/9jpqPsskw9/",
       "HBO Max": "https://play.hbomax.com/show/09d36d79-eff3-4c2d-9300-bbd8ab11eaa5",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78b680ff-76d5-f11d-300c-65263d116eaa"
     },
@@ -2745,7 +2749,6 @@
       "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel",
-      "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel"
     ]
@@ -2915,13 +2918,16 @@
   },
   "364689": {
     "providers": [
-      "Disney Plus"
+      "Disney Plus",
+      "Netflix"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-c2460089-09ad-42ba-87f5-67a7b93d2046"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-c2460089-09ad-42ba-87f5-67a7b93d2046",
+      "Netflix": "https://www.netflix.com/title/80191879"
     },
     "verified": [
-      "Disney Plus"
+      "Disney Plus",
+      "Netflix"
     ]
   },
   "36557": {
@@ -3508,13 +3514,16 @@
   },
   "46195": {
     "providers": [
-      "Disney Plus"
+      "Disney Plus",
+      "Netflix"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-8f2b1ae4-13a8-4378-b853-01d928f45297"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-8f2b1ae4-13a8-4378-b853-01d928f45297",
+      "Netflix": "https://www.netflix.com/title/70138804"
     },
     "verified": [
-      "Disney Plus"
+      "Disney Plus",
+      "Netflix"
     ]
   },
   "471880": {
@@ -3589,16 +3598,13 @@
   },
   "4922": {
     "providers": [
-      "Amazon Prime Video",
-      "Globoplay"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b0dd59b8-6899-42dd-8afa-f77ff132aa7e",
-      "Globoplay": "https://globoplay.globo.com/o-curioso-caso-de-benjamin-button/t/PWZXSQw7wT/"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b0dd59b8-6899-42dd-8afa-f77ff132aa7e"
     },
     "verified": [
-      "Amazon Prime Video",
-      "Globoplay"
+      "Amazon Prime Video"
     ]
   },
   "4935": {
@@ -3630,15 +3636,18 @@
   "49444": {
     "providers": [
       "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Telecine Amazon Channel",
+      "Universal+ Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4ba6579-5d5f-935a-6972-e02d1792022a",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4ba6579-5d5f-935a-6972-e02d1792022a"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4ba6579-5d5f-935a-6972-e02d1792022a",
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53ecb263-1a81-48ee-b456-8db23847b4ec"
     },
     "verified": [
       "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Telecine Amazon Channel",
+      "Universal+ Amazon Channel"
     ]
   },
   "49519": {
@@ -4381,18 +4390,21 @@
   },
   "607": {
     "providers": [
+      "Apple TV",
       "Apple TV Amazon Channel",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Sony One Amazon Channel"
     ],
     "urls": {
+      "Apple TV": "https://tv.apple.com/br/movie/mib---homens-de-preto/umc.cmc.5blzgpf9anbm6xmrrsqnnai5e?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
       "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.11e46da9-fb36-4e33-bc76-9eeb506c65b1",
       "HBO Max": "https://play.hbomax.com/show/1a67084e-9c2b-4c5a-b933-ce02847ca420",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.11e46da9-fb36-4e33-bc76-9eeb506c65b1",
       "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8aa9f73d-2907-2495-3206-6693688b48eb"
     },
     "verified": [
+      "Apple TV",
       "Apple TV Amazon Channel",
       "HBO Max",
       "HBO Max Amazon Channel",
@@ -4442,21 +4454,18 @@
   "616": {
     "providers": [
       "Amazon Prime Video",
-      "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Netflix"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f72b-588f-f799-c4de-35da9d0f714b",
-      "Globoplay": "https://globoplay.globo.com/o-ultimo-samurai/t/2bLDncQDBq/",
       "HBO Max": "https://play.hbomax.com/show/0bbbc3df-3f4c-45c6-928b-5155dd424187",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f72b-588f-f799-c4de-35da9d0f714b",
       "Netflix": "https://www.netflix.com/title/60031274"
     },
     "verified": [
       "Amazon Prime Video",
-      "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Netflix"
@@ -4584,19 +4593,16 @@
   "6479": {
     "providers": [
       "Amazon Prime Video",
-      "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90a9f697-c89f-5246-cd34-886803553c6f",
-      "Globoplay": "https://globoplay.globo.com/eu-sou-a-lenda/t/gJBXjYZdLC/",
       "HBO Max": "https://play.hbomax.com/show/489fcfaa-d5f3-4edf-8034-1549790a5b55",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90a9f697-c89f-5246-cd34-886803553c6f"
     },
     "verified": [
       "Amazon Prime Video",
-      "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel"
     ]
@@ -5053,7 +5059,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-154b2e5c-fbe7-49b7-b6be-fd0e6c75651f"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-e6ef640e-787e-4477-aba4-9e05925ebac2"
     },
     "verified": [
       "Disney Plus"
@@ -5767,17 +5773,14 @@
   },
   "9340": {
     "providers": [
-      "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel"
     ],
     "urls": {
-      "Globoplay": "https://globoplay.globo.com/os-goonies/t/vHXrYZRWBG/",
       "HBO Max": "https://play.hbomax.com/show/ac984c7c-76d5-482e-9d5f-ddc21c0f0c3c",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f40ce267-4c2e-4155-a005-fb672ff81f74"
     },
     "verified": [
-      "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel"
     ]

@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -9,7 +9,7 @@
       "url": "https://www.rogerebert.com/reviews/minotaur-film-review-2026"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -17,12 +17,20 @@
       "url": "https://www.rogerebert.com/reviews/elsinore-andrew-scott-olivia-colman-film-review-2026"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
       "title": "Josephine",
       "url": "https://www.rogerebert.com/reviews/josephine-netflix-animated-film-review-2026"
+    },
+    {
+      "date": "2026-12-02",
+      "media_type": "movie",
+      "outlet": "The Guardian",
+      "rating": "4★",
+      "title": "Gondola",
+      "url": "https://www.theguardian.com/film/2026/dec/02/gondola-review-veit-helmer"
     },
     {
       "date": "2026-12-01",
@@ -6215,30 +6223,6 @@
       "rating": "4★",
       "title": "Sean Combs: The Reckoning",
       "url": "https://www.theguardian.com/tv-and-radio/2025/dec/02/sean-combs-the-reckoning-review-documentary-netflix"
-    },
-    {
-      "date": "2025-12-01",
-      "media_type": "tv",
-      "outlet": "The Guardian",
-      "rating": "4★",
-      "title": "The Marvellous Miniature Workshop",
-      "url": "https://www.theguardian.com/tv-and-radio/2025/dec/01/the-marvellous-miniature-workshop-bbc-review"
-    },
-    {
-      "date": "2025-12-01",
-      "media_type": "movie",
-      "outlet": "IndieWire",
-      "rating": "A",
-      "title": "Marty Supreme",
-      "url": "https://www.indiewire.com/criticism/movies/marty-supreme-movie-review-timothee-chalamet-a24-1235163722/"
-    },
-    {
-      "date": "2025-12-01",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "Marty Supreme",
-      "url": "https://www.rogerebert.com/reviews/marty-supreme-movie-review-2025"
     }
   ],
   "movie:tmdb:1434103": {
@@ -7878,13 +7862,13 @@
             "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.56bf57bc-6f3b-4cec-9d30-6ab7b71f977b&territory=BR",
             "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.56bf57bc-6f3b-4cec-9d30-6ab7b71f977b"
           },
-          "price": "9,90 R$",
+          "price": "14,90 R$",
           "provider": "Amazon Video",
           "quality": "_4K",
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": "2026-12-02"
+          "until": null
         },
         {
           "audio": [
@@ -7901,7 +7885,7 @@
             "tvos": "https://tv.apple.com/br/movie/dia-d/umc.cmc.1i56xrk36gdembwgd2qfll4qi?playableId=tvs.sbd.9001%3A1896826363",
             "web": "https://tv.apple.com/br/movie/dia-d/umc.cmc.1i56xrk36gdembwgd2qfll4qi?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1896826363"
           },
-          "price": "9,90 R$",
+          "price": "14,90 R$",
           "provider": "Apple TV Store",
           "quality": "_4K",
           "state": "trusted",
@@ -7936,13 +7920,13 @@
             "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.56bf57bc-6f3b-4cec-9d30-6ab7b71f977b&territory=BR",
             "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.56bf57bc-6f3b-4cec-9d30-6ab7b71f977b"
           },
-          "price": "29,90 R$",
+          "price": "49,90 R$",
           "provider": "Amazon Video",
           "quality": "_4K",
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": "2026-12-02"
+          "until": "2027-03-24"
         },
         {
           "audio": [
@@ -8396,9 +8380,37 @@
     "title": "Colin from Accounts",
     "tmdb_id": 203614,
     "watch": {
-      "offers": [],
-      "providers": [],
-      "urls": {}
+      "offers": [
+        {
+          "audio": [
+            "en",
+            "pt"
+          ],
+          "audio_pt": true,
+          "channel": "Universal+",
+          "host": "Prime Video",
+          "kind": "channel",
+          "links": {
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.d723d287-b7d7-4fcc-af2a-5ad1bfdb3086",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.d723d287-b7d7-4fcc-af2a-5ad1bfdb3086&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.d723d287-b7d7-4fcc-af2a-5ad1bfdb3086&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d723d287-b7d7-4fcc-af2a-5ad1bfdb3086"
+          },
+          "price": null,
+          "provider": "Universal+ Amazon Channel",
+          "quality": "HD",
+          "state": "verified",
+          "sub_pt": true,
+          "tech": "amazonuniversalplus",
+          "until": null
+        }
+      ],
+      "providers": [
+        "Universal+ Amazon Channel"
+      ],
+      "urls": {
+        "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d723d287-b7d7-4fcc-af2a-5ad1bfdb3086"
+      }
     },
     "year": 2022
   },
@@ -13858,7 +13870,7 @@
     "poster": "/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
     "recs": [
       {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/josephine-netflix-animated-film-review-2026"
@@ -14854,36 +14866,6 @@
     ],
     "title": "Young Mothers",
     "tmdb_id": 1242015,
-    "year": 2025
-  },
-  "tt32916440": {
-    "age": {
-      "classind": "16",
-      "source": "BR"
-    },
-    "genres": [
-      18,
-      53
-    ],
-    "media_type": "movie",
-    "original_title": "Marty Supreme",
-    "poster": "/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
-    "recs": [
-      {
-        "date": "2025-12-01",
-        "outlet": "IndieWire",
-        "rating": "A",
-        "url": "https://www.indiewire.com/criticism/movies/marty-supreme-movie-review-timothee-chalamet-a24-1235163722/"
-      },
-      {
-        "date": "2025-12-01",
-        "outlet": "RogerEbert.com",
-        "rating": "4★",
-        "url": "https://www.rogerebert.com/reviews/marty-supreme-movie-review-2025"
-      }
-    ],
-    "title": "Marty Supreme",
-    "tmdb_id": 1317288,
     "year": 2025
   },
   "tt32928666": {
@@ -19770,27 +19752,6 @@
     "tmdb_id": 1473148,
     "year": 2026
   },
-  "tt37024887": {
-    "age": null,
-    "genres": [
-      99,
-      10767
-    ],
-    "media_type": "tv",
-    "original_title": "The Marvellous Miniature Workshop",
-    "poster": "/sjgRxXLM4fTNwEABcHavghZ89Fb.jpg",
-    "recs": [
-      {
-        "date": "2025-12-01",
-        "outlet": "The Guardian",
-        "rating": "4★",
-        "url": "https://www.theguardian.com/tv-and-radio/2025/dec/01/the-marvellous-miniature-workshop-bbc-review"
-      }
-    ],
-    "title": "The Marvellous Miniature Workshop",
-    "tmdb_id": 306217,
-    "year": 2025
-  },
   "tt37107071": {
     "age": null,
     "genres": [
@@ -19827,7 +19788,7 @@
     "poster": "/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
     "recs": [
       {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/minotaur-film-review-2026"
@@ -20075,7 +20036,7 @@
     "poster": "/mTd1B0Nq4vwMRilsf7eGNpdGIrv.jpg",
     "recs": [
       {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/elsinore-andrew-scott-olivia-colman-film-review-2026"
