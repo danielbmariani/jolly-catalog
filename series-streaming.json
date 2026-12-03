@@ -708,7 +708,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZ7D00",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GK9U353V4",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd4b5aab-b901-4620-abc7-a476190a00ef"
     },
     "verified": [
@@ -1581,15 +1581,7 @@
     ]
   },
   "tt13309742": {
-    "providers": [
-      "Netflix"
-    ],
-    "urls": {
-      "Netflix": "https://www.netflix.com/title/81144203"
-    },
-    "verified": [
-      "Netflix"
-    ]
+    "providers": []
   },
   "tt13314510": {
     "providers": []
@@ -1647,7 +1639,7 @@
       "Paramount Plus Premium": "https://www.paramountplus.com/shows/rupauls-drag-race/video/moYKZo8bTgcdGPuwfRJM9x9_824Hpa47/rupaul-s-drag-race-drag-on-a-dime?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f162756e-ffa3-4b33-9043-f5a75474bf05",
       "Pluto TV": "https://pluto.tv/on-demand/series/rupauls-drag-race-br/season/1/episode/drag-de-um-centavo-2008-1-1",
-      "WOW Presents Plus": "https://www.wowpresentsplus.com/rupaul-s-drag-race-lip-syncs"
+      "WOW Presents Plus": "https://www.wowpresentsplus.com/rupaul-s-drag-race-2"
     },
     "verified": [
       "Paramount Plus Apple TV channel",
@@ -3055,7 +3047,7 @@
       "The Great Courses Signature Collection Amazon Channel"
     ],
     "urls": {
-      "The Great Courses Signature Collection Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.18ba00db-d308-741c-a5a5-35a2d7c4e6b9"
+      "The Great Courses Signature Collection Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2bc63b0-75f2-35ee-7047-2cc4a4dcbae8"
     },
     "verified": [
       "The Great Courses Signature Collection Amazon Channel"
@@ -3726,22 +3718,19 @@
       "Crunchyroll",
       "Crunchyroll Amazon Channel",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Netflix"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "Crunchyroll": "https://www.crunchyroll.com/watch/G7PU3PQN3",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
-      "Netflix": "https://www.netflix.com/title/81736884"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98"
     },
     "verified": [
       "Crunchyroll",
       "Crunchyroll Amazon Channel",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Netflix"
+      "HBO Max Amazon Channel"
     ]
   },
   "tt30252752": {
@@ -4680,7 +4669,7 @@
       "Netflix"
     ],
     "urls": {
-      "Netflix": "https://www.netflix.com/title/82939566"
+      "Netflix": "https://www.netflix.com/title/80057281"
     },
     "verified": [
       "Netflix"

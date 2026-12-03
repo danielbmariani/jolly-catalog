@@ -1169,7 +1169,7 @@
       "Univer Video"
     ],
     "urls": {
-      "Univer Video": "https://www.univervideo.com/movie/october-sky"
+      "Univer Video": "https://www.univervideo.com/pt/watch/movie/october-sky"
     }
   },
   "13475": {
@@ -1408,7 +1408,7 @@
     ],
     "urls": {
       "Disney Plus": "https://www.disneyplus.com/browse/entity-8766334b-2f52-44c4-aa6c-89879be1fe8b",
-      "Univer Video": "https://www.univervideo.com/movie/kingdom-of-heaven"
+      "Univer Video": "https://www.univervideo.com/pt/watch/movie/kingdom-of-heaven"
     },
     "verified": [
       "Disney Plus"
@@ -2630,7 +2630,7 @@
     ],
     "urls": {
       "Disney Plus": "https://www.disneyplus.com/browse/entity-f76d0075-f83a-4279-aebc-d2f5c447aefb",
-      "Univer Video": "https://www.univervideo.com/movie/queen-of-katwe"
+      "Univer Video": "https://www.univervideo.com/pt/watch/movie/queen-of-katwe"
     },
     "verified": [
       "Disney Plus"
@@ -3003,7 +3003,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ESES",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     },
     "verified": [
@@ -5626,11 +5626,19 @@
   },
   "8844": {
     "providers": [
-      "HBO Max"
+      "HBO Max",
+      "Netflix",
+      "Sony One Amazon Channel"
     ],
     "urls": {
-      "HBO Max": "https://play.hbomax.com/show/fdf4a03d-07e3-49f1-a159-183e301d0393"
-    }
+      "HBO Max": "https://play.hbomax.com/show/fdf4a03d-07e3-49f1-a159-183e301d0393",
+      "Netflix": "https://www.netflix.com/title/660954",
+      "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.94a9f6c2-edbe-6132-d4d8-5ff6d528ee7b"
+    },
+    "verified": [
+      "Netflix",
+      "Sony One Amazon Channel"
+    ]
   },
   "893366": {
     "providers": []
@@ -5698,7 +5706,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZXXWP",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GEVUZXXKX",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -6180,7 +6188,7 @@
     ],
     "urls": {
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44b4ce8e-4093-a196-ad1d-24ecf26178a1",
-      "Univer Video": "https://www.univervideo.com/movie/the-prince-of-egypt"
+      "Univer Video": "https://www.univervideo.com/pt/watch/movie/the-prince-of-egypt"
     },
     "verified": [
       "Telecine Amazon Channel"

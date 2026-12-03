@@ -429,7 +429,7 @@
     ],
     "urls": {
       "Apple TV": "https://tv.apple.com/br/movie/a-arte-de-ser-heumann/umc.cmc.5gf63v7zj97yiozkpj26lpy55?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
-      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6a1d9a1a-28a2-41bd-a040-307fe03a6405"
+      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb5bf8f-b2a8-4723-be31-8cb088507a4d"
     }
   },
   "1051": {
@@ -1744,9 +1744,6 @@
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/"
     }
   },
-  "119023": {
-    "providers": []
-  },
   "11906": {
     "providers": [
       "Oldflix"
@@ -2312,7 +2309,7 @@
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144ES419",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144DEDE",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-b8b65a37-0205-4771-bd07-24b5c4406034",
       "HBO Max": "https://play.hbomax.com/show/291804e2-d281-4934-97f5-5d305fd845fc",
@@ -2429,7 +2426,7 @@
       "Univer Video"
     ],
     "urls": {
-      "Univer Video": "https://www.univervideo.com/movie/october-sky"
+      "Univer Video": "https://www.univervideo.com/pt/watch/movie/october-sky"
     }
   },
   "13475": {
@@ -2960,6 +2957,7 @@
   },
   "143": {
     "providers": [
+      "JustWatch TV Beta",
       "Plex"
     ],
     "urls": {
@@ -3020,9 +3018,6 @@
   "1437396": {
     "providers": []
   },
-  "1437696": {
-    "providers": []
-  },
   "144": {
     "providers": [
       "Looke Amazon Channel"
@@ -3060,7 +3055,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-24ff6801-575d-45d4-a157-e95f4499e161"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-7534d4ac-d936-41cc-a2fb-37af15694964"
     }
   },
   "145": {
@@ -3339,7 +3334,7 @@
     ],
     "urls": {
       "Disney Plus": "https://www.disneyplus.com/browse/entity-8766334b-2f52-44c4-aa6c-89879be1fe8b",
-      "Univer Video": "https://www.univervideo.com/movie/kingdom-of-heaven"
+      "Univer Video": "https://www.univervideo.com/pt/watch/movie/kingdom-of-heaven"
     }
   },
   "1496491": {
@@ -4636,7 +4631,7 @@
     ],
     "urls": {
       "Disney Plus": "https://www.disneyplus.com/browse/entity-cc282e22-c01d-4c58-b4a3-bcaf59249345",
-      "Univer Video": "https://www.univervideo.com/movie/braveheart-1"
+      "Univer Video": "https://www.univervideo.com/pt/watch/movie/braveheart-1"
     }
   },
   "1976": {
@@ -5208,6 +5203,7 @@
       "Artiflix",
       "Belas Artes à La Carte",
       "Cindie Amazon Channel",
+      "JustWatch TV Beta",
       "Looke",
       "NetMovies",
       "Oldflix",
@@ -5633,6 +5629,7 @@
   "25364": {
     "providers": [
       "Belas Artes à La Carte",
+      "JustWatch TV Beta",
       "Plex"
     ],
     "urls": {
@@ -7142,7 +7139,7 @@
     ],
     "urls": {
       "Disney Plus": "https://www.disneyplus.com/browse/entity-f76d0075-f83a-4279-aebc-d2f5c447aefb",
-      "Univer Video": "https://www.univervideo.com/movie/queen-of-katwe"
+      "Univer Video": "https://www.univervideo.com/pt/watch/movie/queen-of-katwe"
     }
   },
   "31767": {
@@ -7530,7 +7527,8 @@
   },
   "3596": {
     "providers": [
-      "Artiflix"
+      "Artiflix",
+      "JustWatch TV Beta"
     ]
   },
   "359724": {
@@ -7815,7 +7813,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ESES",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     }
   },
@@ -8346,7 +8344,7 @@
     ],
     "urls": {
       "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6765f2cb-c0d6-4668-90a9-1e98b6f5e46c",
-      "Univer Video": "https://www.univervideo.com/movie/the-pianist"
+      "Univer Video": "https://www.univervideo.com/pt/watch/movie/the-pianist"
     }
   },
   "4232": {
@@ -8370,7 +8368,7 @@
     ],
     "urls": {
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40a9f71f-f0bd-7bc6-0201-334a2157c92b",
-      "Univer Video": "https://www.univervideo.com/movie/a-lista-de-schindler"
+      "Univer Video": "https://www.univervideo.com/pt/watch/movie/a-lista-de-schindler"
     }
   },
   "425": {
@@ -8413,7 +8411,9 @@
     "providers": []
   },
   "42536": {
-    "providers": []
+    "providers": [
+      "JustWatch TV Beta"
+    ]
   },
   "426": {
     "providers": [
@@ -10862,6 +10862,7 @@
   "626": {
     "providers": [
       "Bloodstream",
+      "JustWatch TV Beta",
       "Telecine Amazon Channel"
     ],
     "urls": {
@@ -12359,11 +12360,13 @@
   },
   "790": {
     "providers": [
+      "Belas Artes à La Carte",
       "Looke",
       "Looke Amazon Channel",
       "NetMovies"
     ],
     "urls": {
+      "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Looke": "https://www.looke.com.br/detalhes/285140",
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1b543b8c-4fd2-4731-b8cb-20b61c9af0b6",
       "NetMovies": "https://www.netmovies.com.br/filmes/285140"
@@ -13353,12 +13356,14 @@
     "providers": [
       "HBO Max",
       "HBO Max Amazon Channel",
-      "Looke"
+      "Looke",
+      "Sony One Amazon Channel"
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/cb60488a-12c8-4b04-8d2d-c1baa4951c8f",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.539d3e00-ac23-460c-b8ad-161197192788",
-      "Looke": "https://www.looke.com.br/detalhes/369550"
+      "Looke": "https://www.looke.com.br/detalhes/369550",
+      "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.539d3e00-ac23-460c-b8ad-161197192788"
     }
   },
   "8810": {
@@ -13391,10 +13396,14 @@
   },
   "8844": {
     "providers": [
-      "HBO Max"
+      "HBO Max",
+      "Netflix",
+      "Sony One Amazon Channel"
     ],
     "urls": {
-      "HBO Max": "https://play.hbomax.com/show/fdf4a03d-07e3-49f1-a159-183e301d0393"
+      "HBO Max": "https://play.hbomax.com/show/fdf4a03d-07e3-49f1-a159-183e301d0393",
+      "Netflix": "https://www.netflix.com/title/660954",
+      "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.94a9f6c2-edbe-6132-d4d8-5ff6d528ee7b"
     }
   },
   "885": {
@@ -13664,7 +13673,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZXXWP",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GEVUZXXKX",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -14520,7 +14529,7 @@
     ],
     "urls": {
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44b4ce8e-4093-a196-ad1d-24ecf26178a1",
-      "Univer Video": "https://www.univervideo.com/movie/the-prince-of-egypt"
+      "Univer Video": "https://www.univervideo.com/pt/watch/movie/the-prince-of-egypt"
     }
   },
   "984": {
@@ -14652,7 +14661,7 @@
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Looke": "https://www.looke.com.br/detalhes/212330",
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bf1fab94-f318-41b8-b47a-65e03599c1a9",
-      "NetMovies": "https://www.netmovies.com.br/filmes/43290",
+      "NetMovies": "https://www.netmovies.com.br/filmes/212330",
       "Plex": "https://watch.plex.tv/movie/stagecoach-1939?autoplay=1",
       "Pluto TV": "https://pluto.tv/on-demand/movies/stagecoah-br-1939-1-1",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bf1fab94-f318-41b8-b47a-65e03599c1a9"

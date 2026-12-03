@@ -2076,30 +2076,6 @@
       },
       {
         "audio": [
-          "en",
-          "es",
-          "pt"
-        ],
-        "audio_pt": true,
-        "channel": null,
-        "host": null,
-        "kind": "free",
-        "links": {
-          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.5018bf1d-4739-40af-8486-d73fe5e618e0",
-          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.5018bf1d-4739-40af-8486-d73fe5e618e0&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.5018bf1d-4739-40af-8486-d73fe5e618e0&territory=BR",
-          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5018bf1d-4739-40af-8486-d73fe5e618e0"
-        },
-        "price": null,
-        "provider": "Amazon Prime Video",
-        "quality": "HD",
-        "state": "verified",
-        "sub_pt": false,
-        "tech": "amazonprimevideo",
-        "until": "2027-01-01"
-      },
-      {
-        "audio": [
           "pt"
         ],
         "audio_pt": true,
@@ -8867,10 +8843,10 @@
         "host": null,
         "kind": "included",
         "links": {
-          "android": "https://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0",
-          "androidtv": "intent://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0#Intent;launchFlags=0x00800000;scheme=https;end",
-          "tvos": "https://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0",
-          "web": "https://www.disneyplus.com/browse/entity-25405af5-cf5d-41fe-b5de-20c2f080571b"
+          "android": "https://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7",
+          "androidtv": "intent://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7#Intent;launchFlags=0x00800000;scheme=https;end",
+          "tvos": "https://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7",
+          "web": "https://www.disneyplus.com/browse/entity-626e02ea-e139-4f45-995a-6856848d0f2f"
         },
         "price": null,
         "provider": "Disney Plus",
