@@ -319,7 +319,7 @@
       "Libreflix": "https://libreflix.org/i/night-of-the-living-dead",
       "Looke": "https://www.looke.com.br/detalhes/127009",
       "NetMovies": "https://www.netmovies.com.br/filmes/127009",
-      "Plex": "https://watch.plex.tv/movie/night-of-the-living-dead-1968?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/night-of-the-living-dead-1968?catalog=1&autoplay=1",
       "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f78e-2fe9-7bcf-a33b-d5c22dd702f3"
     }
   },
@@ -335,7 +335,7 @@
     ],
     "urls": {
       "Disney Plus": "https://www.disneyplus.com/browse/entity-f8a68a49-f7c3-417d-baed-1ff7c7b862de",
-      "Plex": "https://watch.plex.tv/movie/lady-and-the-tramp-1955?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/lady-and-the-tramp-1955?catalog=1&autoplay=1"
     }
   },
   "10386": {
@@ -429,7 +429,7 @@
     ],
     "urls": {
       "Apple TV": "https://tv.apple.com/br/movie/a-arte-de-ser-heumann/umc.cmc.5gf63v7zj97yiozkpj26lpy55?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
-      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb5bf8f-b2a8-4723-be31-8cb088507a4d"
+      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6a7e5edf-d1c8-4551-993d-c27004458c7d"
     }
   },
   "1051": {
@@ -482,7 +482,12 @@
     "providers": []
   },
   "1058424": {
-    "providers": []
+    "providers": [
+      "MUBI Amazon Channel"
+    ],
+    "urls": {
+      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.12c3bed9-da6b-43bc-86ae-bf0e6ac10167"
+    }
   },
   "105864": {
     "providers": [
@@ -753,7 +758,7 @@
     "urls": {
       "Looke": "https://www.looke.com.br/detalhes/43266",
       "NetMovies": "https://www.netmovies.com.br/filmes/43266",
-      "Plex": "https://watch.plex.tv/movie/the-killer-1989?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/the-killer-1989?catalog=1&autoplay=1"
     }
   },
   "1084242": {
@@ -873,7 +878,7 @@
       "Filmicca": "https://assista.filmicca.com.br/watch/19ef5b11-603d-4f73-9754-194cf84c1c7a",
       "Looke": "https://www.looke.com.br/detalhes/127393",
       "NetMovies": "https://www.netmovies.com.br/filmes/127393",
-      "Plex": "https://watch.plex.tv/movie/the-third-man-1949?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/the-third-man-1949?catalog=1&autoplay=1"
     }
   },
   "109445": {
@@ -2309,7 +2314,7 @@
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144DEDE",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144RURU",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-b8b65a37-0205-4771-bd07-24b5c4406034",
       "HBO Max": "https://play.hbomax.com/show/291804e2-d281-4934-97f5-5d305fd845fc",
@@ -2359,7 +2364,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/ferngully-the-last-rainforest-1992?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/ferngully-the-last-rainforest-1992?catalog=1&autoplay=1"
     }
   },
   "1327819": {
@@ -2453,7 +2458,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/gaslight-1944?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/gaslight-1944?catalog=1&autoplay=1"
     }
   },
   "1354518": {
@@ -2481,7 +2486,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/my-man-godfrey-1936?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/my-man-godfrey-1936?catalog=1&autoplay=1"
     }
   },
   "135624": {
@@ -2503,7 +2508,7 @@
     ],
     "urls": {
       "Oldflix": "https://www.oldflix.com.br/title/play/58ee51cad5a0d11a848c2580",
-      "Plex": "https://watch.plex.tv/movie/labyrinth-1986?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/labyrinth-1986?catalog=1&autoplay=1",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76a9f742-9562-69cc-0eca-569b042089c5"
     }
   },
@@ -2736,7 +2741,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/the-mirror-1975?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/the-mirror-1975?catalog=1&autoplay=1"
     }
   },
   "139649": {
@@ -2891,7 +2896,7 @@
     "urls": {
       "Bloodstream": "https://bloodstreamtv.com/show-details/dark-star?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
       "Cultpix": "https://www.cultpix.com/movie/dark-star/825",
-      "Plex": "https://watch.plex.tv/movie/dark-star-1974?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/dark-star-1974?catalog=1&autoplay=1"
     }
   },
   "1412": {
@@ -2961,7 +2966,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/all-quiet-on-the-western-front-1930?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/all-quiet-on-the-western-front-1930?catalog=1&autoplay=1"
     }
   },
   "1430": {
@@ -3055,7 +3060,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-7534d4ac-d936-41cc-a2fb-37af15694964"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-09aa241f-b771-4323-a7ac-e2dae4f3782e"
     }
   },
   "145": {
@@ -3190,7 +3195,7 @@
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fa3a9b32-d196-4cb0-b406-01141dc87220",
-      "Plex": "https://watch.plex.tv/movie/man-of-the-west-1958?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/man-of-the-west-1958?catalog=1&autoplay=1"
     }
   },
   "14675": {
@@ -3223,7 +3228,7 @@
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Oldflix": "https://www.oldflix.com.br/title/play/59ee440b433c4c0bcc04e905",
-      "Plex": "https://watch.plex.tv/movie/ugetsu-1953?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/ugetsu-1953?catalog=1&autoplay=1"
     }
   },
   "147": {
@@ -3266,7 +3271,7 @@
       "Looke": "https://www.looke.com.br/detalhes/357571",
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.87db4387-165d-40cd-8c0a-c6dde0aae5b7",
       "NetMovies": "https://www.netmovies.com.br/filmes/357571",
-      "Plex": "https://watch.plex.tv/movie/touch-of-evil-1958?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/touch-of-evil-1958?catalog=1&autoplay=1"
     }
   },
   "1480382": {
@@ -3345,7 +3350,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/mockbuster-2026?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/mockbuster-2026?catalog=1&autoplay=1"
     }
   },
   "149870": {
@@ -3751,7 +3756,7 @@
       "Bloodstream": "https://bloodstreamtv.com/show-details/carnivalofsouls?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
       "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8f5a0c2-7eee-4c25-af61-116a42343383",
       "Cultpix": "https://www.cultpix.com/movie/carnival-of-souls/2350",
-      "Plex": "https://watch.plex.tv/movie/carnival-of-souls-1962?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/carnival-of-souls-1962?catalog=1&autoplay=1",
       "Pluto TV": "https://pluto.tv/on-demand/movies/carnival-of-souls-br-1961-1-1"
     }
   },
@@ -4127,7 +4132,12 @@
     "providers": []
   },
   "1732479": {
-    "providers": []
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/81908710"
+    }
   },
   "173443": {
     "providers": [
@@ -4315,7 +4325,7 @@
     "urls": {
       "Arte Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.62ea623d-a4c2-48a3-a3d6-77eea1d2128e",
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "Plex": "https://watch.plex.tv/movie/tokyo-story-1953?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/tokyo-story-1953?catalog=1&autoplay=1"
     }
   },
   "181619": {
@@ -4704,7 +4714,7 @@
     ],
     "urls": {
       "Oldflix": "https://www.oldflix.com.br/title/play/5a16e23ea9d3610c74720fc3",
-      "Plex": "https://watch.plex.tv/movie/deep-red-1975?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/deep-red-1975?catalog=1&autoplay=1"
     }
   },
   "2013": {
@@ -4818,7 +4828,7 @@
     ],
     "urls": {
       "Libreflix": "https://libreflix.org/i/sita-sings-the-blue",
-      "Plex": "https://watch.plex.tv/movie/sita-sings-the-blues-2008?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/sita-sings-the-blues-2008?catalog=1&autoplay=1"
     }
   },
   "20530": {
@@ -4832,7 +4842,7 @@
       "Arte Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2d4c6623-5336-4ff3-b399-c6045eccb9a0",
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Oldflix": "https://www.oldflix.com.br/title/play/5a0ddf38a9d3610c741aeb34",
-      "Plex": "https://watch.plex.tv/movie/late-spring-1949?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/late-spring-1949?catalog=1&autoplay=1"
     }
   },
   "20532": {
@@ -4842,7 +4852,7 @@
     ],
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "Plex": "https://watch.plex.tv/movie/sansho-the-bailiff-1954?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/sansho-the-bailiff-1954?catalog=1&autoplay=1"
     }
   },
   "20537": {
@@ -5357,7 +5367,7 @@
       "Reserva Imovision"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/salt-of-the-earth-1954?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/salt-of-the-earth-1954?catalog=1&autoplay=1",
       "Reserva Imovision": "https://reservaimovision.com.br/programs/o-sal-da-terra"
     }
   },
@@ -5634,7 +5644,7 @@
     ],
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "Plex": "https://watch.plex.tv/movie/ace-in-the-hole-1951?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/ace-in-the-hole-1951?catalog=1&autoplay=1"
     }
   },
   "25376": {
@@ -5676,7 +5686,7 @@
     ],
     "urls": {
       "Cultpix": "https://www.cultpix.com/movie/shock-corridor/1662",
-      "Plex": "https://watch.plex.tv/movie/shock-corridor-1963?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/shock-corridor-1963?catalog=1&autoplay=1"
     }
   },
   "25508": {
@@ -5730,7 +5740,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/the-flight-before-christmas-2008?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/the-flight-before-christmas-2008?catalog=1&autoplay=1"
     }
   },
   "25768": {
@@ -5742,13 +5752,11 @@
   "258480": {
     "providers": [
       "Amazon Prime Video",
-      "Cindie Amazon Channel",
-      "Runtime"
+      "Cindie Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90aa67d0-d827-951e-2cba-4c1f72ea07e2",
-      "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90aa67d0-d827-951e-2cba-4c1f72ea07e2",
-      "Runtime": "https://runtime.tv/node/26674"
+      "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90aa67d0-d827-951e-2cba-4c1f72ea07e2"
     }
   },
   "25904": {
@@ -5771,7 +5779,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/pickup-on-south-street-1953?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/pickup-on-south-street-1953?catalog=1&autoplay=1"
     }
   },
   "260": {
@@ -5786,7 +5794,7 @@
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Looke": "https://www.looke.com.br/detalhes/126874",
-      "Plex": "https://watch.plex.tv/movie/the-39-steps-1935?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/the-39-steps-1935?catalog=1&autoplay=1",
       "Pluto TV": "https://pluto.tv/on-demand/movies/39-degraus-br-1934-1-1"
     }
   },
@@ -5844,7 +5852,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/come-drink-with-me-1966?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/come-drink-with-me-1966?catalog=1&autoplay=1"
     }
   },
   "26302": {
@@ -6086,7 +6094,7 @@
       "Looke": "https://www.looke.com.br/detalhes/252259",
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76a9f67c-a025-462e-5b11-c25fbf8d634e",
       "NetMovies": "https://www.netmovies.com.br/filmes/252259",
-      "Plex": "https://watch.plex.tv/movie/mrs-miniver-1942?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/mrs-miniver-1942?catalog=1&autoplay=1"
     }
   },
   "27374": {
@@ -6136,7 +6144,7 @@
     ],
     "urls": {
       "Bloodstream": "https://bloodstreamtv.com/show-details/the-unknown?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-      "Plex": "https://watch.plex.tv/movie/the-unknown-1927?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/the-unknown-1927?catalog=1&autoplay=1"
     }
   },
   "27517": {
@@ -6242,7 +6250,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/little-caesar-1931?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/little-caesar-1931?catalog=1&autoplay=1"
     }
   },
   "279": {
@@ -6280,7 +6288,7 @@
     ],
     "urls": {
       "Oldflix": "https://www.oldflix.com.br/title/play/58ef8ddcd5a0d11a848f8c55",
-      "Plex": "https://watch.plex.tv/movie/black-sabbath-1963?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/black-sabbath-1963?catalog=1&autoplay=1"
     }
   },
   "28049": {
@@ -6289,7 +6297,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/kill-baby-kill-1966?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/kill-baby-kill-1966?catalog=1&autoplay=1"
     }
   },
   "28162": {
@@ -6456,7 +6464,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/the-thief-of-bagdad-1924?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/the-thief-of-bagdad-1924?catalog=1&autoplay=1"
     }
   },
   "28978": {
@@ -6641,7 +6649,7 @@
       "Looke": "https://www.looke.com.br/detalhes/252440",
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a5d7169f-7c75-455e-b9b8-f27e7b0f9047",
       "NetMovies": "https://www.netmovies.com.br/filmes/252440",
-      "Plex": "https://watch.plex.tv/movie/notorious-1946?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/notorious-1946?catalog=1&autoplay=1",
       "Pluto TV": "https://pluto.tv/on-demand/movies/interludio-br-1945-1-1"
     }
   },
@@ -6663,7 +6671,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/a-chinese-ghost-story-1987?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/a-chinese-ghost-story-1987?catalog=1&autoplay=1"
     }
   },
   "30497": {
@@ -6687,7 +6695,7 @@
     ],
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "Plex": "https://watch.plex.tv/movie/intolerance-1916?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/intolerance-1916?catalog=1&autoplay=1"
     }
   },
   "3060": {
@@ -6696,7 +6704,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/the-big-parade-1925?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/the-big-parade-1925?catalog=1&autoplay=1"
     }
   },
   "3062": {
@@ -7044,7 +7052,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/a-nous-la-liberte-1931?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/a-nous-la-liberte-1931?catalog=1&autoplay=1"
     }
   },
   "31516": {
@@ -8033,7 +8041,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/peking-opera-blues-1986?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/peking-opera-blues-1986?catalog=1&autoplay=1"
     }
   },
   "398818": {
@@ -8404,7 +8412,7 @@
       "Looke": "https://www.looke.com.br/detalhes/43275",
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1601f5a0-62ef-4510-9a9d-3cb1ffe1843b",
       "NetMovies": "https://www.netmovies.com.br/filmes/43275",
-      "Plex": "https://watch.plex.tv/movie/gullivers-travels-1939?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/gullivers-travels-1939?catalog=1&autoplay=1"
     }
   },
   "42522": {
@@ -8548,7 +8556,7 @@
     ],
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "Plex": "https://watch.plex.tv/movie/the-life-of-oharu-1952?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/the-life-of-oharu-1952?catalog=1&autoplay=1"
     }
   },
   "43376": {
@@ -8892,7 +8900,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/the-story-of-the-last-chrysanthemum-1939?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/the-story-of-the-last-chrysanthemum-1939?catalog=1&autoplay=1"
     }
   },
   "461615": {
@@ -8921,7 +8929,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/earth-1930?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/earth-1930?catalog=1&autoplay=1"
     }
   },
   "466": {
@@ -8999,7 +9007,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/floating-weeds-1959?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/floating-weeds-1959?catalog=1&autoplay=1"
     }
   },
   "46919": {
@@ -9490,7 +9498,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/an-autumn-afternoon-1962?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/an-autumn-afternoon-1962?catalog=1&autoplay=1"
     }
   },
   "508422": {
@@ -9594,7 +9602,7 @@
     ],
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "Plex": "https://watch.plex.tv/movie/obsession-1943?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/obsession-1943?catalog=1&autoplay=1"
     }
   },
   "5156": {
@@ -9640,7 +9648,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/the-only-son-1936?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/the-only-son-1936?catalog=1&autoplay=1"
     }
   },
   "521": {
@@ -9809,7 +9817,7 @@
     "urls": {
       "Looke": "https://www.looke.com.br/detalhes/7705",
       "NetMovies": "https://www.netmovies.com.br/filmes/7705",
-      "Plex": "https://watch.plex.tv/movie/the-man-with-the-golden-arm-1955?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/the-man-with-the-golden-arm-1955?catalog=1&autoplay=1",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.27bdbc39-51f0-46bc-b0c3-3a61a10a5510"
     }
   },
@@ -9824,7 +9832,7 @@
     "urls": {
       "Looke": "https://www.looke.com.br/detalhes/7960",
       "NetMovies": "https://www.netmovies.com.br/filmes/7960",
-      "Plex": "https://watch.plex.tv/movie/blackmail-1929?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/blackmail-1929?catalog=1&autoplay=1"
     }
   },
   "543033": {
@@ -9861,7 +9869,7 @@
     "urls": {
       "Arte Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2415615b-f82c-4120-a82f-7f06db815cd9",
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "Plex": "https://watch.plex.tv/movie/rashomon-1950?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/rashomon-1950?catalog=1&autoplay=1"
     }
   },
   "550": {
@@ -10172,7 +10180,7 @@
     "urls": {
       "Bloodstream": "https://bloodstreamtv.com/show-details/haxan-witchcraft-through-the-ages?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
       "Cultpix": "https://www.cultpix.com/movie/haxan/2348",
-      "Plex": "https://watch.plex.tv/movie/haxan-1922?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/haxan-1922?catalog=1&autoplay=1"
     }
   },
   "5729": {
@@ -10180,7 +10188,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/lage-dor-1930?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/lage-dor-1930?catalog=1&autoplay=1"
     }
   },
   "573": {
@@ -10285,7 +10293,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/pather-panchali-1955?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/pather-panchali-1955?catalog=1&autoplay=1"
     }
   },
   "581": {
@@ -10478,7 +10486,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/deep-end-1970?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/deep-end-1970?catalog=1&autoplay=1"
     }
   },
   "595": {
@@ -10567,7 +10575,7 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3504672f-1070-400f-a088-26c496b02b3b"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.18020ca2-6414-4515-a842-b5c68ba79e51"
     }
   },
   "59990": {
@@ -10907,7 +10915,7 @@
     ],
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "Plex": "https://watch.plex.tv/movie/sunrise-1927?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/sunrise-1927?catalog=1&autoplay=1"
     }
   },
   "633844": {
@@ -11134,7 +11142,7 @@
       "MUBI": "https://mubi.com/films/nosferatu",
       "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3a428415-b2c9-4339-8191-6370950a6d94",
       "NetMovies": "https://www.netmovies.com.br/filmes/126873",
-      "Plex": "https://watch.plex.tv/movie/nosferatu-1922?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/nosferatu-1922?catalog=1&autoplay=1",
       "Pluto TV": "https://pluto.tv/on-demand/movies/nosferatu-br-1921-1-1",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3a428415-b2c9-4339-8191-6370950a6d94"
     }
@@ -11238,7 +11246,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/kill-it-and-leave-this-town-2020?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/kill-it-and-leave-this-town-2020?catalog=1&autoplay=1"
     }
   },
   "664996": {
@@ -11296,7 +11304,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/nanook-of-the-north-1922?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/nanook-of-the-north-1922?catalog=1&autoplay=1"
     }
   },
   "670": {
@@ -11622,7 +11630,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/our-hospitality-1923?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/our-hospitality-1923?catalog=1&autoplay=1"
     }
   },
   "70160": {
@@ -11848,7 +11856,7 @@
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Filmzie": "https://filmzie.com/content/the-bigamist-1953",
       "Oldflix": "https://www.oldflix.com.br/title/play/6047be18882bf74cb99c382d",
-      "Plex": "https://watch.plex.tv/movie/the-bigamist-1953?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/the-bigamist-1953?catalog=1&autoplay=1"
     }
   },
   "741335": {
@@ -11938,14 +11946,6 @@
     ],
     "urls": {
       "Filmelier Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ea9f73c-5e2d-b91a-7c49-7f9ff8e5a94f"
-    }
-  },
-  "7484": {
-    "providers": [
-      "Netflix"
-    ],
-    "urls": {
-      "Netflix": "https://www.netflix.com/title/70043308"
     }
   },
   "74879": {
@@ -12268,7 +12268,7 @@
     "urls": {
       "Bloodstream": "https://bloodstreamtv.com/show-details/vampyr?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
       "Filmicca": "https://assista.filmicca.com.br/watch/e6a88957-c677-4b9b-89fd-a203a5cca42e",
-      "Plex": "https://watch.plex.tv/movie/vampyr-1932?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/vampyr-1932?catalog=1&autoplay=1"
     }
   },
   "78": {
@@ -12754,7 +12754,7 @@
       "Artify": "https://artify.tv/media/diabolical?m=65d720d9ecf3a46683ffdb8e&referralUid=JustWatch3481",
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Oldflix": "https://www.oldflix.com.br/title/play/59dbd498433c4c0bcc2ffd3c",
-      "Plex": "https://watch.plex.tv/movie/diabolique-1955?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/diabolique-1955?catalog=1&autoplay=1"
     }
   },
   "82702": {
@@ -12833,7 +12833,7 @@
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Looke": "https://www.looke.com.br/detalhes/43255",
       "NetMovies": "https://www.netmovies.com.br/filmes/43255",
-      "Plex": "https://watch.plex.tv/movie/m-1931?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/m-1931?catalog=1&autoplay=1",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4e85f21-2dd3-4da7-95df-1718057bdc87"
     }
   },
@@ -13097,7 +13097,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/san-pietro-1945?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/san-pietro-1945?catalog=1&autoplay=1"
     }
   },
   "848700": {
@@ -13491,7 +13491,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/aparajito-1956?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/aparajito-1956?catalog=1&autoplay=1"
     }
   },
   "8974": {
@@ -13503,7 +13503,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/broken-blossoms-or-the-yellow-man-and-the-girl-1919?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/broken-blossoms-or-the-yellow-man-and-the-girl-1919?catalog=1&autoplay=1"
     }
   },
   "8996": {
@@ -13673,7 +13673,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GEVUZXXKX",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUE5537",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -13850,12 +13850,8 @@
   "939": {
     "providers": [
       "Artiflix",
-      "Filmzie",
       "JustWatch TV Beta"
-    ],
-    "urls": {
-      "Filmzie": "https://filmzie.com/content/the-jazz-singer-1927"
-    }
+    ]
   },
   "9390": {
     "providers": [
@@ -13907,7 +13903,7 @@
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Looke": "https://www.looke.com.br/detalhes/7667",
       "NetMovies": "https://www.netmovies.com.br/filmes/7667",
-      "Plex": "https://watch.plex.tv/movie/the-lady-vanishes-1938?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/the-lady-vanishes-1938?catalog=1&autoplay=1",
       "Pluto TV": "https://pluto.tv/on-demand/movies/a-dama-oculta-br-1937-1-1"
     }
   },
@@ -13915,14 +13911,7 @@
     "providers": []
   },
   "9408": {
-    "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ],
-    "urls": {
-      "HBO Max": "https://play.hbomax.com/show/5c64420f-245f-43bb-97f5-afe11a3cbaca",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.42a9f72a-17f8-a997-c56c-bb719e8b4c3b"
-    }
+    "providers": []
   },
   "9421": {
     "providers": []
@@ -14151,7 +14140,7 @@
     "urls": {
       "MUBI": "https://mubi.com/films/black-girl",
       "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.89f06054-f777-4a39-9d80-ddf660572cc9",
-      "Plex": "https://watch.plex.tv/movie/black-girl-1966?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/black-girl-1966?catalog=1&autoplay=1",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.89f06054-f777-4a39-9d80-ddf660572cc9"
     }
   },
@@ -14193,7 +14182,6 @@
   "961": {
     "providers": [
       "Artiflix",
-      "Filmzie",
       "JustWatch TV Beta",
       "Looke",
       "NetMovies",
@@ -14201,10 +14189,9 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Filmzie": "https://filmzie.com/content/the-general-1926",
       "Looke": "https://www.looke.com.br/detalhes/43312",
       "NetMovies": "https://www.netmovies.com.br/filmes/43312",
-      "Plex": "https://watch.plex.tv/movie/the-general-1926?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/the-general-1926?catalog=1&autoplay=1",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d05e097e-991a-4b83-9189-4f6c2015f6b0"
     }
   },
@@ -14273,7 +14260,7 @@
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bf234d5a-1b85-4095-ac3f-9260c4fa24ed",
       "Looke": "https://www.looke.com.br/detalhes/8555",
       "NetMovies": "https://www.netmovies.com.br/filmes/8555",
-      "Plex": "https://watch.plex.tv/movie/the-magnificent-ambersons-1942?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/the-magnificent-ambersons-1942?catalog=1&autoplay=1"
     }
   },
   "965150": {
@@ -14632,7 +14619,7 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/sherlock-jr-1924?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/sherlock-jr-1924?catalog=1&autoplay=1",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f6bb5547-218d-4f69-92bc-b1e51653833d"
     }
   },
@@ -14662,7 +14649,7 @@
       "Looke": "https://www.looke.com.br/detalhes/212330",
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bf1fab94-f318-41b8-b47a-65e03599c1a9",
       "NetMovies": "https://www.netmovies.com.br/filmes/212330",
-      "Plex": "https://watch.plex.tv/movie/stagecoach-1939?autoplay=1",
+      "Plex": "https://watch.plex.tv/movie/stagecoach-1939?catalog=1&autoplay=1",
       "Pluto TV": "https://pluto.tv/on-demand/movies/stagecoah-br-1939-1-1",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bf1fab94-f318-41b8-b47a-65e03599c1a9"
     }

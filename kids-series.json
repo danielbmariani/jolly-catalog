@@ -95,9 +95,30 @@
     "lists": [
       "csm-50"
     ],
+    "offers": [
+      {
+        "audio": [],
+        "audio_pt": null,
+        "channel": null,
+        "host": null,
+        "kind": "included",
+        "links": {
+          "android": "https://www.oldflix.com.br/title/play/58ff90737b472126a88409e2",
+          "androidtv": null,
+          "tvos": null,
+          "web": "https://www.oldflix.com.br/title/play/58ff90737b472126a88409e2"
+        },
+        "price": null,
+        "provider": "Oldflix",
+        "quality": "HD",
+        "state": "trusted",
+        "sub_pt": null,
+        "tech": "oldflix",
+        "until": null
+      }
+    ],
     "poster": "/7uY4pCOxbEdv4M8jTE4uMPVoSIW.jpg",
     "providers": [
-      "Claro tv+",
       "Oldflix"
     ],
     "status": "ended",
@@ -373,10 +394,10 @@
         "host": null,
         "kind": "ads",
         "links": {
-          "android": "https://watch.plex.tv/show/pee-wees-playhouse/season/1/episode/1?autoplay=1",
-          "androidtv": "intent://watch.plex.tv/show/pee-wees-playhouse/season/1/episode/1?autoplay=1&utm_content=5d9c12e37d06d9001fff9b5e&utm_medium=deeplink&utm_source=justWatch-v2-catalog#Intent;launchFlags=0x00800000;scheme=https;end",
-          "tvos": "https://watch.plex.tv/show/pee-wees-playhouse/season/1/episode/1?autoplay=1&utm_content=5d9c12e37d06d9001fff9b5e&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
-          "web": "https://watch.plex.tv/show/pee-wees-playhouse/season/1/episode/1?autoplay=1"
+          "android": "https://watch.plex.tv/show/pee-wees-playhouse/season/1/episode/1?catalog=1&autoplay=1",
+          "androidtv": "intent://watch.plex.tv/show/pee-wees-playhouse/season/1/episode/1?catalog=1&utm_content=5d9c12e37d06d9001fff9b5e&utm_medium=deeplink&utm_source=justWatch-v2-catalog&autoplay=1#Intent;launchFlags=0x00800000;scheme=https;end",
+          "tvos": "https://watch.plex.tv/show/pee-wees-playhouse/season/1/episode/1?catalog=1&utm_content=5d9c12e37d06d9001fff9b5e&utm_medium=deeplink&utm_source=justWatch-v2-catalog&autoplay=1",
+          "web": "https://watch.plex.tv/show/pee-wees-playhouse/season/1/episode/1?catalog=1&autoplay=1"
         },
         "price": null,
         "provider": "Plex",
@@ -642,7 +663,7 @@
         "provider": "HBO Max",
         "quality": "HD",
         "state": "verified",
-        "sub_pt": null,
+        "sub_pt": false,
         "tech": "max",
         "until": null
       },
@@ -7091,7 +7112,7 @@
         "state": "verified",
         "sub_pt": true,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-01"
       }
     ],
     "poster": "/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
@@ -8212,7 +8233,7 @@
         "state": "verified",
         "sub_pt": true,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-01"
       }
     ],
     "poster": "/41EWXLXTZO4MLb2BL28mWZuydyq.jpg",
@@ -8997,7 +9018,7 @@
         "state": "verified",
         "sub_pt": true,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-01"
       }
     ],
     "poster": "/qh05P3y8t7ALIp1g19kdOv6Con6.jpg",

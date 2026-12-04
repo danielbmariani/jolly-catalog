@@ -1,6 +1,22 @@
 {
   "_raw": [
     {
+      "date": "2026-12-04",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Ray Gunn",
+      "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review"
+    },
+    {
+      "date": "2026-12-04",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "A Fox Under a Pink Moon",
+      "url": "https://www.rogerebert.com/reviews/a-fox-under-a-pink-moon-documentary-film-review-2026"
+    },
+    {
       "date": "2026-12-03",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
@@ -15,14 +31,6 @@
       "rating": "4★",
       "title": "Josephine",
       "url": "https://www.rogerebert.com/reviews/josephine-netflix-animated-film-review-2026"
-    },
-    {
-      "date": "2026-12-03",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "Ray Gunn",
-      "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review"
     },
     {
       "date": "2026-12-03",
@@ -43,10 +51,26 @@
     {
       "date": "2026-12-03",
       "media_type": "movie",
-      "outlet": "RogerEbert.com",
+      "outlet": "IndieWire",
+      "rating": "B+",
+      "title": "Behemoth!",
+      "url": "https://www.indiewire.com/criticism/movies/behemoth-movie-review-pedro-pascal-1235220030/"
+    },
+    {
+      "date": "2026-12-03",
+      "media_type": "movie",
+      "outlet": "The Guardian",
       "rating": "4★",
+      "title": "Behemoth!",
+      "url": "https://www.theguardian.com/film/2026/dec/03/behemoth-review-pedro-pascal-offers-splendidly-low-key-intensity-in-witty-and-elegant-midlife-crisis-comedy"
+    },
+    {
+      "date": "2026-12-03",
+      "media_type": "movie",
+      "outlet": "IndieWire",
+      "rating": "A",
       "title": "A Fox Under a Pink Moon",
-      "url": "https://www.rogerebert.com/reviews/a-fox-under-a-pink-moon-documentary-film-review-2026"
+      "url": "https://www.indiewire.com/criticism/movies/a-fox-under-a-pink-moon-documentary-review-1235232776/"
     },
     {
       "date": "2026-12-02",
@@ -1319,14 +1343,6 @@
       "rating": "5★",
       "title": "The Reluctant Vampire",
       "url": "https://www.theguardian.com/tv-and-radio/2026/oct/04/the-reluctant-vampire-review-lenny-rush-comedy-bbc"
-    },
-    {
-      "date": "2026-10-03",
-      "media_type": "movie",
-      "outlet": "IndieWire",
-      "rating": "B+",
-      "title": "Behemoth!",
-      "url": "https://www.indiewire.com/criticism/movies/behemoth-movie-review-pedro-pascal-1235220030/"
     },
     {
       "date": "2026-10-02",
@@ -8311,10 +8327,16 @@
     "poster": "/67hNnsOQmC6DDYf7SuZc3ReldsB.jpg",
     "recs": [
       {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/a-fox-under-a-pink-moon-documentary-film-review-2026"
+      },
+      {
+        "date": "2026-12-03",
+        "outlet": "IndieWire",
+        "rating": "A",
+        "url": "https://www.indiewire.com/criticism/movies/a-fox-under-a-pink-moon-documentary-review-1235232776/"
       },
       {
         "date": "2026-11-09",
@@ -8473,7 +8495,7 @@
     "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
     "recs": [
       {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review"
@@ -16047,7 +16069,7 @@
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": null
+          "until": "2027-06-02"
         },
         {
           "audio": [
@@ -18891,10 +18913,16 @@
     "poster": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
     "recs": [
       {
-        "date": "2026-10-03",
+        "date": "2026-12-03",
         "outlet": "IndieWire",
         "rating": "B+",
         "url": "https://www.indiewire.com/criticism/movies/behemoth-movie-review-pedro-pascal-1235220030/"
+      },
+      {
+        "date": "2026-12-03",
+        "outlet": "The Guardian",
+        "rating": "4★",
+        "url": "https://www.theguardian.com/film/2026/dec/03/behemoth-review-pedro-pascal-offers-splendidly-low-key-intensity-in-witty-and-elegant-midlife-crisis-comedy"
       }
     ],
     "title": "Behemoth!",
@@ -18979,9 +19007,34 @@
     "title": "Pride and Prejudice",
     "tmdb_id": 288672,
     "watch": {
-      "offers": [],
-      "providers": [],
-      "urls": {}
+      "offers": [
+        {
+          "audio": [],
+          "audio_pt": null,
+          "channel": null,
+          "host": null,
+          "kind": "included",
+          "links": {
+            "android": "https://www.netflix.com/watch/82023392",
+            "androidtv": "intent://www.netflix.com/watch/81737965#Intent;launchFlags=0x00800000;scheme=https;package=com.netflix.ninja;S.source=30;end",
+            "tvos": "nflx://www.netflix.com/watch/81737965?source=topshelf",
+            "web": "https://www.netflix.com/title/81737965"
+          },
+          "price": null,
+          "provider": "Netflix",
+          "quality": "SD",
+          "state": "verified",
+          "sub_pt": null,
+          "tech": "netflix",
+          "until": null
+        }
+      ],
+      "providers": [
+        "Netflix"
+      ],
+      "urls": {
+        "Netflix": "https://www.netflix.com/title/81737965"
+      }
     },
     "year": 2026
   },

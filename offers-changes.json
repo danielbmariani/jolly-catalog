@@ -1,315 +1,342 @@
 {
- "_generated": "2026-12-03",
- "_previous": "2026-12-02",
+ "_generated": "2026-12-04",
+ "_previous": "2026-12-03",
  "aho": {
   "movies": {
    "in": {
-    "1661239": "Os Vencedores",
-    "9342": "A Máscara de Zorro"
+    "1405769": "Eu Só Posso Imaginar 2",
+    "1496696": "Breeder",
+    "1751598": "Romance de Outro Mundo",
+    "438424": "Deu Ruim"
    },
    "out": {
-    "677781": "A Máscara de Zorro"
+    "1314210": "Gigantes do Oceano",
+    "1441198": "Deu Ruim",
+    "477779": "Code Geass: Lelouch of the Rebellion - Glorification",
+    "513730": "DC Super Hero Girls - Lendas de Atlântida",
+    "537739": "Pode Guardar um Segredo?",
+    "9408": "Dia de Surf"
    }
   },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "101767": "The Shop: Uninterrupted",
-    "124207": "On the Record with Bob Costas"
+    "103048": "Galinho Pintadinho"
    },
    "out": {
-    "218695": "Lego Friends: O Próximo Capítulo",
-    "81187": "The Shop: Uninterrupted",
-    "9331": "On the Record with Bob Costas"
+    "101320": "Galinho Pintadinho"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "1177250": "Jovem Para Sempre",
-    "1471876": "Pânico em Florida Beach",
-    "14801": "O Cérebro de Aço",
-    "373922": "Três",
-    "554022": "Torpedo: U-235",
-    "876684": "Minha Vingança"
+    "113655": "Golpe de Gênio",
+    "25918": "O Invencível",
+    "926889": "O Irmão Mais Novo",
+    "942628": "Fluxx - Pesadelo Sem Fim",
+    "988539": "Polaris"
    },
    "out": {
-    "1385185": "Além de um Olhar",
-    "253380": "S. Bernardo",
-    "25389": "Pânico em Florida Beach",
-    "395444": "Perseguição",
-    "43824": "A Ponte de Waterloo",
-    "526242": "Michelangelo - Infinito",
-    "778256": "À Deriva"
+    "1045090": "Golpe de Gênio",
+    "1081464": "Os Conflitos na Irlanda",
+    "1824132": "O Irmão Mais Novo",
+    "575718": "Um Zoológico Extraordinário"
    }
   },
   "name": "Looke Amazon Channel",
   "shows": {
    "in": {
-    "289085": "Gincana Educativa"
+    "103048": "Galinho Pintadinho"
+   },
+   "out": {
+    "101320": "Galinho Pintadinho"
+   }
+  }
+ },
+ "amu": {
+  "movies": {
+   "in": {
+    "1058424": "Hope",
+    "1526689": "Morning Circle",
+    "259235": "Dressed in Blue"
    },
    "out": {}
-  }
+  },
+  "name": "MUBI Amazon Channel"
+ },
+ "atl": {
+  "movies": {
+   "in": {
+    "460846": "Assalto ao Shopping",
+    "969492": "Zona de Risco"
+   },
+   "out": {
+    "500458": "Marighella"
+   }
+  },
+  "name": "Telecine Amazon Channel"
+ },
+ "atp": {
+  "movies": {
+   "in": {
+    "1801852": "O Mundo dos Fraggles: Um Presente Especial"
+   },
+   "out": {}
+  },
+  "name": "Apple TV"
  },
  "bac": {
   "movies": {
-   "in": {
-    "127994": "Long Live Life",
-    "1549724": "Quando o Inverno Chega Antes",
-    "790": "O Nevoeiro",
-    "97211": "Sonhos de Mulheres"
-   },
+   "in": {},
    "out": {
-    "1338710": "Sonhos de Mulheres"
+    "1341804": "Idda",
+    "61765": "Fabulosas Aventuras de um Playboy"
    }
   },
   "name": "Belas Artes à La Carte"
  },
  "cru": {
   "movies": {
-   "in": {},
-   "out": {
+   "in": {
     "690511": "O Amanhecer do Desespero"
-   }
+   },
+   "out": {}
   },
   "name": "Crunchyroll",
   "shows": {
    "in": {
-    "101505": "Keep Your Hands Off Eizouken!",
-    "101627": "You Don't Know Gunma Yet",
-    "205493": "The Prince of Tennis II",
-    "208559": "If My Favorite Pop Idol Made It to the Budokan, I Would Die"
+    "285710": "Suikoden: The Anime"
    },
    "out": {
-    "67249": "The Prince of Tennis II",
-    "78474": "You Don't Know Gunma Yet",
-    "91024": "If My Favorite Pop Idol Made It to the Budokan, I Would Die",
-    "92579": "Keep Your Hands Off Eizouken!"
+    "34355": "Lin Chung, o Justiceiro",
+    "74233": "Monster Sonic! D'Artagnan no Idol Sengen",
+    "75863": "HAKYU HOSHIN ENGI"
    }
   }
  },
  "dnp": {
   "movies": {
    "in": {
-    "1384216": "Na Companhia das Estrelas"
+    "11852": "Um Corpo Perfeito",
+    "1519780": "O Diário de um Banana no Natal: Põe-te a Milhas!",
+    "73478": "O Príncipe e o Pobre"
    },
    "out": {
-    "549294": "Sincrónico"
+    "1105399": "O Príncipe e o Pobre",
+    "804074": "Sophie e Baron",
+    "815396": "Um Corpo Perfeito"
    }
   },
   "name": "Disney Plus",
   "shows": {
-   "in": {
-    "101286": "Mickey e os Superpilotos"
-   },
+   "in": {},
    "out": {
-    "70823": "Mickey e os Superpilotos"
+    "300570": "Abel, O Grande"
    }
   }
  },
  "gop": {
   "movies": {
    "in": {
-    "269955": "Obsessed",
-    "51999": "O Sentido do Amor",
-    "652722": "Nos Braços de Um Assassino"
+    "1268976": "A Lista",
+    "1293202": "Futuro Futuro",
+    "1363231": "90 Decibéis",
+    "1400767": "Coisa de Novela",
+    "1423491": "A Fábrica de Sonhos",
+    "1632151": "Minha Primeira Namorada"
    },
    "out": {
-    "5255": "Polar Express",
-    "9268": "Queima de Arquivo"
+    "440844": "Piedade"
    }
   },
   "name": "Globoplay",
   "shows": {
    "in": {},
    "out": {
-    "230458": "Vamos Brincar com a Turma da Mônica"
+    "334498": "Popstar Bastidores"
    }
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "1471876": "Pânico em Florida Beach",
-    "236881": "Eletrodoméstica",
-    "272435": "Gemma Bovery - A Vida Imita a Arte",
-    "30379": "Megiddo - Código Ômega 2",
-    "876684": "Minha Vingança"
+    "113655": "Golpe de Gênio",
+    "17218": "Punhos de Campeão",
+    "18588": "Armadilha Fatal",
+    "25918": "O Invencível",
+    "554022": "Torpedo: U-235",
+    "748787": "Até o Último Obstáculo",
+    "926889": "O Irmão Mais Novo",
+    "942628": "Fluxx - Pesadelo Sem Fim"
    },
    "out": {
-    "1049208": "O Alecrim e o Sonho",
-    "1201338": "A Ilha do Inverno",
-    "126780": "Segredos de um Crime",
-    "249923": "Alguém para Ficar com Barry",
-    "25389": "Pânico em Florida Beach",
-    "575718": "Um Zoológico Extraordinário"
+    "1029555": "Electra",
+    "1045090": "Golpe de Gênio",
+    "17629": "Comandante Hamilton",
+    "1824132": "O Irmão Mais Novo",
+    "236881": "Eletrodoméstica",
+    "518772": "O Preço da Sedução",
+    "835767": "Minha Arma Era a Lei"
    }
   },
-  "name": "Looke",
-  "shows": {
+  "name": "Looke"
+ },
+ "mbi": {
+  "movies": {
    "in": {
-    "289085": "Gincana Educativa"
+    "1058424": "Hope",
+    "1526689": "Morning Circle",
+    "259235": "Dressed in Blue"
    },
    "out": {}
-  }
+  },
+  "name": "MUBI"
  },
  "mxx": {
   "movies": {
    "in": {
-    "1661239": "Os Vencedores",
-    "9342": "A Máscara de Zorro"
+    "1405769": "Eu Só Posso Imaginar 2",
+    "1751598": "Romance de Outro Mundo",
+    "438424": "Deu Ruim"
    },
    "out": {
-    "477777": "Code Geass: Lelouch of the Rebellion - Transgression",
-    "513730": "DC Super Hero Girls - Lendas de Atlântida",
-    "677781": "A Máscara de Zorro"
+    "1314210": "Gigantes do Oceano",
+    "1441198": "Deu Ruim",
+    "537739": "Pode Guardar um Segredo?",
+    "9408": "Dia de Surf"
    }
   },
   "name": "HBO Max",
   "shows": {
    "in": {
-    "101767": "The Shop: Uninterrupted",
-    "124207": "On the Record with Bob Costas"
+    "103048": "Galinho Pintadinho"
    },
    "out": {
-    "218695": "Lego Friends: O Próximo Capítulo",
-    "81187": "The Shop: Uninterrupted",
-    "9331": "On the Record with Bob Costas"
+    "101320": "Galinho Pintadinho"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1581": "O Amor Não Tira Férias",
-    "1588626": "UM SONHO DE FÉRIAS",
-    "1593834": "Godzilla Minus One: A Preto e Branco",
-    "1841173": "Marcos: Um Outro Mundo É Possível",
-    "4379": "Uma Sogra de Fugir",
-    "475756": "Entre Irmãs",
-    "523139": "In the Tall Grass",
-    "6951": "Amigos e Detectives",
-    "77931": "Os Smurfs 2",
-    "8844": "Jumanji"
+    "1379537": "The Gallerist",
+    "1567975": "Um Campo Aberto",
+    "1591961": "Minha Namorada Feminista e Doida",
+    "1616675": "Secrets",
+    "1677118": "A Origem de Ultraman",
+    "1730388": "Saving Cherry",
+    "1732479": "A 14.ª Emenda",
+    "1780359": "Jão: Memórias Póstumas",
+    "1818957": "Gianmarco Soresi: God Forbid",
+    "1819": "Eu, Tu e o Emplastro",
+    "319295": "Ultraman: Um Filme de Akio Jissoji",
+    "551024": "27 Steps of May",
+    "911522": "Boog & Elliot Vão à Caça"
    },
    "out": {
-    "1014550": "Escândalo! O Caso Wirecard",
-    "1166073": "Um Assalto às Avessas",
-    "1175785": "Diário da Dona Lurdes",
-    "1216268": "Agência do Amor",
-    "1302305": "Godzilla Minus One: A Preto e Branco",
-    "1512493": "LEGO® Friends: Heartlake the Musical",
-    "1567975": "Um Campo Aberto",
-    "1628123": "BTS THE COMEBACK LIVE | ARIRANG",
-    "1630433": "A Linha Vermelha",
-    "531306": "Rim of The World: Até ao Limite!",
-    "797309": "Notorious B.I.G.: I Got a Story to Tell"
+    "1322982": "Tòkunbò",
+    "1431735": "Eu, Tu e o Emplastro",
+    "1458850": "Un-ex You",
+    "194858": "A Ostra e o Vento",
+    "4379": "Uma Sogra de Fugir",
+    "454640": "Angry Birds 2 - O Filme",
+    "550020": "Natal é Amor",
+    "551332": "Dois Papas",
+    "641662": "Pieces of a Woman",
+    "645788": "A Protegida",
+    "7484": "Boog & Elliot Vão à Caça",
+    "888710": "Oh Meu Deus 2",
+    "951470": "Silverton: Cerco Fechado"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "102316": "Love Life",
-    "108268": "The Home Edit - A Arte de Organizar",
-    "110534": "D.P Dog Day",
-    "288672": "Orgulho e Preconceito",
-    "330350": "CoComelon - The Melon Patch",
-    "341091": "O Bom Patrão",
-    "343798": "Vozes da Segunda Guerra: Atrás das Linhas Inimigas",
-    "45782": "Sword Art Online",
-    "61192": "Destinado a te amar",
-    "65693": "Good Morning Call",
-    "74682": "Eu Não Sou Um Robô",
-    "91794": "Basketball or Nothing"
+    "103048": "Galinho Pintadinho",
+    "217662": "A Riqueza de Gunther",
+    "247670": "Coração de Vidro",
+    "249906": "Vigaristas de Tóquio",
+    "279322": "Mobius",
+    "327334": "A Lenda do Nove Caudas",
+    "334379": "Imperatriz das Chamas"
    },
    "out": {
-    "112160": "Gokushufudou",
-    "206075": "Reformas Inacreditáveis",
-    "217662": "A Riqueza de Gunther",
-    "228547": "Quando Voo em Sua Direção",
-    "243182": "Magenta Coal",
-    "272315": "Love Life",
-    "298343": "Strip Law",
-    "343055": "Sword Art Online",
-    "74044": "Neo Yokio",
-    "80398": "Kally's Mashup",
-    "90194": "Eu Não Sou Um Robô"
+    "101320": "Galinho Pintadinho",
+    "108284": "A Lenda do Nove Caudas",
+    "195298": "O Cangaceiro do Futuro",
+    "211942": "Terra Tempestuosa",
+    "234590": "Conexão",
+    "271001": "Nós e o Futuro",
+    "91794": "Basketball or Nothing"
    }
   }
+ },
+ "pmp": {
+  "movies": {
+   "in": {
+    "991833": "PAW Patrol"
+   },
+   "out": {
+    "774604": "PAW Patrol"
+   }
+  },
+  "name": "Paramount Plus"
  },
  "prv": {
   "movies": {
    "in": {
-    "10521": "Noivas em Guerra",
-    "1093994": "Um Ranger Especial",
-    "1312325": "Consequências Paralelas",
-    "141043": "Um Grande Salto",
-    "194662": "Birdman ou (A Inesperada Virtude da Ignorância)",
-    "21183": "Fluke: Lembranças de Outra Vida",
-    "236881": "Eletrodoméstica",
-    "373922": "Três",
-    "39102": "Dragon Ball Z - Son Goku, o Super-Guerreiro",
-    "40095": "Um Tira do Outro Mundo",
-    "424694": "Bohemian Rhapsody: A História de Freddie Mercury",
-    "639933": "O Homem do Norte",
-    "77931": "Os Smurfs 2",
-    "835767": "Minha Arma Era a Lei",
-    "869612": "O Mestre Jardineiro",
-    "876684": "Minha Vingança"
+    "10033": "Apenas Amigos",
+    "1022964": "A Batalha de Natal",
+    "122928": "A Carta",
+    "1256724": "Meu Primeiro Amor de Verão",
+    "462927": "Xiong Chumo - Qihuan Kongjian",
+    "550485": "Batla House",
+    "564140": "Suando Frio",
+    "791469": "Dark Web: Cicada 3301",
+    "926889": "O Irmão Mais Novo"
    },
    "out": {
-    "112304": "Soldiers of Fortune",
-    "1156695": "Sirona",
-    "1163186": "Crescendo Juntos: A História de Erik e Malik",
-    "12914": "Stargate - Linha do Tempo",
-    "13001": "Stargate: A Arca da Verdade",
-    "1315692": "Uma Carta de Natal",
-    "15671": "Imaginem Só",
-    "15983": "Invasão EUA",
-    "18274": "O Ataque das Rãs",
-    "24752": "Dragon Ball Z - Os Grandes Rivais",
-    "33061": "Troll - O Mundo do Espanto",
-    "34433": "Dragon Ball Z - A Força Suprema",
-    "477462": "A Outra Face do Mal",
-    "506554": "Judy e Punch: Amor e Vingança",
-    "550485": "Batla House",
-    "791469": "Dark Web: Cicada 3301",
-    "834562": "Poolman - Ativista Sonhador"
+    "13515": "Espelhos",
+    "1710": "Cópia Mortal",
+    "1824132": "O Irmão Mais Novo",
+    "236881": "Eletrodoméstica",
+    "835767": "Minha Arma Era a Lei",
+    "876684": "Minha Vingança",
+    "910709": "A Arma Secreta",
+    "926599": "O Jogo da Invocação"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "100375": "O Assalto",
-    "251121": "Acidente?",
-    "289085": "Gincana Educativa",
-    "99849": "Sibéria"
+    "103048": "Galinho Pintadinho",
+    "327334": "A Lenda do Nove Caudas"
    },
    "out": {
-    "128858": "The Lopeggs",
-    "54653": "Sibéria",
-    "68539": "O Assalto",
-    "99799": "Alex Rider"
+    "101320": "Galinho Pintadinho",
+    "108284": "A Lenda do Nove Caudas"
    }
   }
  },
  "ptv": {
   "movies": {
    "in": {
-    "1471876": "Pânico em Florida Beach"
+    "113655": "Golpe de Gênio",
+    "765050": "Yves Saint Laurent - Criador de Fogo"
    },
    "out": {
-    "25389": "Pânico em Florida Beach"
+    "1045090": "Golpe de Gênio",
+    "73842": "Avalanche - Inferno no Alasca"
    }
   },
   "name": "Pluto TV",
   "shows": {
    "in": {
-    "100375": "O Assalto"
+    "103048": "Galinho Pintadinho"
    },
    "out": {
-    "68539": "O Assalto"
+    "101320": "Galinho Pintadinho"
    }
   }
  }
