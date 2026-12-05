@@ -483,9 +483,11 @@
   },
   "1058424": {
     "providers": [
+      "MUBI",
       "MUBI Amazon Channel"
     ],
     "urls": {
+      "MUBI": "https://mubi.com/films/hope-2026",
       "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.12c3bed9-da6b-43bc-86ae-bf0e6ac10167"
     }
   },
@@ -1153,7 +1155,7 @@
       "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852"
     }
   },
   "11235": {
@@ -2131,6 +2133,9 @@
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.80dcc8ba-5e4d-4497-a070-09b8ba436a81"
     }
   },
+  "126319": {
+    "providers": []
+  },
   "1265717": {
     "providers": [
       "Reserva Imovision Amazon Channel"
@@ -2314,7 +2319,7 @@
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144RURU",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144ENUS",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-b8b65a37-0205-4771-bd07-24b5c4406034",
       "HBO Max": "https://play.hbomax.com/show/291804e2-d281-4934-97f5-5d305fd845fc",
@@ -2459,16 +2464,6 @@
     ],
     "urls": {
       "Plex": "https://watch.plex.tv/movie/gaslight-1944?catalog=1&autoplay=1"
-    }
-  },
-  "1354518": {
-    "providers": [
-      "MUBI",
-      "MUBI Amazon Channel"
-    ],
-    "urls": {
-      "MUBI": "https://mubi.com/films/100-nights-of-hero",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79"
     }
   },
   "13550": {
@@ -2756,7 +2751,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     }
   },
@@ -3482,7 +3477,12 @@
     "providers": []
   },
   "1532787": {
-    "providers": []
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/82832148"
+    }
   },
   "1534221": {
     "providers": []
@@ -3749,6 +3749,7 @@
       "Cindie Amazon Channel",
       "Cultpix",
       "JustWatch TV Beta",
+      "Lionsgate+ Amazon Channel",
       "Plex",
       "Pluto TV"
     ],
@@ -3756,6 +3757,7 @@
       "Bloodstream": "https://bloodstreamtv.com/show-details/carnivalofsouls?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
       "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8f5a0c2-7eee-4c25-af61-116a42343383",
       "Cultpix": "https://www.cultpix.com/movie/carnival-of-souls/2350",
+      "Lionsgate+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.93a127b3-457d-477a-9210-b468bd924a17",
       "Plex": "https://watch.plex.tv/movie/carnival-of-souls-1962?catalog=1&autoplay=1",
       "Pluto TV": "https://pluto.tv/on-demand/movies/carnival-of-souls-br-1961-1-1"
     }
@@ -5109,14 +5111,12 @@
   },
   "223": {
     "providers": [
-      "Filmzie",
       "JustWatch TV Beta",
       "Looke",
       "NetMovies",
       "Oldflix"
     ],
     "urls": {
-      "Filmzie": "https://filmzie.com/content/rebecca-1940",
       "Looke": "https://www.looke.com.br/detalhes/43019",
       "NetMovies": "https://www.netmovies.com.br/filmes/43019",
       "Oldflix": "https://www.oldflix.com.br/title/play/5a2040e74f3d73103c721e40"
@@ -5129,6 +5129,12 @@
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b081c5aa-416b-4285-8544-07cdb934e5bb"
     }
+  },
+  "224": {
+    "providers": []
+  },
+  "225": {
+    "providers": []
   },
   "22501": {
     "providers": [
@@ -7821,7 +7827,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ITIT",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     }
   },
@@ -8685,10 +8691,12 @@
   },
   "44214": {
     "providers": [
-      "Disney Plus"
+      "Disney Plus",
+      "Plex"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-0de850bd-a343-4dd7-86c4-c008cdaca86f"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-0de850bd-a343-4dd7-86c4-c008cdaca86f",
+      "Plex": "https://watch.plex.tv/movie/black-swan-2010?catalog=1&autoplay=1"
     }
   },
   "44379": {
@@ -8990,16 +8998,6 @@
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/511dd4f9-577b-4dc6-aa7a-2d42bfb7b4cb",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ca9f704-9145-b5a2-e99d-c5c15cba88c8"
-    }
-  },
-  "469": {
-    "providers": [
-      "Looke",
-      "NetMovies"
-    ],
-    "urls": {
-      "Looke": "https://www.looke.com.br/detalhes/8011",
-      "NetMovies": "https://www.netmovies.com.br/filmes/8011"
     }
   },
   "46918": {
@@ -10575,7 +10573,7 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.18020ca2-6414-4515-a842-b5c68ba79e51"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3504672f-1070-400f-a088-26c496b02b3b"
     }
   },
   "59990": {
@@ -11700,7 +11698,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/accidental-luxuriance-of-the-translucent-watery-rebus-2020?autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/accidental-luxuriance-of-the-translucent-watery-rebus-2020?catalog=1&autoplay=1"
     }
   },
   "706720": {
@@ -12079,7 +12077,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-e6ef640e-787e-4477-aba4-9e05925ebac2"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-154b2e5c-fbe7-49b7-b6be-fd0e6c75651f"
     }
   },
   "767": {
@@ -13225,7 +13223,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-ebb15e6c-3f6c-4980-bf76-202b9fb2f2f7"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-f6174ebf-cb92-453c-a52b-62bb3576e402"
     }
   },
   "863": {
@@ -13673,7 +13671,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUE5537",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GVWU0WWQ3",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -13911,7 +13909,14 @@
     "providers": []
   },
   "9408": {
-    "providers": []
+    "providers": [
+      "Netflix",
+      "Universal+ Amazon Channel"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/70058025",
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.42a9f72a-17f8-a997-c56c-bb719e8b4c3b"
+    }
   },
   "9421": {
     "providers": []
@@ -14346,6 +14351,20 @@
     ],
     "urls": {
       "Diamond Films Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ebb8bb5-6852-3660-5646-8e366c7072bf"
+    }
+  },
+  "975": {
+    "providers": [
+      "Amazon Prime Video",
+      "Looke",
+      "Looke Amazon Channel",
+      "NetMovies"
+    ],
+    "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.81d508bc-dfe0-4313-a1a2-b7ae97f5c202",
+      "Looke": "https://www.looke.com.br/detalhes/357985",
+      "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.81d508bc-dfe0-4313-a1a2-b7ae97f5c202",
+      "NetMovies": "https://www.netmovies.com.br/filmes/357985"
     }
   },
   "975335": {

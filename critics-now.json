@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -9,12 +9,52 @@
       "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
       "title": "A Fox Under a Pink Moon",
       "url": "https://www.rogerebert.com/reviews/a-fox-under-a-pink-moon-documentary-film-review-2026"
+    },
+    {
+      "date": "2026-12-05",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Jane Elliott Against the World",
+      "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
+    },
+    {
+      "date": "2026-12-05",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "The Bend in the River",
+      "url": "https://www.rogerebert.com/reviews/the-bend-in-the-river-documentary-film-review-2026"
+    },
+    {
+      "date": "2026-12-05",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Everybody Digs Bill Evans",
+      "url": "https://www.rogerebert.com/reviews/everybody-digs-bill-evans-anders-danielsen-lie-movie-review-2026"
+    },
+    {
+      "date": "2026-12-05",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "The Friend&#8217;s House is Here",
+      "url": "https://www.rogerebert.com/reviews/the-friends-house-is-here-documentary-film-review-2026"
+    },
+    {
+      "date": "2026-12-05",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Iron Boy",
+      "url": "https://www.rogerebert.com/reviews/iron-boy-french-animated-film-review-2026"
     },
     {
       "date": "2026-12-03",
@@ -6255,22 +6295,6 @@
       "rating": "3.5★",
       "title": "Merrily We Roll Along",
       "url": "https://www.rogerebert.com/reviews/merrily-we-roll-along-daniel-radcliffe-musical-film-review-2025"
-    },
-    {
-      "date": "2025-12-04",
-      "media_type": "movie",
-      "outlet": "IndieWire",
-      "rating": "A-",
-      "title": "100 Nights of Hero",
-      "url": "https://www.indiewire.com/criticism/movies/100-nights-of-hero-review-emma-corrin-maika-monroe-1235147700/"
-    },
-    {
-      "date": "2025-12-04",
-      "media_type": "movie",
-      "outlet": "IndieWire",
-      "rating": "A-",
-      "title": "Little Trouble Girls",
-      "url": "https://www.indiewire.com/criticism/movies/little-trouble-girls-movie-review-queer-choirgirl-drama-1235164768/"
     }
   ],
   "movie:tmdb:1434103": {
@@ -6922,7 +6946,7 @@
           "state": "verified",
           "sub_pt": true,
           "tech": "amazonprimevideo",
-          "until": null
+          "until": "2027-06-03"
         },
         {
           "audio": [
@@ -8327,7 +8351,7 @@
     "poster": "/67hNnsOQmC6DDYf7SuZc3ReldsB.jpg",
     "recs": [
       {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/a-fox-under-a-pink-moon-documentary-film-review-2026"
@@ -8495,7 +8519,7 @@
     "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
     "recs": [
       {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review"
@@ -10782,10 +10806,10 @@
           "host": null,
           "kind": "included",
           "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/watch?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1&territory=BR&time=auto",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1"
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/watch?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852&territory=BR&time=auto",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852"
           },
           "price": null,
           "provider": "Amazon Prime Video",
@@ -10809,10 +10833,10 @@
           "host": null,
           "kind": "rent",
           "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1"
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852"
           },
           "price": "14,90 R$",
           "provider": "Amazon Video",
@@ -10859,10 +10883,10 @@
           "host": null,
           "kind": "buy",
           "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1"
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852"
           },
           "price": "39,90 R$",
           "provider": "Amazon Video",
@@ -10900,7 +10924,7 @@
         "Amazon Prime Video"
       ],
       "urls": {
-        "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b645e26f-b508-4843-84fd-8ca3eeba99b1"
+        "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852"
       }
     },
     "media_type": "movie",
@@ -11316,12 +11340,6 @@
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/little-trouble-girls-film-review-2025"
-      },
-      {
-        "date": "2025-12-04",
-        "outlet": "IndieWire",
-        "rating": "A-",
-        "url": "https://www.indiewire.com/criticism/movies/little-trouble-girls-movie-review-queer-choirgirl-drama-1235164768/"
       }
     ],
     "title": "Little Trouble Girls",
@@ -15473,179 +15491,6 @@
     "tmdb_id": 1630464,
     "year": 2026
   },
-  "tt33350512": {
-    "age": {
-      "classind": "14",
-      "source": "BR"
-    },
-    "genres": [
-      14,
-      10749
-    ],
-    "kids": {
-      "offers": [
-        {
-          "audio": [
-            "Espanhol (América Latina)",
-            "Inglês (Original)"
-          ],
-          "audio_pt": false,
-          "channel": null,
-          "host": null,
-          "kind": "included",
-          "links": {
-            "android": "https://mubi.com/films/100-nights-of-hero",
-            "androidtv": "intent://mubi.com/films/100-nights-of-hero#Intent;launchFlags=0x00800000;scheme=https;end",
-            "tvos": "mubi://film/451031",
-            "web": "https://mubi.com/films/100-nights-of-hero"
-          },
-          "price": null,
-          "provider": "MUBI",
-          "quality": "HD",
-          "source": "mubi",
-          "state": "verified",
-          "sub_pt": true,
-          "tech": "mubi",
-          "until": "2028-09-01"
-        },
-        {
-          "audio": [
-            "en",
-            "es"
-          ],
-          "audio_pt": false,
-          "channel": "MUBI",
-          "host": "Prime Video",
-          "kind": "channel",
-          "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79"
-          },
-          "price": null,
-          "provider": "MUBI Amazon Channel",
-          "quality": "HD",
-          "state": "verified",
-          "sub_pt": true,
-          "tech": "amazonmubi",
-          "until": null
-        },
-        {
-          "audio": [
-            "en",
-            "es"
-          ],
-          "audio_pt": false,
-          "channel": null,
-          "host": null,
-          "kind": "rent",
-          "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79"
-          },
-          "price": "11,90 R$",
-          "provider": "Amazon Video",
-          "quality": "HD",
-          "state": "trusted",
-          "sub_pt": true,
-          "tech": "amazon",
-          "until": "2027-01-20"
-        },
-        {
-          "audio": [
-            "en"
-          ],
-          "audio_pt": false,
-          "channel": null,
-          "host": null,
-          "kind": "rent",
-          "links": {
-            "android": "https://tv.apple.com/br/movie/100-noites-de-desejo/umc.cmc.1ux3xl2qj26t9ltt83izpzcle?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6788570828",
-            "androidtv": "intent://tv.apple.com/br/movie/100-noites-de-desejo/umc.cmc.1ux3xl2qj26t9ltt83izpzcle?playableId=tvs.sbd.9001%3A6788570828#Intent;launchFlags=0x00800000;scheme=https;end",
-            "tvos": "https://tv.apple.com/br/movie/100-noites-de-desejo/umc.cmc.1ux3xl2qj26t9ltt83izpzcle?playableId=tvs.sbd.9001%3A6788570828",
-            "web": "https://tv.apple.com/br/movie/100-noites-de-desejo/umc.cmc.1ux3xl2qj26t9ltt83izpzcle?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6788570828"
-          },
-          "price": "14,90 R$",
-          "provider": "Apple TV Store",
-          "quality": "HD",
-          "state": "trusted",
-          "sub_pt": true,
-          "tech": "itunes",
-          "until": null
-        },
-        {
-          "audio": [
-            "en",
-            "es"
-          ],
-          "audio_pt": false,
-          "channel": null,
-          "host": null,
-          "kind": "buy",
-          "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79"
-          },
-          "price": "14,90 R$",
-          "provider": "Amazon Video",
-          "quality": "HD",
-          "state": "trusted",
-          "sub_pt": true,
-          "tech": "amazon",
-          "until": "2027-01-20"
-        },
-        {
-          "audio": [
-            "en"
-          ],
-          "audio_pt": false,
-          "channel": null,
-          "host": null,
-          "kind": "buy",
-          "links": {
-            "android": "https://tv.apple.com/br/movie/100-noites-de-desejo/umc.cmc.1ux3xl2qj26t9ltt83izpzcle?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6788570828",
-            "androidtv": "intent://tv.apple.com/br/movie/100-noites-de-desejo/umc.cmc.1ux3xl2qj26t9ltt83izpzcle?playableId=tvs.sbd.9001%3A6788570828#Intent;launchFlags=0x00800000;scheme=https;end",
-            "tvos": "https://tv.apple.com/br/movie/100-noites-de-desejo/umc.cmc.1ux3xl2qj26t9ltt83izpzcle?playableId=tvs.sbd.9001%3A6788570828",
-            "web": "https://tv.apple.com/br/movie/100-noites-de-desejo/umc.cmc.1ux3xl2qj26t9ltt83izpzcle?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6788570828"
-          },
-          "price": "29,90 R$",
-          "provider": "Apple TV Store",
-          "quality": "HD",
-          "state": "trusted",
-          "sub_pt": true,
-          "tech": "itunes",
-          "until": null
-        }
-      ],
-      "providers": [
-        "MUBI",
-        "MUBI Amazon Channel"
-      ],
-      "urls": {
-        "MUBI": "https://mubi.com/films/100-nights-of-hero",
-        "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53ce0dc0-c841-4eb9-9915-3a9b9fe9af79"
-      }
-    },
-    "media_type": "movie",
-    "original_title": "100 Nights of Hero",
-    "poster": "/u2lCBD7ZjcBsCLnDgWVDP9TsghG.jpg",
-    "recs": [
-      {
-        "date": "2025-12-04",
-        "outlet": "IndieWire",
-        "rating": "A-",
-        "url": "https://www.indiewire.com/criticism/movies/100-nights-of-hero-review-emma-corrin-maika-monroe-1235147700/"
-      }
-    ],
-    "title": "100 Nights of Hero",
-    "tmdb_id": 1354518,
-    "year": 2025
-  },
   "tt33365126": {
     "age": {
       "classind": "16",
@@ -16210,6 +16055,27 @@
     ],
     "title": "Primetime",
     "tmdb_id": 1375441,
+    "year": 2026
+  },
+  "tt34347792": {
+    "age": null,
+    "genres": [
+      18,
+      10402
+    ],
+    "media_type": "movie",
+    "original_title": "Everybody Digs Bill Evans",
+    "poster": "/zXZel9xntywX8PV7GgeP5fRYH33.jpg",
+    "recs": [
+      {
+        "date": "2026-12-05",
+        "outlet": "RogerEbert.com",
+        "rating": "3.5★",
+        "url": "https://www.rogerebert.com/reviews/everybody-digs-bill-evans-anders-danielsen-lie-movie-review-2026"
+      }
+    ],
+    "title": "Everybody Digs Bill Evans",
+    "tmdb_id": 1378791,
     "year": 2026
   },
   "tt34379051": {
@@ -19421,6 +19287,12 @@
     "poster": "/aXNm7mgW22mxCSwSV7i7GHjy6Ga.jpg",
     "recs": [
       {
+        "date": "2026-12-05",
+        "outlet": "RogerEbert.com",
+        "rating": "3.5★",
+        "url": "https://www.rogerebert.com/reviews/iron-boy-french-animated-film-review-2026"
+      },
+      {
         "date": "2026-09-12",
         "outlet": "IndieWire",
         "rating": "B+",
@@ -20660,6 +20532,12 @@
     "original_title": "The Bend in the River",
     "poster": "/wjdsle7hI2dw0Z7yAump1I19E3i.jpg",
     "recs": [
+      {
+        "date": "2026-12-05",
+        "outlet": "RogerEbert.com",
+        "rating": "3.5★",
+        "url": "https://www.rogerebert.com/reviews/the-bend-in-the-river-documentary-film-review-2026"
+      },
       {
         "date": "2026-08-14",
         "outlet": "IndieWire",
@@ -22137,6 +22015,26 @@
     ],
     "title": "The History of Concrete",
     "tmdb_id": 1596296,
+    "year": 2026
+  },
+  "tt39150251": {
+    "age": null,
+    "genres": [
+      99
+    ],
+    "media_type": "movie",
+    "original_title": "Jane Elliott Against the World",
+    "poster": "/c08mBqkNPZKtZ5H9Y5KH8UxDD9U.jpg",
+    "recs": [
+      {
+        "date": "2026-12-05",
+        "outlet": "RogerEbert.com",
+        "rating": "3.5★",
+        "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
+      }
+    ],
+    "title": "Jane Elliott Against the World",
+    "tmdb_id": 1596312,
     "year": 2026
   },
   "tt39150288": {

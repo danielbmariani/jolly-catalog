@@ -663,7 +663,7 @@
         "provider": "HBO Max",
         "quality": "HD",
         "state": "verified",
-        "sub_pt": false,
+        "sub_pt": null,
         "tech": "max",
         "until": null
       },
@@ -6818,10 +6818,10 @@
         "host": "Prime Video",
         "kind": "channel",
         "links": {
-          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12",
-          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12&territory=BR",
-          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12"
+          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a",
+          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a&territory=BR",
+          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a"
         },
         "price": null,
         "provider": "Discovery Kids Amazon Channel",
@@ -6841,10 +6841,10 @@
         "host": "Prime Video",
         "kind": "channel",
         "links": {
-          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12",
-          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12&territory=BR",
-          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.206c039b-9959-44cc-8a61-58c230b8cc12"
+          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a",
+          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a&territory=BR",
+          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.72e69c31-81b9-469a-9fe1-e1cfcfeb477a"
         },
         "price": null,
         "provider": "HBO Max Amazon Channel",
