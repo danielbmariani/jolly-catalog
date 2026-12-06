@@ -1,68 +1,55 @@
 {
- "_generated": "2026-12-05",
- "_previous": "2026-12-04",
+ "_generated": "2026-12-06",
+ "_previous": "2026-12-05",
  "aho": {
-  "movies": {
-   "in": {},
-   "out": {
-    "1011477": "Karate Kid: Os Campeões",
-    "1576": "Resident Evil",
-    "65754": "Millennium 1: Os Homens Que Odeiam as Mulheres",
-    "7737": "Resident Evil 3 - Extinção"
-   }
-  },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "105776": "The 1980s: The Deadliest Decade",
-    "105881": "Caçadores de Dinossauros",
-    "105935": "Pico da Neblina",
-    "40268": "Curiosidade"
+    "106756": "Segredos Sinistros"
    },
    "out": {
-    "203414": "A Loja de Plantas Retrô da Mikey e da Joanna",
-    "218190": "Caçadores de Dinossauros",
-    "308283": "Curiosidade",
-    "69056": "The 1980s: The Deadliest Decade",
-    "91907": "Pico da Neblina"
+    "244840": "Dr. Pimple Popper: Pop Ups",
+    "85429": "Segredos Sinistros"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "1263249": "Sentinela - Ameaça Oculta",
-    "18588": "Armadilha Fatal",
-    "724717": "Plano B",
-    "881693": "O Astronauta",
-    "975": "Horizontes da Glória"
+    "1000678": "Substância Negra",
+    "522466": "Terras Perigosas",
+    "865797": "Biosfera"
    },
    "out": {
-    "1063190": "Horizontes da Glória",
-    "28433": "O Ódio é Cego",
-    "320433": "Ninja o Guerreiro Imortal",
-    "865797": "Biosfera",
-    "933943": "Crime e Sentença"
+    "1128872": "Shrooms",
+    "462693": "Fama a Qualquer Preço",
+    "975262": "A Era de Kasym"
    }
   },
-  "name": "Looke Amazon Channel"
+  "name": "Looke Amazon Channel",
+  "shows": {
+   "in": {
+    "108855": "Tunadas"
+   },
+   "out": {
+    "124397": "Tunadas"
+   }
+  }
  },
- "atl": {
+ "amu": {
   "movies": {
    "in": {
-    "51999": "O Sentido do Amor"
+    "1645880": "Revolução Contra a Morte"
    },
    "out": {}
   },
-  "name": "Telecine Amazon Channel"
+  "name": "MUBI Amazon Channel"
  },
  "bac": {
   "movies": {
-   "in": {
-    "1193724": "Nazistas Africanos do Kung Fu"
-   },
+   "in": {},
    "out": {
-    "735933": "Nazistas Africanos do Kung Fu"
+    "118534": "Vidocq, Um Escândalo em Paris"
    }
   },
   "name": "Belas Artes à La Carte"
@@ -70,49 +57,22 @@
  "cru": {
   "movies": {
    "in": {
-    "1053075": "Next Sky"
-   },
-   "out": {
-    "1143875": "Next Sky",
     "962828": "Kaede New Town"
-   }
+   },
+   "out": {}
   },
   "name": "Crunchyroll",
   "shows": {
    "in": {
-    "105473": "Katana Maidens ~ Toji No Miko"
+    "108194": "Fushigi Yuugi - O Jogo Misterioso",
+    "108460": "Battle Athletess Daiundoukai Restart!",
+    "75865": "Teasing Master Takagi-san",
+    "84737": "Princesa Psíquica"
    },
    "out": {
-    "75864": "Katana Maidens ~ Toji No Miko"
-   }
-  }
- },
- "dnp": {
-  "movies": {
-   "in": {
-    "13062": "Saltitão",
-    "804074": "Sophie e Baron",
-    "993736": "Hora de Brilhar"
-   },
-   "out": {
-    "1448322": "Saltitão",
-    "674446": "D. Wade: Life Unexpected",
-    "932104": "Something's Coming: West Side Story"
-   }
-  },
-  "name": "Disney Plus",
-  "shows": {
-   "in": {
-    "104065": "Bingo e Rolly",
-    "104859": "Drenar Os Oceanos",
-    "115996": "Sem Limites",
-    "274388": "Homem de Ferro e Seus Espetaculares Amigos"
-   },
-   "out": {
-    "296258": "Sem Limites",
-    "309978": "Homem de Ferro e Seus Espetaculares Amigos",
-    "72089": "Bingo e Rolly",
-    "98303": "Drenar Os Oceanos"
+    "23374": "Fushigi Yuugi - O Jogo Misterioso",
+    "94196": "Battle Athletess Daiundoukai Restart!",
+    "97250": "Princesa Psíquica"
    }
   }
  },
@@ -120,164 +80,166 @@
   "movies": {
    "in": {},
    "out": {
-    "500458": "Marighella"
+    "1192718": "Antes do Prato"
    }
   },
   "name": "Globoplay",
   "shows": {
    "in": {
-    "221684": "Isso Tem Nome"
+    "106936": "Selva de Pedra",
+    "108855": "Tunadas"
    },
-   "out": {}
+   "out": {
+    "124397": "Tunadas",
+    "204925": "O Colégio dos Escândalos",
+    "210141": "Relatos do Front - A Outra Face do Cartão Postal",
+    "99027": "Selva de Pedra"
+   }
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "1263249": "Sentinela - Ameaça Oculta",
-    "1521009": "Para Além do Paraíso",
-    "724717": "Plano B",
-    "881693": "O Astronauta",
-    "8867": "Fúria Silenciosa",
-    "899632": "A Turma",
-    "975": "Horizontes da Glória"
-   },
-   "out": {
-    "1063190": "Horizontes da Glória",
-    "320433": "Ninja o Guerreiro Imortal",
+    "1000678": "Substância Negra",
     "379532": "Tempo de Mudanças",
     "42040": "Rei David",
-    "468320": "Caça e Caçador",
-    "469": "Para Além do Paraíso",
-    "75735": "Apocalipse Zumbi"
+    "522466": "Terras Perigosas",
+    "670428": "Psycho Goreman"
+   },
+   "out": {
+    "1022725": "Os Encantados",
+    "6610": "Terra Maravilhosa",
+    "715385": "Interdito a Cães e Italianos",
+    "844075": "Novos Deuses: Yang Jian",
+    "899632": "A Turma"
    }
   },
-  "name": "Looke"
+  "name": "Looke",
+  "shows": {
+   "in": {
+    "108855": "Tunadas"
+   },
+   "out": {
+    "124397": "Tunadas"
+   }
+  }
  },
  "mxx": {
-  "movies": {
-   "in": {},
-   "out": {
-    "1011477": "Karate Kid: Os Campeões"
-   }
-  },
   "name": "HBO Max",
   "shows": {
    "in": {
-    "105776": "The 1980s: The Deadliest Decade",
-    "105881": "Caçadores de Dinossauros",
-    "105935": "Pico da Neblina"
+    "106756": "Segredos Sinistros",
+    "328128": "Seveso: The Dioxin Disaster"
    },
    "out": {
-    "203414": "A Loja de Plantas Retrô da Mikey e da Joanna",
-    "218190": "Caçadores de Dinossauros",
-    "69056": "The 1980s: The Deadliest Decade",
-    "91907": "Pico da Neblina"
+    "85429": "Segredos Sinistros"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1402181": "Uma Equipe Nada Normal",
-    "1532787": "The Bend in the River",
-    "1823907": "Russell Brand: Um Segredo Mal Guardado",
-    "1824685": "Quem Matou a Viúva do Banqueiro?",
-    "274167": "Pai Há Só Um!",
-    "278184": "Gharana Mogudu",
-    "2787": "Eclipse Mortal",
-    "419680": "Pai Há Só Um... Ou Dois",
-    "511817": "Wendell e Wild",
-    "615457": "Ninguém",
-    "9408": "Dia de Surf"
+    "1659389": "One Piece: Heroínas",
+    "20492": "Life in a ... Metro",
+    "554279": "Natal no Riacho",
+    "744876": "A Maldição do Poço",
+    "814338": "O Amante de Lady Chatterley"
    },
    "out": {
-    "1064869": "Panji, o Caveira",
-    "1074656": "Amor² Outra Vez",
-    "1226841": "A Grande Noite da Pop",
-    "1468789": "Planeta dos Solteiros: Aventura na Grécia",
-    "1659389": "One Piece: Heroínas",
-    "33273": "Cela 211",
-    "467980": "El Hubiera Sí Existe",
-    "591275": "Rua do Medo - Parte 3: 1666",
-    "687156": "Secreto e Proibido",
-    "744876": "A Maldição do Poço",
-    "948038": "Elena Sabe"
+    "1330395": "O efeito Casa Branca",
+    "1381548": "My Future You",
+    "1489543": "GDN",
+    "1636918": "Detox de Plástico",
+    "278184": "Gharana Mogudu"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "128036": "Força-Queer",
-    "233732": "Todo o Amor dos Nossos Corações",
-    "281722": "Será Sempre Amor",
-    "334629": "Love is Blind: África do Sul",
-    "340516": "Em Dezembro Chegavam as Brisas",
-    "342322": "Literally! With Rob Lowe"
+    "108284": "A Lenda do Nove Caudas",
+    "135864": "A Ilha dos Elfos",
+    "195298": "O Cangaceiro do Futuro",
+    "216811": "Três Vidas",
+    "217662": "A Riqueza de Gunther",
+    "82104": "A Ordem"
    },
    "out": {
-    "217662": "A Riqueza de Gunther",
-    "226135": "Arnold",
-    "278127": "Os Segredos do Palácio Tang",
-    "71308": "Desajustados",
-    "82104": "A Ordem",
-    "96160": "My Holo Love"
+    "119105": "Feria: Segredos Obscuros",
+    "128036": "Força-Queer",
+    "296549": "The Biggest Loser: O Peso da Verdade",
+    "327334": "A Lenda do Nove Caudas",
+    "342322": "Literally! With Rob Lowe",
+    "4755": "Rainha do Almoço"
    }
   }
  },
  "pmp": {
-  "name": "Paramount Plus",
-  "shows": {
+  "movies": {
    "in": {
-    "106143": "Deer Squad"
+    "587272": "Pai a Tempo Inteiro",
+    "668742": "Pai Não Há Mais Que Um 2",
+    "975120": "Pai a Gente Só Tem Um 3"
    },
    "out": {
-    "247073": "Deer Squad"
+    "17379": "Tudo o que Sonhei"
    }
-  }
+  },
+  "name": "Paramount Plus"
  },
  "prv": {
   "movies": {
    "in": {
-    "10923": "Cody Banks - Agente de Palmo e Meio",
-    "1147710": "Sequestro 1971",
-    "1166012": "Checkin’ It Twice",
-    "1194963": "Ruídos",
-    "1215918": "A Casa do Engano",
-    "1388694": "O Assassino do Calendário",
-    "14398": "Os Especialistas do Crime",
-    "38717": "Madison",
-    "38805": "Os Lírios do Campo",
-    "430155": "Coma",
-    "550201": "A Piscina",
-    "934287": "O Último Paciente",
-    "975": "Horizontes da Glória"
+    "1000678": "Substância Negra",
+    "172501": "Os Três Mosqueteiros Trapalhões",
+    "253": "007 - Vive e Deixa Morrer",
+    "36670": "007 - Nunca Mais Digas Nunca",
+    "428446": "A Única Saída",
+    "593067": "OS FORASTEIROS",
+    "670428": "Psycho Goreman",
+    "724717": "Plano B",
+    "767350": "De Repente o Amor Acontece",
+    "802372": "Os Odiados do Casamento",
+    "881693": "O Astronauta",
+    "9989": "Conspiração.com"
    },
    "out": {
-    "1063190": "Horizontes da Glória",
-    "122928": "A Carta",
-    "1256724": "Meu Primeiro Amor de Verão",
-    "1367853": "Coma",
-    "17768": "Em Roma... era assim",
-    "257445": "Goosebumps: Arrepios",
-    "298583": "Amor em Roma",
-    "34480": "A Descida - Parte 2",
-    "382127": "Manifesto (Legendado)",
-    "394830": "The Crucifixion",
-    "449924": "Ip Man 4",
-    "462927": "Xiong Chumo - Qihuan Kongjian",
-    "561557": "Em Busca do Castelo Dourado"
+    "14398": "Os Especialistas do Crime",
+    "1500112": "Women and the Wind",
+    "1700680": "Louco México Mágico",
+    "172497": "O Cinderelo Trapalhão",
+    "178809": "A Colónia",
+    "339877": "A Paixão de Van Gogh",
+    "38717": "Madison",
+    "38805": "Os Lírios do Campo",
+    "39103": "Dragon Ball Z - O Poder Misterioso",
+    "550485": "Batla House",
+    "621013": "A Química dos Corações",
+    "791469": "Dark Web: Cicada 3301"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "105160": "Wild Brazil"
+    "108284": "A Lenda do Nove Caudas",
+    "108855": "Tunadas",
+    "258862": "Joia Sagrada",
+    "2942": "Os Tudors",
+    "309136": "Os Octonautas"
    },
    "out": {
-    "251121": "Acidente?",
-    "78616": "Wild Brazil"
+    "124397": "Tunadas",
+    "327334": "A Lenda do Nove Caudas",
+    "37472": "Os Octonautas"
    }
   }
+ },
+ "ptv": {
+  "movies": {
+   "in": {},
+   "out": {
+    "472449": "Um Ano Depois Daquele Natal"
+   }
+  },
+  "name": "Pluto TV"
  }
 }

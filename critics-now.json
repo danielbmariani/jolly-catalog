@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -9,7 +9,7 @@
       "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review"
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -17,7 +17,7 @@
       "url": "https://www.rogerebert.com/reviews/a-fox-under-a-pink-moon-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -25,7 +25,7 @@
       "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -33,7 +33,7 @@
       "url": "https://www.rogerebert.com/reviews/the-bend-in-the-river-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -41,7 +41,7 @@
       "url": "https://www.rogerebert.com/reviews/everybody-digs-bill-evans-anders-danielsen-lie-movie-review-2026"
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -49,7 +49,7 @@
       "url": "https://www.rogerebert.com/reviews/the-friends-house-is-here-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -6255,46 +6255,6 @@
       "rating": "5★",
       "title": "Our Girls: the Southport Families",
       "url": "https://www.theguardian.com/tv-and-radio/2025/dec/09/our-girls-the-southport-families-review-repeatedly-leaves-you-in-fountains-of-tears"
-    },
-    {
-      "date": "2025-12-05",
-      "media_type": "movie",
-      "outlet": "IndieWire",
-      "rating": "B+",
-      "title": "WTO/99",
-      "url": "https://www.indiewire.com/criticism/movies/wto-99-documentary-review-1235165170/"
-    },
-    {
-      "date": "2025-12-05",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "Kill Bill: The Whole Bloody Affair",
-      "url": "https://www.rogerebert.com/reviews/kill-bill-the-whole-bloody-affair-quentin-tarantino-film-review"
-    },
-    {
-      "date": "2025-12-05",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "Little Trouble Girls",
-      "url": "https://www.rogerebert.com/reviews/little-trouble-girls-film-review-2025"
-    },
-    {
-      "date": "2025-12-05",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "The Chronology of Water",
-      "url": "https://www.rogerebert.com/reviews/the-chronology-of-water-kristen-stewart-film-review-2025"
-    },
-    {
-      "date": "2025-12-05",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "Merrily We Roll Along",
-      "url": "https://www.rogerebert.com/reviews/merrily-we-roll-along-daniel-radcliffe-musical-film-review-2025"
     }
   ],
   "movie:tmdb:1434103": {
@@ -6851,10 +6811,10 @@
           "host": null,
           "kind": "included",
           "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.ad0e12a6-23bf-4059-b8ed-5db4a7e42300",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.ad0e12a6-23bf-4059-b8ed-5db4a7e42300&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/watch?gti=amzn1.dv.gti.ad0e12a6-23bf-4059-b8ed-5db4a7e42300&territory=BR&time=auto",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ad0e12a6-23bf-4059-b8ed-5db4a7e42300"
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.05a4b489-b151-49b2-8ce1-a6d109e02bf9",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.05a4b489-b151-49b2-8ce1-a6d109e02bf9&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/watch?gti=amzn1.dv.gti.05a4b489-b151-49b2-8ce1-a6d109e02bf9&territory=BR&time=auto",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.05a4b489-b151-49b2-8ce1-a6d109e02bf9"
           },
           "price": null,
           "provider": "Amazon Prime Video",
@@ -6869,7 +6829,7 @@
         "Amazon Prime Video"
       ],
       "urls": {
-        "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ad0e12a6-23bf-4059-b8ed-5db4a7e42300"
+        "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.05a4b489-b151-49b2-8ce1-a6d109e02bf9"
       }
     },
     "year": 2019
@@ -8351,7 +8311,7 @@
     "poster": "/67hNnsOQmC6DDYf7SuZc3ReldsB.jpg",
     "recs": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/a-fox-under-a-pink-moon-documentary-film-review-2026"
@@ -8519,7 +8479,7 @@
     "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
     "recs": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review"
@@ -11321,29 +11281,6 @@
     ],
     "title": "Sound of Falling",
     "tmdb_id": 1221061,
-    "year": 2025
-  },
-  "tt28834646": {
-    "age": {
-      "classind": "16",
-      "source": "BR"
-    },
-    "genres": [
-      18
-    ],
-    "media_type": "movie",
-    "original_title": "Kaj ti je deklica",
-    "poster": "/etH5TJk18eua1i4xke8E2rYEpqB.jpg",
-    "recs": [
-      {
-        "date": "2025-12-05",
-        "outlet": "RogerEbert.com",
-        "rating": "3.5★",
-        "url": "https://www.rogerebert.com/reviews/little-trouble-girls-film-review-2025"
-      }
-    ],
-    "title": "Little Trouble Girls",
-    "tmdb_id": 1019871,
     "year": 2025
   },
   "tt29009930": {
@@ -14511,30 +14448,6 @@
     "tmdb_id": 1302904,
     "year": 2026
   },
-  "tt32641442": {
-    "age": {
-      "classind": "14",
-      "source": "US"
-    },
-    "genres": [
-      35,
-      10402
-    ],
-    "media_type": "movie",
-    "original_title": "Merrily We Roll Along",
-    "poster": "/8h3uNPMdQKr7ffwAjU0aURFqIK.jpg",
-    "recs": [
-      {
-        "date": "2025-12-05",
-        "outlet": "RogerEbert.com",
-        "rating": "3.5★",
-        "url": "https://www.rogerebert.com/reviews/merrily-we-roll-along-daniel-radcliffe-musical-film-review-2025"
-      }
-    ],
-    "title": "Merrily We Roll Along",
-    "tmdb_id": 1306400,
-    "year": 2025
-  },
   "tt32649961": {
     "age": {
       "classind": "16",
@@ -14796,10 +14709,10 @@
           "host": null,
           "kind": "rent",
           "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.422fdbd9-e606-47b8-946f-8bc55dcfaa09",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.422fdbd9-e606-47b8-946f-8bc55dcfaa09&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.422fdbd9-e606-47b8-946f-8bc55dcfaa09&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.422fdbd9-e606-47b8-946f-8bc55dcfaa09"
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0"
           },
           "price": "14,90 R$",
           "provider": "Amazon Video",
@@ -14848,10 +14761,10 @@
           "host": null,
           "kind": "buy",
           "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.422fdbd9-e606-47b8-946f-8bc55dcfaa09",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.422fdbd9-e606-47b8-946f-8bc55dcfaa09&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.422fdbd9-e606-47b8-946f-8bc55dcfaa09&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.422fdbd9-e606-47b8-946f-8bc55dcfaa09"
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0"
           },
           "price": "49,90 R$",
           "provider": "Amazon Video",
@@ -16068,7 +15981,7 @@
     "poster": "/zXZel9xntywX8PV7GgeP5fRYH33.jpg",
     "recs": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/everybody-digs-bill-evans-anders-danielsen-lie-movie-review-2026"
@@ -17650,26 +17563,6 @@
     "title": "Bucking Fastard",
     "tmdb_id": 1429713,
     "year": 2026
-  },
-  "tt35670909": {
-    "age": null,
-    "genres": [
-      99
-    ],
-    "media_type": "movie",
-    "original_title": "WTO/99",
-    "poster": "/rENBge2T3rn64HTUU8JQbmNkLKn.jpg",
-    "recs": [
-      {
-        "date": "2025-12-05",
-        "outlet": "IndieWire",
-        "rating": "B+",
-        "url": "https://www.indiewire.com/criticism/movies/wto-99-documentary-review-1235165170/"
-      }
-    ],
-    "title": "WTO/99",
-    "tmdb_id": 1428753,
-    "year": 2025
   },
   "tt35672862": {
     "age": {
@@ -19287,7 +19180,7 @@
     "poster": "/aXNm7mgW22mxCSwSV7i7GHjy6Ga.jpg",
     "recs": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/iron-boy-french-animated-film-review-2026"
@@ -20533,7 +20426,7 @@
     "poster": "/wjdsle7hI2dw0Z7yAump1I19E3i.jpg",
     "recs": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/the-bend-in-the-river-documentary-film-review-2026"
@@ -22027,7 +21920,7 @@
     "poster": "/c08mBqkNPZKtZ5H9Y5KH8UxDD9U.jpg",
     "recs": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
@@ -25352,29 +25245,6 @@
     "title": "Gnomes",
     "tmdb_id": 335813,
     "year": 2026
-  },
-  "tt8667404": {
-    "age": {
-      "classind": "18",
-      "source": "BR"
-    },
-    "genres": [
-      18
-    ],
-    "media_type": "movie",
-    "original_title": "The Chronology of Water",
-    "poster": "/pU3GZI6C9lxzxUnBccIQLThDLVY.jpg",
-    "recs": [
-      {
-        "date": "2025-12-05",
-        "outlet": "RogerEbert.com",
-        "rating": "4★",
-        "url": "https://www.rogerebert.com/reviews/the-chronology-of-water-kristen-stewart-film-review-2025"
-      }
-    ],
-    "title": "The Chronology of Water",
-    "tmdb_id": 524635,
-    "year": 2025
   },
   "tt8879928": {
     "age": {
