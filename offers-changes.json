@@ -1,235 +1,251 @@
 {
- "_generated": "2026-12-06",
- "_previous": "2026-12-05",
+ "_generated": "2026-12-07",
+ "_previous": "2026-12-06",
  "aho": {
+  "movies": {
+   "in": {
+    "1321476": "Zuzubalândia: O Filme"
+   },
+   "out": {}
+  },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "106756": "Segredos Sinistros"
+    "110957": "90 Dias Para Casar: Felizes Para Sempre? - Contra-Ataque"
    },
    "out": {
-    "244840": "Dr. Pimple Popper: Pop Ups",
-    "85429": "Segredos Sinistros"
+    "105161": "90 Dias Para Casar: Felizes Para Sempre? - Contra-Ataque",
+    "218971": "Crimes Misteriosos: Harvey Weinstein"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "1000678": "Substância Negra",
-    "522466": "Terras Perigosas",
-    "865797": "Biosfera"
+    "17218": "Punhos de Campeão",
+    "342765": "Carta Branca"
    },
    "out": {
-    "1128872": "Shrooms",
-    "462693": "Fama a Qualquer Preço",
-    "975262": "A Era de Kasym"
+    "252291": "ABC da Greve",
+    "28571": "A Herdeira"
    }
   },
-  "name": "Looke Amazon Channel",
-  "shows": {
-   "in": {
-    "108855": "Tunadas"
-   },
-   "out": {
-    "124397": "Tunadas"
-   }
-  }
+  "name": "Looke Amazon Channel"
  },
- "amu": {
+ "atl": {
   "movies": {
    "in": {
-    "1645880": "Revolução Contra a Morte"
+    "1066138": "Branca de Neve",
+    "1067119": "João e Maria"
    },
    "out": {}
   },
-  "name": "MUBI Amazon Channel"
+  "name": "Telecine Amazon Channel"
  },
  "bac": {
   "movies": {
-   "in": {},
-   "out": {
-    "118534": "Vidocq, Um Escândalo em Paris"
-   }
+   "in": {
+    "101315": "Vítimas do Ódio",
+    "10537": "The Doors: O Mito de Uma Geração",
+    "11336": "Zona de Perigo",
+    "11454": "Caçada ao Amanhecer",
+    "11645": "Ran - Os Senhores da Guerra",
+    "11709": "Camille Claudel",
+    "11986": "Betty Blue",
+    "124504": "Que fazemos nós no meio da revolução?",
+    "1376838": "Um Triste e Belo Mundo",
+    "1416": "A Guarda Costeira",
+    "14924": "Sid & Nancy - O Amor Pode Matar",
+    "16520": "O Rei e Eu",
+    "18499": "O Declínio do Império Americano",
+    "19997": "Torrentes de Paixão",
+    "2107": "Viver e Amar em Los Angeles",
+    "2263": "O Enigma da Caixa de Música",
+    "227": "Os Marginais",
+    "25501": "Dominados Pelo Desejo",
+    "26030": "Bob, o Jogador",
+    "32689": "Nome: Carmen",
+    "396485": "Mulheres da Noite",
+    "40494": "Trapézio",
+    "41166": "Plenty - O Mundo de uma Mulher",
+    "41804": "Todas as Manhãs do Mundo",
+    "41876": "Os Malditos",
+    "4193": "Morte ao Sol",
+    "42102": "Um Sonho de Domingo",
+    "46021": "Uma Mão Cheia de Pó",
+    "47718": "Não Dou Beijos",
+    "48259": "Crimes do Coração",
+    "55562": "Rosa Luxemburgo",
+    "64097": "Max, Meu Amor",
+    "650783": "Vigaristas em Hollywood",
+    "69007": "O Cônsul Honorário",
+    "77": "Amnésia",
+    "79420": "Partir e Voltar",
+    "8069": "Barbarela",
+    "821": "O Julgamento de Nuremberga",
+    "86664": "Paixão Juvenil",
+    "88818": "Objeto do Desejo",
+    "892": "Delicatessen",
+    "9065": "Europa",
+    "98632": "António e Cleópatra"
+   },
+   "out": {}
   },
   "name": "Belas Artes à La Carte"
  },
  "cru": {
-  "movies": {
-   "in": {
-    "962828": "Kaede New Town"
-   },
-   "out": {}
-  },
   "name": "Crunchyroll",
   "shows": {
    "in": {
-    "108194": "Fushigi Yuugi - O Jogo Misterioso",
-    "108460": "Battle Athletess Daiundoukai Restart!",
-    "75865": "Teasing Master Takagi-san",
-    "84737": "Princesa Psíquica"
+    "45844": "Star Blazers [Space Battleship Yamato] 2205: The New Voyage",
+    "67249": "The Prince of Tennis II"
    },
    "out": {
-    "23374": "Fushigi Yuugi - O Jogo Misterioso",
-    "94196": "Battle Athletess Daiundoukai Restart!",
-    "97250": "Princesa Psíquica"
+    "157583": "Star Blazers [Space Battleship Yamato] 2205: The New Voyage",
+    "205493": "The Prince of Tennis II"
    }
   }
  },
+ "dnp": {
+  "movies": {
+   "in": {
+    "1318621": "Os Descendentes: Viagem ao Mundo Sombrio",
+    "1794619": "Um Forte Natal: Uma Curta de Bob's Burgers"
+   },
+   "out": {
+    "1849821": "Os Descendentes: Viagem ao Mundo Sombrio",
+    "993736": "Hora de Brilhar"
+   }
+  },
+  "name": "Disney Plus"
+ },
  "gop": {
   "movies": {
-   "in": {},
+   "in": {
+    "1066138": "Branca de Neve",
+    "1067119": "João e Maria"
+   },
    "out": {
-    "1192718": "Antes do Prato"
+    "1021330": "Corpolítica",
+    "416499": "The Rolling Stones - Havana Moon"
    }
   },
   "name": "Globoplay",
   "shows": {
    "in": {
-    "106936": "Selva de Pedra",
-    "108855": "Tunadas"
+    "296131": "Amores Livres"
    },
    "out": {
-    "124397": "Tunadas",
-    "204925": "O Colégio dos Escândalos",
-    "210141": "Relatos do Front - A Outra Face do Cartão Postal",
-    "99027": "Selva de Pedra"
+    "83866": "Cambalacho"
    }
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "1000678": "Substância Negra",
-    "379532": "Tempo de Mudanças",
-    "42040": "Rei David",
-    "522466": "Terras Perigosas",
-    "670428": "Psycho Goreman"
+    "468320": "Caça e Caçador",
+    "532658": "Um Fim de Semana de Matar"
    },
    "out": {
-    "1022725": "Os Encantados",
-    "6610": "Terra Maravilhosa",
-    "715385": "Interdito a Cães e Italianos",
-    "844075": "Novos Deuses: Yang Jian",
-    "899632": "A Turma"
+    "3088": "A Paixão dos Fortes",
+    "754765": "A Última Jornada de Paul W.R."
    }
   },
-  "name": "Looke",
-  "shows": {
+  "name": "Looke"
+ },
+ "mbi": {
+  "movies": {
    "in": {
-    "108855": "Tunadas"
+    "1645880": "Revolução Contra a Morte"
    },
    "out": {
-    "124397": "Tunadas"
+    "37050": "Os Normais: O Filme"
    }
-  }
+  },
+  "name": "MUBI"
  },
  "mxx": {
+  "movies": {
+   "in": {
+    "1321476": "Zuzubalândia: O Filme"
+   },
+   "out": {}
+  },
   "name": "HBO Max",
   "shows": {
    "in": {
-    "106756": "Segredos Sinistros",
-    "328128": "Seveso: The Dioxin Disaster"
+    "110957": "90 Dias Para Casar: Felizes Para Sempre? - Contra-Ataque"
    },
    "out": {
-    "85429": "Segredos Sinistros"
+    "105161": "90 Dias Para Casar: Felizes Para Sempre? - Contra-Ataque"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1659389": "One Piece: Heroínas",
-    "20492": "Life in a ... Metro",
-    "554279": "Natal no Riacho",
-    "744876": "A Maldição do Poço",
-    "814338": "O Amante de Lady Chatterley"
+    "1024621": "Call Me Chihiro",
+    "1381548": "My Future You",
+    "1636918": "Detox de Plástico",
+    "268100": "Casa Grande",
+    "687156": "Secreto e Proibido",
+    "7484": "Boog & Elliot Vão à Caça"
    },
    "out": {
-    "1330395": "O efeito Casa Branca",
-    "1381548": "My Future You",
-    "1489543": "GDN",
-    "1636918": "Detox de Plástico",
-    "278184": "Gharana Mogudu"
+    "1010928": "Ladras",
+    "1659389": "One Piece: Heroínas",
+    "20492": "Life in a ... Metro",
+    "622951": "A Sun",
+    "814338": "O Amante de Lady Chatterley",
+    "911522": "Boog & Elliot Vão à Caça"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "108284": "A Lenda do Nove Caudas",
+    "109480": "Ultimate Beastmaster Brasil",
+    "119105": "Feria: Segredos Obscuros",
+    "137903": "O Desaparecimento de Birgit Meier",
+    "243182": "Magenta Coal",
+    "68791": "Gochisousan"
+   },
+   "out": {
+    "100412": "O Clube das Baby-Sitters",
     "135864": "A Ilha dos Elfos",
     "195298": "O Cangaceiro do Futuro",
-    "216811": "Três Vidas",
-    "217662": "A Riqueza de Gunther",
+    "69886": "Ultimate Beastmaster Brasil",
     "82104": "A Ordem"
-   },
-   "out": {
-    "119105": "Feria: Segredos Obscuros",
-    "128036": "Força-Queer",
-    "296549": "The Biggest Loser: O Peso da Verdade",
-    "327334": "A Lenda do Nove Caudas",
-    "342322": "Literally! With Rob Lowe",
-    "4755": "Rainha do Almoço"
    }
   }
- },
- "pmp": {
-  "movies": {
-   "in": {
-    "587272": "Pai a Tempo Inteiro",
-    "668742": "Pai Não Há Mais Que Um 2",
-    "975120": "Pai a Gente Só Tem Um 3"
-   },
-   "out": {
-    "17379": "Tudo o que Sonhei"
-   }
-  },
-  "name": "Paramount Plus"
  },
  "prv": {
   "movies": {
    "in": {
-    "1000678": "Substância Negra",
-    "172501": "Os Três Mosqueteiros Trapalhões",
-    "253": "007 - Vive e Deixa Morrer",
-    "36670": "007 - Nunca Mais Digas Nunca",
-    "428446": "A Única Saída",
-    "593067": "OS FORASTEIROS",
-    "670428": "Psycho Goreman",
-    "724717": "Plano B",
-    "767350": "De Repente o Amor Acontece",
-    "802372": "Os Odiados do Casamento",
-    "881693": "O Astronauta",
-    "9989": "Conspiração.com"
+    "122928": "A Carta",
+    "284": "O Apartamento",
+    "339877": "A Paixão de Van Gogh",
+    "532658": "Um Fim de Semana de Matar",
+    "550485": "Batla House",
+    "791469": "Dark Web: Cicada 3301"
    },
    "out": {
-    "14398": "Os Especialistas do Crime",
-    "1500112": "Women and the Wind",
-    "1700680": "Louco México Mágico",
-    "172497": "O Cinderelo Trapalhão",
-    "178809": "A Colónia",
-    "339877": "A Paixão de Van Gogh",
-    "38717": "Madison",
-    "38805": "Os Lírios do Campo",
-    "39103": "Dragon Ball Z - O Poder Misterioso",
-    "550485": "Batla House",
-    "621013": "A Química dos Corações",
-    "791469": "Dark Web: Cicada 3301"
+    "1226406": "O Amor Dói",
+    "1438118": "O Apartamento",
+    "172501": "Os Três Mosqueteiros Trapalhões",
+    "253": "007 - Vive e Deixa Morrer",
+    "767350": "De Repente o Amor Acontece",
+    "972433": "Corrida para a Glória"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "108284": "A Lenda do Nove Caudas",
-    "108855": "Tunadas",
-    "258862": "Joia Sagrada",
-    "2942": "Os Tudors",
-    "309136": "Os Octonautas"
+    "110240": "Mister Maker",
+    "344635": "Rust to Gold: Secret Supercar Vaults"
    },
    "out": {
-    "124397": "Tunadas",
-    "327334": "A Lenda do Nove Caudas",
-    "37472": "Os Octonautas"
+    "279610": "Amazon Music Live Brasil",
+    "32138": "Mister Maker"
    }
   }
  },
@@ -237,9 +253,15 @@
   "movies": {
    "in": {},
    "out": {
-    "472449": "Um Ano Depois Daquele Natal"
+    "601197": "Avó psicótica"
    }
   },
-  "name": "Pluto TV"
+  "name": "Pluto TV",
+  "shows": {
+   "in": {
+    "655": "Star Trek: A Geração Seguinte"
+   },
+   "out": {}
+  }
  }
 }
