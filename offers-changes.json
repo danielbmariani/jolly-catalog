@@ -1,93 +1,74 @@
 {
- "_generated": "2026-12-07",
- "_previous": "2026-12-06",
+ "_generated": "2026-12-08",
+ "_previous": "2026-12-07",
  "aho": {
-  "movies": {
-   "in": {
-    "1321476": "Zuzubalândia: O Filme"
-   },
-   "out": {}
-  },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "110957": "90 Dias Para Casar: Felizes Para Sempre? - Contra-Ataque"
+    "113305": "Pocoyo",
+    "244840": "Dr. Pimple Popper: Pop Ups",
+    "328128": "Seveso: Veneno no Ar",
+    "344697": "Coragem, o Cão Covarde",
+    "76632": "A Sonhada Casa de Praia"
    },
    "out": {
-    "105161": "90 Dias Para Casar: Felizes Para Sempre? - Contra-Ataque",
-    "218971": "Crimes Misteriosos: Harvey Weinstein"
+    "2085": "Coragem, o Cão Covarde",
+    "2437": "Pocoyo"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "17218": "Punhos de Campeão",
-    "342765": "Carta Branca"
+    "1081464": "Os Conflitos na Irlanda",
+    "395444": "Perseguição",
+    "892048": "Todos Fazem Isso"
    },
    "out": {
-    "252291": "ABC da Greve",
-    "28571": "A Herdeira"
+    "865368": "Carmen",
+    "993733": "Fúria Sem Limites"
    }
   },
-  "name": "Looke Amazon Channel"
- },
- "atl": {
-  "movies": {
+  "name": "Looke Amazon Channel",
+  "shows": {
    "in": {
-    "1066138": "Branca de Neve",
-    "1067119": "João e Maria"
+    "100708": "Cerco ao Terror 26/11",
+    "113254": "De Criança Para Criança"
    },
-   "out": {}
-  },
-  "name": "Telecine Amazon Channel"
+   "out": {
+    "289802": "De Criança Para Criança"
+   }
+  }
+ },
+ "atp": {
+  "name": "Apple TV",
+  "shows": {
+   "in": {
+    "111834": "Sereno - O Panda Zen"
+   },
+   "out": {
+    "290164": "Sereno - O Panda Zen"
+   }
+  }
+ },
+ "avl": {
+  "name": "Apple TV Amazon Channel",
+  "shows": {
+   "in": {
+    "111834": "Sereno - O Panda Zen"
+   },
+   "out": {
+    "290164": "Sereno - O Panda Zen"
+   }
+  }
  },
  "bac": {
   "movies": {
    "in": {
-    "101315": "Vítimas do Ódio",
-    "10537": "The Doors: O Mito de Uma Geração",
-    "11336": "Zona de Perigo",
-    "11454": "Caçada ao Amanhecer",
-    "11645": "Ran - Os Senhores da Guerra",
-    "11709": "Camille Claudel",
-    "11986": "Betty Blue",
-    "124504": "Que fazemos nós no meio da revolução?",
-    "1376838": "Um Triste e Belo Mundo",
-    "1416": "A Guarda Costeira",
-    "14924": "Sid & Nancy - O Amor Pode Matar",
-    "16520": "O Rei e Eu",
-    "18499": "O Declínio do Império Americano",
-    "19997": "Torrentes de Paixão",
-    "2107": "Viver e Amar em Los Angeles",
-    "2263": "O Enigma da Caixa de Música",
-    "227": "Os Marginais",
-    "25501": "Dominados Pelo Desejo",
-    "26030": "Bob, o Jogador",
-    "32689": "Nome: Carmen",
-    "396485": "Mulheres da Noite",
-    "40494": "Trapézio",
-    "41166": "Plenty - O Mundo de uma Mulher",
-    "41804": "Todas as Manhãs do Mundo",
-    "41876": "Os Malditos",
-    "4193": "Morte ao Sol",
-    "42102": "Um Sonho de Domingo",
-    "46021": "Uma Mão Cheia de Pó",
-    "47718": "Não Dou Beijos",
-    "48259": "Crimes do Coração",
-    "55562": "Rosa Luxemburgo",
-    "64097": "Max, Meu Amor",
-    "650783": "Vigaristas em Hollywood",
-    "69007": "O Cônsul Honorário",
-    "77": "Amnésia",
-    "79420": "Partir e Voltar",
-    "8069": "Barbarela",
-    "821": "O Julgamento de Nuremberga",
-    "86664": "Paixão Juvenil",
-    "88818": "Objeto do Desejo",
-    "892": "Delicatessen",
-    "9065": "Europa",
-    "98632": "António e Cleópatra"
+    "1441594": "O Caravaggio Perdido",
+    "21546": "Uma Flor Selvagem",
+    "2994": "Perigo: Diabolik",
+    "39074": "Janela de Quarto de Cama"
    },
    "out": {}
   },
@@ -97,171 +78,210 @@
   "name": "Crunchyroll",
   "shows": {
    "in": {
-    "45844": "Star Blazers [Space Battleship Yamato] 2205: The New Voyage",
-    "67249": "The Prince of Tennis II"
+    "112613": "Ranking of Kings"
    },
    "out": {
-    "157583": "Star Blazers [Space Battleship Yamato] 2205: The New Voyage",
-    "205493": "The Prince of Tennis II"
+    "207743": "Ranking of Kings"
    }
   }
  },
  "dnp": {
-  "movies": {
+  "name": "Disney Plus",
+  "shows": {
    "in": {
-    "1318621": "Os Descendentes: Viagem ao Mundo Sombrio",
-    "1794619": "Um Forte Natal: Uma Curta de Bob's Burgers"
+    "111974": "Zombies: O Mistério Monstruoso de Addison",
+    "112652": "Fancy Nancy Clancy",
+    "113305": "Pocoyo",
+    "261825": "You're the Worst",
+    "329925": "Prison Break: Fuga da Prisão"
    },
    "out": {
-    "1849821": "Os Descendentes: Viagem ao Mundo Sombrio",
-    "993736": "Hora de Brilhar"
+    "203884": "Zombies: O Mistério Monstruoso de Addison",
+    "2288": "Prison Break: Fuga da Prisão",
+    "2437": "Pocoyo",
+    "61118": "You're the Worst",
+    "80056": "Fancy Nancy Clancy"
    }
-  },
-  "name": "Disney Plus"
+  }
  },
  "gop": {
   "movies": {
-   "in": {
-    "1066138": "Branca de Neve",
-    "1067119": "João e Maria"
-   },
+   "in": {},
    "out": {
-    "1021330": "Corpolítica",
-    "416499": "The Rolling Stones - Havana Moon"
+    "555796": "Amazônia - O Despertar da Florestania"
    }
   },
   "name": "Globoplay",
   "shows": {
    "in": {
-    "296131": "Amores Livres"
+    "113305": "Pocoyo",
+    "343828": "Ganhei Um Amor de Natal",
+    "83866": "Cambalacho"
    },
    "out": {
-    "83866": "Cambalacho"
+    "2437": "Pocoyo",
+    "47711": "O Segredo de Feriha"
    }
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "468320": "Caça e Caçador",
-    "532658": "Um Fim de Semana de Matar"
+    "1366242": "Sobrevivênc.IA",
+    "29005": "A Noite Fez-se Para Amar",
+    "342765": "Carta Branca",
+    "4546": "O Conde de Monte Cristo",
+    "610349": "Mariya - O Simbolo de Uma Guerra",
+    "8286": "Mulher Infiel",
+    "892048": "Todos Fazem Isso"
    },
    "out": {
-    "3088": "A Paixão dos Fortes",
-    "754765": "A Última Jornada de Paul W.R."
+    "13197": "O Bairro da Mafia",
+    "20053": "O Cavalo da Sorte",
+    "21970": "Olhos na Floresta",
+    "379532": "Tempo de Mudanças",
+    "383869": "Mamãe, Voltei!",
+    "42040": "Rei David",
+    "468320": "Caça e Caçador"
    }
   },
-  "name": "Looke"
- },
- "mbi": {
-  "movies": {
+  "name": "Looke",
+  "shows": {
    "in": {
-    "1645880": "Revolução Contra a Morte"
-   },
-   "out": {
-    "37050": "Os Normais: O Filme"
-   }
-  },
-  "name": "MUBI"
- },
- "mxx": {
-  "movies": {
-   "in": {
-    "1321476": "Zuzubalândia: O Filme"
+    "100708": "Cerco ao Terror 26/11"
    },
    "out": {}
-  },
+  }
+ },
+ "mxx": {
   "name": "HBO Max",
   "shows": {
    "in": {
-    "110957": "90 Dias Para Casar: Felizes Para Sempre? - Contra-Ataque"
+    "113305": "Pocoyo",
+    "341960": "O Zoológico Amaldiçoado",
+    "344697": "Coragem, o Cão Covarde",
+    "76632": "A Sonhada Casa de Praia"
    },
    "out": {
-    "105161": "90 Dias Para Casar: Felizes Para Sempre? - Contra-Ataque"
+    "2085": "Coragem, o Cão Covarde",
+    "2437": "Pocoyo",
+    "99144": "Angel of Death"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1024621": "Call Me Chihiro",
-    "1381548": "My Future You",
-    "1636918": "Detox de Plástico",
-    "268100": "Casa Grande",
-    "687156": "Secreto e Proibido",
-    "7484": "Boog & Elliot Vão à Caça"
+    "1175785": "Diário da Dona Lurdes",
+    "1226406": "O Amor Dói",
+    "1517772": "Número Desconhecido: Catfish no Liceu",
+    "518452": "Tal Pai, Tal Filha",
+    "586940": "I Lost My Body",
+    "653588": "Assassinato nas Profundezas",
+    "667520": "Os Gatos Também Choram",
+    "87826": "Peso Pesado"
    },
    "out": {
-    "1010928": "Ladras",
-    "1659389": "One Piece: Heroínas",
-    "20492": "Life in a ... Metro",
-    "622951": "A Sun",
-    "814338": "O Amante de Lady Chatterley",
-    "911522": "Boog & Elliot Vão à Caça"
+    "1024621": "Call Me Chihiro",
+    "1381548": "My Future You",
+    "1400032": "10Dance",
+    "1636918": "Detox de Plástico",
+    "472734": "Miss XL",
+    "687156": "Secreto e Proibido",
+    "744876": "A Maldição do Poço",
+    "895001": "Segredos nas Paredes"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "109480": "Ultimate Beastmaster Brasil",
-    "119105": "Feria: Segredos Obscuros",
-    "137903": "O Desaparecimento de Birgit Meier",
-    "243182": "Magenta Coal",
-    "68791": "Gochisousan"
+    "113305": "Pocoyo",
+    "113372": "O Estripador",
+    "123531": "Se Eu Soubesse",
+    "233371": "Boogie Woogie",
+    "274660": "The Melody of Love",
+    "302987": "Gift",
+    "307853": "Luz em Dias de Chuva",
+    "344741": "Todo o Amor dos Nossos Corações"
    },
    "out": {
-    "100412": "O Clube das Baby-Sitters",
-    "135864": "A Ilha dos Elfos",
-    "195298": "O Cangaceiro do Futuro",
-    "69886": "Ultimate Beastmaster Brasil",
-    "82104": "A Ordem"
+    "119105": "Feria: Segredos Obscuros",
+    "137903": "O Desaparecimento de Birgit Meier",
+    "233732": "Todo o Amor dos Nossos Corações",
+    "240022": "3 Palavrinhas",
+    "243182": "Magenta Coal",
+    "2437": "Pocoyo",
+    "250132": "O Estripador",
+    "342265": "Luz em Dias de Chuva"
+   }
+  }
+ },
+ "pmp": {
+  "movies": {
+   "in": {
+    "1507275": "O Natal da Patrulha Canina"
+   },
+   "out": {
+    "1837215": "O Natal da Patrulha Canina"
+   }
+  },
+  "name": "Paramount Plus",
+  "shows": {
+   "in": {
+    "313630": "Eternally Yours",
+    "341792": "A Elite: Rangers do Exército Americano"
+   },
+   "out": {
+    "93476": "Ghosted - Oi Sumidxs"
    }
   }
  },
  "prv": {
   "movies": {
    "in": {
-    "122928": "A Carta",
-    "284": "O Apartamento",
-    "339877": "A Paixão de Van Gogh",
-    "532658": "Um Fim de Semana de Matar",
-    "550485": "Batla House",
-    "791469": "Dark Web: Cicada 3301"
+    "143550": "O Trapalhão nas Minas do Rei Salomão",
+    "1721121": "O Drama",
+    "342765": "Carta Branca",
+    "767350": "De Repente o Amor Acontece",
+    "869112": "Alguém Que Eu Costumava Conhecer"
    },
    "out": {
-    "1226406": "O Amor Dói",
-    "1438118": "O Apartamento",
-    "172501": "Os Três Mosqueteiros Trapalhões",
-    "253": "007 - Vive e Deixa Morrer",
-    "767350": "De Repente o Amor Acontece",
-    "972433": "Corrida para a Glória"
+    "10923": "Cody Banks - Agente de Palmo e Meio",
+    "1325734": "O Drama",
+    "339877": "A Paixão de Van Gogh",
+    "341689": "Como Falar Com Raparigas em Festas",
+    "593067": "OS FORASTEIROS"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "110240": "Mister Maker",
-    "344635": "Rust to Gold: Secret Supercar Vaults"
+    "113250": "Animacars",
+    "113254": "De Criança Para Criança",
+    "113305": "Pocoyo",
+    "17635": "Amor Proibido",
+    "248172": "S.O.S. Malibu",
+    "251121": "Acidente?"
    },
    "out": {
-    "279610": "Amazon Music Live Brasil",
-    "32138": "Mister Maker"
+    "2437": "Pocoyo",
+    "286729": "Animacars",
+    "289802": "De Criança Para Criança",
+    "4386": "S.O.S. Malibu"
    }
   }
  },
  "ptv": {
-  "movies": {
-   "in": {},
-   "out": {
-    "601197": "Avó psicótica"
-   }
-  },
   "name": "Pluto TV",
   "shows": {
    "in": {
-    "655": "Star Trek: A Geração Seguinte"
+    "113250": "Animacars",
+    "327489": "Novas Aventuras do Homem Morcego"
    },
-   "out": {}
+   "out": {
+    "286729": "Animacars",
+    "339975": "Novas Aventuras do Homem Morcego"
+   }
   }
  }
 }

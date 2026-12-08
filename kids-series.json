@@ -422,9 +422,32 @@
     "lists": [
       "csm-50"
     ],
-    "offers": [],
+    "offers": [
+      {
+        "audio": [],
+        "audio_pt": null,
+        "channel": null,
+        "host": null,
+        "kind": "ads",
+        "links": {
+          "android": "https://pluto.tv/br/shows/star-trek-the-next-generation-ptv4/",
+          "androidtv": null,
+          "tvos": null,
+          "web": "https://pluto.tv/br/shows/star-trek-the-next-generation-ptv4/"
+        },
+        "price": null,
+        "provider": "Pluto TV",
+        "quality": "SD",
+        "state": "trusted",
+        "sub_pt": null,
+        "tech": "plutotv",
+        "until": null
+      }
+    ],
     "poster": "/vkLzXddgUKH5VcpnYiRzpJFrZhz.jpg",
-    "providers": [],
+    "providers": [
+      "Pluto TV"
+    ],
     "status": "ended",
     "title": "Jornada nas Estrelas: A Nova Geração",
     "tmdb_id": 655
@@ -1992,198 +2015,15 @@
         "year": 2018
       }
     ],
-    "offers": [
-      {
-        "audio": [
-          "pt"
-        ],
-        "audio_pt": true,
-        "channel": null,
-        "host": null,
-        "kind": "included",
-        "links": {
-          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.70b04cb5-5e43-99ca-d951-da114824e45f",
-          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.70b04cb5-5e43-99ca-d951-da114824e45f&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-          "tvos": "aiv://aiv/watch?gti=amzn1.dv.gti.70b04cb5-5e43-99ca-d951-da114824e45f&territory=BR&time=auto",
-          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.70b04cb5-5e43-99ca-d951-da114824e45f"
-        },
-        "price": null,
-        "provider": "Amazon Prime Video",
-        "quality": "HD",
-        "state": "verified",
-        "sub_pt": null,
-        "tech": "amazonprimevideo",
-        "until": null
-      },
-      {
-        "audio": [
-          "da",
-          "de",
-          "en",
-          "es",
-          "es-419",
-          "fi",
-          "fr",
-          "it",
-          "ja",
-          "nl",
-          "no",
-          "pt",
-          "pt-BR",
-          "sv"
-        ],
-        "audio_pt": true,
-        "channel": null,
-        "host": null,
-        "kind": "included",
-        "links": {
-          "android": "https://www.disneyplus.com/play/08d6137e-e252-4a86-ad65-c31e4c430122",
-          "androidtv": "intent://www.disneyplus.com/play/08d6137e-e252-4a86-ad65-c31e4c430122#Intent;launchFlags=0x00800000;scheme=https;end",
-          "tvos": "https://www.disneyplus.com/play/08d6137e-e252-4a86-ad65-c31e4c430122",
-          "web": "https://www.disneyplus.com/browse/entity-aa19a59d-0c42-4b01-9fb9-ad24e7750207"
-        },
-        "price": null,
-        "provider": "Disney Plus",
-        "quality": "HD",
-        "state": "verified",
-        "sub_pt": true,
-        "tech": "disneyplus",
-        "until": null
-      },
-      {
-        "audio": [],
-        "audio_pt": null,
-        "channel": null,
-        "host": null,
-        "kind": "included",
-        "links": {
-          "android": "https://globoplay.globo.com/v/13787330",
-          "androidtv": "intent://globoplay.globo.com/v/13787330#Intent;launchFlags=0x00800000;scheme=https;component=com.globo.globotv/.title.TitleActivity;end",
-          "tvos": "https://globoplay.globo.com/v/13787330?utm_origin=tv_apps",
-          "web": "https://globoplay.globo.com/v/13787330"
-        },
-        "price": null,
-        "provider": "Globoplay",
-        "quality": "SD",
-        "state": "verified",
-        "sub_pt": null,
-        "tech": "globoplay",
-        "until": null
-      },
-      {
-        "audio": [
-          "en",
-          "es",
-          "pt"
-        ],
-        "audio_pt": true,
-        "channel": null,
-        "host": null,
-        "kind": "included",
-        "links": {
-          "android": "https://play.hbomax.com/video/watch/8a3eaacb-8a84-4f08-b456-15f1f33fab4c",
-          "androidtv": "intent://play.hbomax.com/video/watch/8a3eaacb-8a84-4f08-b456-15f1f33fab4c?utm_source=universal_search#Intent;launchFlags=0x00800000;scheme=https;end",
-          "tvos": "https://play.hbomax.com/video/watch/8a3eaacb-8a84-4f08-b456-15f1f33fab4c?utm_source=universal_search",
-          "web": "https://play.hbomax.com/video/watch/8a3eaacb-8a84-4f08-b456-15f1f33fab4c"
-        },
-        "price": null,
-        "provider": "HBO Max",
-        "quality": "HD",
-        "state": "verified",
-        "sub_pt": true,
-        "tech": "max",
-        "until": null
-      },
-      {
-        "audio": [
-          "pt"
-        ],
-        "audio_pt": true,
-        "channel": "Gloob",
-        "host": "Prime Video",
-        "kind": "channel",
-        "links": {
-          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.59fc343a-2e96-4650-8db7-b004f4466335",
-          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.59fc343a-2e96-4650-8db7-b004f4466335&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.59fc343a-2e96-4650-8db7-b004f4466335&territory=BR",
-          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.59fc343a-2e96-4650-8db7-b004f4466335"
-        },
-        "price": null,
-        "provider": "Gloob Amazon Channel",
-        "quality": "HD",
-        "state": "verified",
-        "sub_pt": null,
-        "tech": "amazonglobokids",
-        "until": null
-      },
-      {
-        "audio": [
-          "en",
-          "es",
-          "pt"
-        ],
-        "audio_pt": true,
-        "channel": "HBO Max",
-        "host": "Prime Video",
-        "kind": "channel",
-        "links": {
-          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.26b67e84-1536-4170-85f2-ffc61c9e60ca",
-          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.26b67e84-1536-4170-85f2-ffc61c9e60ca&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.26b67e84-1536-4170-85f2-ffc61c9e60ca&territory=BR",
-          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.26b67e84-1536-4170-85f2-ffc61c9e60ca"
-        },
-        "price": null,
-        "provider": "HBO Max Amazon Channel",
-        "quality": "HD",
-        "state": "verified",
-        "sub_pt": true,
-        "tech": "amazonhbomax",
-        "until": null
-      },
-      {
-        "audio": [
-          "en",
-          "es",
-          "fr",
-          "pt",
-          "sv"
-        ],
-        "audio_pt": true,
-        "channel": "Playkids Learning",
-        "host": "Prime Video",
-        "kind": "channel",
-        "links": {
-          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.737f2468-6dd7-4f68-87a2-7e9168a2bb37",
-          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.737f2468-6dd7-4f68-87a2-7e9168a2bb37&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.737f2468-6dd7-4f68-87a2-7e9168a2bb37&territory=BR",
-          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.737f2468-6dd7-4f68-87a2-7e9168a2bb37"
-        },
-        "price": null,
-        "provider": "Playkids Learning Amazon Channel",
-        "quality": "HD",
-        "state": "verified",
-        "sub_pt": false,
-        "tech": "amazonplaykids",
-        "until": null
-      }
-    ],
     "poster": "/1fmaC3t96Napg7TR9SsfOX8q11X.jpg",
     "providers": [
       "Amazon Prime Video",
-      "Disney Plus",
+      "Amazon Prime Video with Ads",
       "Globoplay",
-      "Gloob Amazon Channel",
       "HBO Max",
       "HBO Max Amazon Channel",
-      "Playkids Learning Amazon Channel"
-    ],
-    "providers_verified": [
-      "Amazon Prime Video",
-      "Disney Plus",
-      "Globoplay",
-      "Gloob Amazon Channel",
-      "HBO Max",
-      "HBO Max Amazon Channel",
+      "Netflix",
+      "Netflix Standard with Ads",
       "Playkids Learning Amazon Channel"
     ],
     "status": "returning",
@@ -3557,8 +3397,96 @@
         "year": 2021
       }
     ],
+    "offers": [
+      {
+        "audio": [
+          "ar",
+          "da",
+          "de",
+          "en",
+          "es",
+          "fi",
+          "fr",
+          "hi",
+          "it",
+          "ja",
+          "ko",
+          "nl",
+          "no",
+          "pl",
+          "pt",
+          "ru",
+          "sv",
+          "th",
+          "tr",
+          "vi"
+        ],
+        "audio_pt": true,
+        "channel": null,
+        "host": null,
+        "kind": "included",
+        "links": {
+          "android": "https://tv.apple.com/br/episode/o-sonho-impossivel--presos-na-chuva/umc.cmc.4vd049hzyyj851hlereabs4cg?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AVZESH0560101&showId=umc.cmc.3czcagetjq31vvbgkkyp1xiao",
+          "androidtv": "intent://tv.apple.com/br/episode/o-sonho-impossivel--presos-na-chuva/umc.cmc.4vd049hzyyj851hlereabs4cg?showId=umc.cmc.3czcagetjq31vvbgkkyp1xiao&playableId=tvs.sbd.4000%3AVZESH0560101#Intent;launchFlags=0x00800000;scheme=https;end",
+          "tvos": "https://tv.apple.com/br/episode/o-sonho-impossivel--presos-na-chuva/umc.cmc.4vd049hzyyj851hlereabs4cg?showId=umc.cmc.3czcagetjq31vvbgkkyp1xiao&playableId=tvs.sbd.4000%3AVZESH0560101",
+          "web": "https://tv.apple.com/br/episode/o-sonho-impossivel--presos-na-chuva/umc.cmc.4vd049hzyyj851hlereabs4cg?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AVZESH0560101&showId=umc.cmc.3czcagetjq31vvbgkkyp1xiao"
+        },
+        "price": null,
+        "provider": "Apple TV",
+        "quality": "_4K",
+        "state": "verified",
+        "sub_pt": false,
+        "tech": "appletvplus",
+        "until": null
+      },
+      {
+        "audio": [
+          "ar",
+          "da",
+          "de",
+          "en",
+          "es",
+          "fi",
+          "fr",
+          "hi",
+          "it",
+          "ja",
+          "ko",
+          "nl",
+          "nn",
+          "pl",
+          "pt",
+          "ru",
+          "sv",
+          "th",
+          "tr",
+          "vi"
+        ],
+        "audio_pt": true,
+        "channel": "Apple TV",
+        "host": "Prime Video",
+        "kind": "channel",
+        "links": {
+          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.1185d174-5620-413c-8f47-a8cca7919628",
+          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.1185d174-5620-413c-8f47-a8cca7919628&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.1185d174-5620-413c-8f47-a8cca7919628&territory=BR",
+          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1185d174-5620-413c-8f47-a8cca7919628"
+        },
+        "price": null,
+        "provider": "Apple TV Amazon Channel",
+        "quality": "_4K",
+        "state": "verified",
+        "sub_pt": false,
+        "tech": "amazonappletvplus",
+        "until": null
+      }
+    ],
     "poster": "/t6tcFn0LiyKRqR76XwNfErK81cw.jpg",
     "providers": [
+      "Apple TV",
+      "Apple TV Amazon Channel"
+    ],
+    "providers_verified": [
       "Apple TV",
       "Apple TV Amazon Channel"
     ],
@@ -8836,10 +8764,10 @@
         "host": null,
         "kind": "included",
         "links": {
-          "android": "https://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7",
-          "androidtv": "intent://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7#Intent;launchFlags=0x00800000;scheme=https;end",
-          "tvos": "https://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7",
-          "web": "https://www.disneyplus.com/browse/entity-626e02ea-e139-4f45-995a-6856848d0f2f"
+          "android": "https://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0",
+          "androidtv": "intent://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0#Intent;launchFlags=0x00800000;scheme=https;end",
+          "tvos": "https://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0",
+          "web": "https://www.disneyplus.com/browse/entity-25405af5-cf5d-41fe-b5de-20c2f080571b"
         },
         "price": null,
         "provider": "Disney Plus",
