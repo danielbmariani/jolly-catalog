@@ -1,273 +1,235 @@
 {
- "_generated": "2026-12-08",
- "_previous": "2026-12-07",
+ "_generated": "2026-12-09",
+ "_previous": "2026-12-08",
  "aho": {
+  "movies": {
+   "in": {
+    "11541": "O Ano Que Vivemos em Perigo",
+    "1690": "O Albergue",
+    "296100": "A Última Noitada",
+    "40805": "Green Hornet",
+    "41733": "A Tempo e Horas"
+   },
+   "out": {}
+  },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "113305": "Pocoyo",
-    "244840": "Dr. Pimple Popper: Pop Ups",
-    "328128": "Seveso: Veneno no Ar",
-    "344697": "Coragem, o Cão Covarde",
-    "76632": "A Sonhada Casa de Praia"
+    "115595": "90 Dias Para Casar:  Seguindo Michael e Juliana"
    },
    "out": {
-    "2085": "Coragem, o Cão Covarde",
-    "2437": "Pocoyo"
+    "261425": "90 Dias Para Casar:  Seguindo Michael e Juliana"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "1081464": "Os Conflitos na Irlanda",
-    "395444": "Perseguição",
-    "892048": "Todos Fazem Isso"
+    "1241624": "A Estação Do Terror",
+    "167221": "Viva a Liberdade",
+    "440626": "Sobibor: A Revolta que Mudou os Rumos da Humanidade",
+    "651881": "Adeus, Idiotas",
+    "879913": "Entre Penas e Bicadas"
    },
    "out": {
-    "865368": "Carmen",
-    "993733": "Fúria Sem Limites"
+    "1081464": "Os Conflitos na Irlanda",
+    "395444": "Perseguição",
+    "478530": "Impuratus: A Confissão do Diabo",
+    "589048": "Os Olhos de Arthur",
+    "865797": "Biosfera"
    }
   },
   "name": "Looke Amazon Channel",
   "shows": {
    "in": {
-    "100708": "Cerco ao Terror 26/11",
-    "113254": "De Criança Para Criança"
+    "114763": "Guerra às Drogas"
    },
    "out": {
-    "289802": "De Criança Para Criança"
+    "249061": "Guerra às Drogas"
    }
   }
  },
- "atp": {
-  "name": "Apple TV",
-  "shows": {
-   "in": {
-    "111834": "Sereno - O Panda Zen"
-   },
-   "out": {
-    "290164": "Sereno - O Panda Zen"
-   }
-  }
- },
- "avl": {
-  "name": "Apple TV Amazon Channel",
-  "shows": {
-   "in": {
-    "111834": "Sereno - O Panda Zen"
-   },
-   "out": {
-    "290164": "Sereno - O Panda Zen"
-   }
-  }
- },
- "bac": {
+ "atl": {
   "movies": {
    "in": {
-    "1441594": "O Caravaggio Perdido",
-    "21546": "Uma Flor Selvagem",
-    "2994": "Perigo: Diabolik",
-    "39074": "Janela de Quarto de Cama"
+    "49530": "Sem Tempo"
    },
-   "out": {}
+   "out": {
+    "1853999": "Sem Tempo"
+   }
   },
-  "name": "Belas Artes à La Carte"
+  "name": "Telecine Amazon Channel"
  },
  "cru": {
   "name": "Crunchyroll",
   "shows": {
    "in": {
-    "112613": "Ranking of Kings"
+    "126409": "Given",
+    "84669": "The Quintessential Quintuplets",
+    "87364": "Nyanpire - The Vampire Cat"
    },
    "out": {
-    "207743": "Ranking of Kings"
+    "88040": "Given",
+    "94614": "The Quintessential Quintuplets"
    }
   }
  },
  "dnp": {
+  "movies": {
+   "in": {
+    "1589181": "The Wonderful World of Disney: Holiday Spectacular",
+    "72334": "Os Chimpanzés"
+   },
+   "out": {
+    "1844859": "The Wonderful World of Disney: Holiday Spectacular",
+    "1845462": "Os Chimpanzés"
+   }
+  },
   "name": "Disney Plus",
   "shows": {
    "in": {
-    "111974": "Zombies: O Mistério Monstruoso de Addison",
-    "112652": "Fancy Nancy Clancy",
-    "113305": "Pocoyo",
-    "261825": "You're the Worst",
-    "329925": "Prison Break: Fuga da Prisão"
+    "2675": "A Pequena Sereia",
+    "61118": "You're the Worst"
    },
    "out": {
-    "203884": "Zombies: O Mistério Monstruoso de Addison",
-    "2288": "Prison Break: Fuga da Prisão",
-    "2437": "Pocoyo",
-    "61118": "You're the Worst",
-    "80056": "Fancy Nancy Clancy"
+    "261825": "You're the Worst",
+    "339077": "A Pequena Sereia"
    }
   }
  },
  "gop": {
-  "movies": {
-   "in": {},
-   "out": {
-    "555796": "Amazônia - O Despertar da Florestania"
-   }
-  },
   "name": "Globoplay",
   "shows": {
    "in": {
-    "113305": "Pocoyo",
-    "343828": "Ganhei Um Amor de Natal",
-    "83866": "Cambalacho"
+    "114718": "CoComelon"
    },
    "out": {
-    "2437": "Pocoyo",
-    "47711": "O Segredo de Feriha"
+    "339049": "CoComelon"
    }
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "1366242": "Sobrevivênc.IA",
-    "29005": "A Noite Fez-se Para Amar",
-    "342765": "Carta Branca",
-    "4546": "O Conde de Monte Cristo",
-    "610349": "Mariya - O Simbolo de Uma Guerra",
-    "8286": "Mulher Infiel",
-    "892048": "Todos Fazem Isso"
+    "1048788": "A Bagagem de Natal",
+    "1053194": "Luta Pelo Amanhã",
+    "440626": "Sobibor: A Revolta que Mudou os Rumos da Humanidade",
+    "879913": "Entre Penas e Bicadas"
    },
    "out": {
-    "13197": "O Bairro da Mafia",
-    "20053": "O Cavalo da Sorte",
-    "21970": "Olhos na Floresta",
-    "379532": "Tempo de Mudanças",
-    "383869": "Mamãe, Voltei!",
-    "42040": "Rei David",
-    "468320": "Caça e Caçador"
+    "1115379": "Sob o Silencio das Aguas",
+    "4546": "O Conde de Monte Cristo",
+    "550412": "Halloween: A Lenda de Jack",
+    "610349": "Mariya - O Simbolo de Uma Guerra"
    }
   },
   "name": "Looke",
   "shows": {
    "in": {
-    "100708": "Cerco ao Terror 26/11"
+    "114763": "Guerra às Drogas",
+    "39914": "Oscar no Oásis"
    },
-   "out": {}
+   "out": {
+    "206688": "Oscar no Oásis",
+    "249061": "Guerra às Drogas"
+   }
   }
  },
  "mxx": {
+  "movies": {
+   "in": {
+    "11541": "O Ano Que Vivemos em Perigo",
+    "1690": "O Albergue",
+    "296100": "A Última Noitada",
+    "40805": "Green Hornet",
+    "41733": "A Tempo e Horas"
+   },
+   "out": {}
+  },
   "name": "HBO Max",
   "shows": {
    "in": {
-    "113305": "Pocoyo",
-    "341960": "O Zoológico Amaldiçoado",
-    "344697": "Coragem, o Cão Covarde",
-    "76632": "A Sonhada Casa de Praia"
+    "115595": "90 Dias Para Casar:  Seguindo Michael e Juliana"
    },
    "out": {
-    "2085": "Coragem, o Cão Covarde",
-    "2437": "Pocoyo",
-    "99144": "Angel of Death"
+    "261425": "90 Dias Para Casar:  Seguindo Michael e Juliana"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1175785": "Diário da Dona Lurdes",
-    "1226406": "O Amor Dói",
-    "1517772": "Número Desconhecido: Catfish no Liceu",
-    "518452": "Tal Pai, Tal Filha",
-    "586940": "I Lost My Body",
-    "653588": "Assassinato nas Profundezas",
-    "667520": "Os Gatos Também Choram",
-    "87826": "Peso Pesado"
+    "1381548": "My Future You",
+    "1601652": "O Maior Redator de Discursos do Mundo",
+    "687156": "Secreto e Proibido",
+    "744876": "A Maldição do Poço"
    },
    "out": {
-    "1024621": "Call Me Chihiro",
-    "1381548": "My Future You",
-    "1400032": "10Dance",
-    "1636918": "Detox de Plástico",
-    "472734": "Miss XL",
-    "687156": "Secreto e Proibido",
-    "744876": "A Maldição do Poço",
-    "895001": "Segredos nas Paredes"
+    "1175785": "Diário da Dona Lurdes",
+    "363925": "Operações Especiais",
+    "518452": "Tal Pai, Tal Filha",
+    "586940": "I Lost My Body"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "113305": "Pocoyo",
-    "113372": "O Estripador",
-    "123531": "Se Eu Soubesse",
-    "233371": "Boogie Woogie",
-    "274660": "The Melody of Love",
-    "302987": "Gift",
-    "307853": "Luz em Dias de Chuva",
-    "344741": "Todo o Amor dos Nossos Corações"
+    "203688": "The Future Of",
+    "283579": "A Loja de Flores",
+    "344863": "Dash e Lily",
+    "69090": "O Julgamento de Tóquio",
+    "93297": "Monarca",
+    "96989": "O Processo"
    },
    "out": {
-    "119105": "Feria: Segredos Obscuros",
-    "137903": "O Desaparecimento de Birgit Meier",
-    "233732": "Todo o Amor dos Nossos Corações",
-    "240022": "3 Palavrinhas",
-    "243182": "Magenta Coal",
-    "2437": "Pocoyo",
-    "250132": "O Estripador",
-    "342265": "Luz em Dias de Chuva"
+    "111625": "Dash e Lily",
+    "230127": "A Colina dos Cães",
+    "233371": "Boogie Woogie",
+    "258707": "O Amor Volta a Casa",
+    "68791": "Gochisousan",
+    "95417": "Desserviço ao Consumidor"
    }
   }
  },
  "pmp": {
-  "movies": {
-   "in": {
-    "1507275": "O Natal da Patrulha Canina"
-   },
-   "out": {
-    "1837215": "O Natal da Patrulha Canina"
-   }
-  },
   "name": "Paramount Plus",
   "shows": {
    "in": {
-    "313630": "Eternally Yours",
-    "341792": "A Elite: Rangers do Exército Americano"
+    "319800": "NCIS: New York"
    },
-   "out": {
-    "93476": "Ghosted - Oi Sumidxs"
-   }
+   "out": {}
   }
  },
  "prv": {
   "movies": {
    "in": {
-    "143550": "O Trapalhão nas Minas do Rei Salomão",
-    "1721121": "O Drama",
-    "342765": "Carta Branca",
-    "767350": "De Repente o Amor Acontece",
-    "869112": "Alguém Que Eu Costumava Conhecer"
+    "133005": "Os Trapalhões no Reino da Fantasia",
+    "26578": "O Jogo do Falcão",
+    "440626": "Sobibor: A Revolta que Mudou os Rumos da Humanidade",
+    "451877": "Agora Estamos Sozinhos",
+    "49530": "Sem Tempo",
+    "615115": "Os Segredos que Ocultamos",
+    "879913": "Entre Penas e Bicadas",
+    "892048": "Todos Fazem Isso"
    },
    "out": {
-    "10923": "Cody Banks - Agente de Palmo e Meio",
-    "1325734": "O Drama",
-    "339877": "A Paixão de Van Gogh",
-    "341689": "Como Falar Com Raparigas em Festas",
-    "593067": "OS FORASTEIROS"
+    "122928": "A Carta",
+    "1853999": "Sem Tempo",
+    "25199": "O Poder Mágico",
+    "564503": "3 Irmãs",
+    "740985": "Borat, o Filme Seguinte",
+    "767350": "De Repente o Amor Acontece",
+    "791469": "Dark Web: Cicada 3301",
+    "853806": "Os Segredos que Ocultamos"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "113250": "Animacars",
-    "113254": "De Criança Para Criança",
-    "113305": "Pocoyo",
-    "17635": "Amor Proibido",
-    "248172": "S.O.S. Malibu",
-    "251121": "Acidente?"
+    "42912": "Inazuma Eleven"
    },
    "out": {
-    "2437": "Pocoyo",
-    "286729": "Animacars",
-    "289802": "De Criança Para Criança",
-    "4386": "S.O.S. Malibu"
+    "274705": "Inazuma Eleven"
    }
   }
  },
@@ -275,12 +237,12 @@
   "name": "Pluto TV",
   "shows": {
    "in": {
-    "113250": "Animacars",
-    "327489": "Novas Aventuras do Homem Morcego"
+    "3945": "Onde está a Carmen Sandiego?",
+    "42912": "Inazuma Eleven"
    },
    "out": {
-    "286729": "Animacars",
-    "339975": "Novas Aventuras do Homem Morcego"
+    "274705": "Inazuma Eleven",
+    "98875": "Onde está a Carmen Sandiego?"
    }
   }
  }

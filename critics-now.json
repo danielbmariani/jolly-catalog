@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -9,7 +9,7 @@
       "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -17,7 +17,7 @@
       "url": "https://www.rogerebert.com/reviews/a-fox-under-a-pink-moon-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -25,7 +25,7 @@
       "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -33,7 +33,7 @@
       "url": "https://www.rogerebert.com/reviews/the-bend-in-the-river-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -41,7 +41,7 @@
       "url": "https://www.rogerebert.com/reviews/everybody-digs-bill-evans-anders-danielsen-lie-movie-review-2026"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -49,7 +49,7 @@
       "url": "https://www.rogerebert.com/reviews/the-friends-house-is-here-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -63,6 +63,14 @@
       "rating": "4★",
       "title": "Only Murders in London",
       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus"
+    },
+    {
+      "date": "2026-12-08",
+      "media_type": "movie",
+      "outlet": "IndieWire",
+      "rating": "B+",
+      "title": "Tender Loving Care",
+      "url": "https://www.indiewire.com/criticism/movies/tender-loving-care-review-mike-leigh-1235214666/"
     },
     {
       "date": "2026-12-06",
@@ -2239,14 +2247,6 @@
       "rating": "4★",
       "title": "Queer Edward II",
       "url": "https://www.theguardian.com/film/2026/sep/04/queer-edward-ii-review-funny-touching-time-capsule-of-derek-jarman-at-work"
-    },
-    {
-      "date": "2026-09-04",
-      "media_type": "movie",
-      "outlet": "IndieWire",
-      "rating": "B+",
-      "title": "Tender Loving Care",
-      "url": "https://www.indiewire.com/criticism/movies/tender-loving-care-review-mike-leigh-1235214666/"
     },
     {
       "date": "2026-09-04",
@@ -8396,7 +8396,7 @@
     "poster": "/67hNnsOQmC6DDYf7SuZc3ReldsB.jpg",
     "recs": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/a-fox-under-a-pink-moon-documentary-film-review-2026"
@@ -8564,7 +8564,7 @@
     "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
     "recs": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review"
@@ -16066,7 +16066,7 @@
     "poster": "/zXZel9xntywX8PV7GgeP5fRYH33.jpg",
     "recs": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/everybody-digs-bill-evans-anders-danielsen-lie-movie-review-2026"
@@ -17612,16 +17612,16 @@
     "poster": "/PdHC9Es0lxxljSLbEjeIJOnvF8.jpg",
     "recs": [
       {
+        "date": "2026-12-08",
+        "outlet": "IndieWire",
+        "rating": "B+",
+        "url": "https://www.indiewire.com/criticism/movies/tender-loving-care-review-mike-leigh-1235214666/"
+      },
+      {
         "date": "2026-09-05",
         "outlet": "The Guardian",
         "rating": "5★",
         "url": "https://www.theguardian.com/film/2026/sep/05/tender-loving-care-review-mike-leighs-tender-and-elusive-study-of-love-and-mortality"
-      },
-      {
-        "date": "2026-09-04",
-        "outlet": "IndieWire",
-        "rating": "B+",
-        "url": "https://www.indiewire.com/criticism/movies/tender-loving-care-review-mike-leigh-1235214666/"
       }
     ],
     "title": "Tender Loving Care",
@@ -19265,7 +19265,7 @@
     "poster": "/aXNm7mgW22mxCSwSV7i7GHjy6Ga.jpg",
     "recs": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/iron-boy-french-animated-film-review-2026"
@@ -20511,7 +20511,7 @@
     "poster": "/wjdsle7hI2dw0Z7yAump1I19E3i.jpg",
     "recs": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/the-bend-in-the-river-documentary-film-review-2026"
@@ -22005,7 +22005,7 @@
     "poster": "/c08mBqkNPZKtZ5H9Y5KH8UxDD9U.jpg",
     "recs": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
