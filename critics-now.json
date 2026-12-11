@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -9,7 +9,7 @@
       "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -17,7 +17,7 @@
       "url": "https://www.rogerebert.com/reviews/a-fox-under-a-pink-moon-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -25,7 +25,7 @@
       "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -33,7 +33,7 @@
       "url": "https://www.rogerebert.com/reviews/the-bend-in-the-river-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -41,7 +41,7 @@
       "url": "https://www.rogerebert.com/reviews/everybody-digs-bill-evans-anders-danielsen-lie-movie-review-2026"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -49,7 +49,7 @@
       "url": "https://www.rogerebert.com/reviews/the-friends-house-is-here-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -57,12 +57,52 @@
       "url": "https://www.rogerebert.com/reviews/iron-boy-french-animated-film-review-2026"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
       "title": "Dune: Part Three",
       "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
+    },
+    {
+      "date": "2026-12-11",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Rose (2026)",
+      "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
+    },
+    {
+      "date": "2026-12-11",
+      "media_type": "tv",
+      "outlet": "The Guardian",
+      "rating": "5★",
+      "title": "Timberlake",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/justin-timberlake-documentary-review-fisher-stevens"
+    },
+    {
+      "date": "2026-12-11",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "Tender Loving Care",
+      "url": "https://www.rogerebert.com/reviews/tender-loving-care-mike-leigh-film-review-2026"
+    },
+    {
+      "date": "2026-12-10",
+      "media_type": "movie",
+      "outlet": "IndieWire",
+      "rating": "A-",
+      "title": "Rose",
+      "url": "https://www.indiewire.com/criticism/movies/rose-review-sandra-huller-markus-schleinzer-1235179192/"
+    },
+    {
+      "date": "2026-12-10",
+      "media_type": "tv",
+      "outlet": "The Guardian",
+      "rating": "5★",
+      "title": "The Trip to the Northern Lights",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/the-trip-to-the-northern-lights-review-rob-brydon-steve-coogan-sky-atlantic-now"
     },
     {
       "date": "2026-12-09",
@@ -895,14 +935,6 @@
       "rating": "4★",
       "title": "Nocturne",
       "url": "https://www.theguardian.com/tv-and-radio/2026/oct/29/nocturne-review-stephen-graham-rory-culkin-apple-tv"
-    },
-    {
-      "date": "2026-10-28",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "Rose (2026)",
-      "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
     },
     {
       "date": "2026-10-28",
@@ -5636,14 +5668,6 @@
       "date": "2026-02-17",
       "media_type": "movie",
       "outlet": "IndieWire",
-      "rating": "A-",
-      "title": "Rose",
-      "url": "https://www.indiewire.com/criticism/movies/rose-review-sandra-huller-markus-schleinzer-1235179192/"
-    },
-    {
-      "date": "2026-02-17",
-      "media_type": "movie",
-      "outlet": "IndieWire",
       "rating": "B+",
       "title": "Nina Roza",
       "url": "https://www.indiewire.com/criticism/movies/nina-roza-movie-review-1235179199/"
@@ -6303,14 +6327,6 @@
       "rating": "3.5★",
       "title": "Wake Up Dead Man: A Knives Out Mystery",
       "url": "https://www.rogerebert.com/reviews/knives-out-3-wake-up-dead-man-movie-review-2025"
-    },
-    {
-      "date": "2025-12-10",
-      "media_type": "tv",
-      "outlet": "The Guardian",
-      "rating": "4★",
-      "title": "See No Evil",
-      "url": "https://www.theguardian.com/tv-and-radio/2025/dec/10/see-no-evil-review-documentary-channel-4-anglican-church-child-abuse"
     }
   ],
   "movie:tmdb:1434103": {
@@ -7210,7 +7226,7 @@
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": "2026-12-11"
+          "until": null
         },
         {
           "audio": [
@@ -8286,6 +8302,34 @@
     "tmdb_id": 1514863,
     "year": 2026
   },
+  "tt1698441": {
+    "age": {
+      "classind": "14",
+      "source": "BR"
+    },
+    "genres": [
+      35
+    ],
+    "media_type": "tv",
+    "original_title": "The Trip",
+    "poster": "/tjyH4hjgYAKT5TDEAtgSj7uQ2X0.jpg",
+    "recs": [
+      {
+        "date": "2026-12-10",
+        "outlet": "The Guardian",
+        "rating": "5★",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/the-trip-to-the-northern-lights-review-rob-brydon-steve-coogan-sky-atlantic-now"
+      }
+    ],
+    "title": "The Trip",
+    "tmdb_id": 34440,
+    "watch": {
+      "offers": [],
+      "providers": [],
+      "urls": {}
+    },
+    "year": 2010
+  },
   "tt17491088": {
     "age": {
       "classind": "16",
@@ -8436,7 +8480,7 @@
     "poster": "/67hNnsOQmC6DDYf7SuZc3ReldsB.jpg",
     "recs": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/a-fox-under-a-pink-moon-documentary-film-review-2026"
@@ -8604,7 +8648,7 @@
     "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
     "recs": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review"
@@ -9744,13 +9788,13 @@
     "poster": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
     "recs": [
       {
-        "date": "2026-10-28",
+        "date": "2026-12-11",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
       },
       {
-        "date": "2026-02-17",
+        "date": "2026-12-10",
         "outlet": "IndieWire",
         "rating": "A-",
         "url": "https://www.indiewire.com/criticism/movies/rose-review-sandra-huller-markus-schleinzer-1235179192/"
@@ -12728,7 +12772,7 @@
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "recs": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
@@ -14500,6 +14544,67 @@
       "offers": [
         {
           "audio": [
+            "en",
+            "es",
+            "fr",
+            "pt"
+          ],
+          "audio_pt": true,
+          "channel": null,
+          "host": null,
+          "kind": "included",
+          "links": {
+            "android": "https://play.hbomax.com/video/watch/58be37a1-5e81-43b8-b2f1-a8c17b028d17",
+            "androidtv": "intent://play.hbomax.com/video/watch/58be37a1-5e81-43b8-b2f1-a8c17b028d17?utm_source=universal_search#Intent;launchFlags=0x00800000;scheme=https;end",
+            "tvos": "https://play.hbomax.com/video/watch/58be37a1-5e81-43b8-b2f1-a8c17b028d17?utm_source=universal_search",
+            "web": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43"
+          },
+          "price": null,
+          "provider": "HBO Max",
+          "quality": "_4K",
+          "state": "verified",
+          "sub_pt": true,
+          "tech": "max",
+          "until": null
+        },
+        {
+          "audio": [
+            "cs",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "hu",
+            "it",
+            "ms",
+            "pl",
+            "pt",
+            "ru",
+            "sk",
+            "th",
+            "tr",
+            "uk"
+          ],
+          "audio_pt": true,
+          "channel": "HBO Max",
+          "host": "Prime Video",
+          "kind": "channel",
+          "links": {
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
+          },
+          "price": null,
+          "provider": "HBO Max Amazon Channel",
+          "quality": "_4K",
+          "state": "verified",
+          "sub_pt": true,
+          "tech": "amazonhbomax",
+          "until": null
+        },
+        {
+          "audio": [
             "cs",
             "de",
             "en",
@@ -14617,8 +14722,14 @@
           "until": null
         }
       ],
-      "providers": [],
-      "urls": {}
+      "providers": [
+        "HBO Max",
+        "HBO Max Amazon Channel"
+      ],
+      "urls": {
+        "HBO Max": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43",
+        "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
+      }
     },
     "media_type": "movie",
     "original_title": "Practical Magic 2",
@@ -16168,7 +16279,7 @@
     "poster": "/zXZel9xntywX8PV7GgeP5fRYH33.jpg",
     "recs": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/everybody-digs-bill-evans-anders-danielsen-lie-movie-review-2026"
@@ -17713,6 +17824,12 @@
     "original_title": "Tender Loving Care",
     "poster": "/PdHC9Es0lxxljSLbEjeIJOnvF8.jpg",
     "recs": [
+      {
+        "date": "2026-12-11",
+        "outlet": "RogerEbert.com",
+        "rating": "4★",
+        "url": "https://www.rogerebert.com/reviews/tender-loving-care-mike-leigh-film-review-2026"
+      },
       {
         "date": "2026-12-08",
         "outlet": "IndieWire",
@@ -19367,7 +19484,7 @@
     "poster": "/aXNm7mgW22mxCSwSV7i7GHjy6Ga.jpg",
     "recs": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/iron-boy-french-animated-film-review-2026"
@@ -20613,7 +20730,7 @@
     "poster": "/wjdsle7hI2dw0Z7yAump1I19E3i.jpg",
     "recs": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/the-bend-in-the-river-documentary-film-review-2026"
@@ -22107,7 +22224,7 @@
     "poster": "/c08mBqkNPZKtZ5H9Y5KH8UxDD9U.jpg",
     "recs": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
@@ -22162,26 +22279,6 @@
     "title": "Nuisance Bear",
     "tmdb_id": 1595210,
     "year": 2026
-  },
-  "tt39151138": {
-    "age": null,
-    "genres": [
-      99
-    ],
-    "media_type": "tv",
-    "original_title": "See No Evil",
-    "poster": "/qYWg2zS6i1vBekFFGbGUrASJa1T.jpg",
-    "recs": [
-      {
-        "date": "2025-12-10",
-        "outlet": "The Guardian",
-        "rating": "4★",
-        "url": "https://www.theguardian.com/tv-and-radio/2025/dec/10/see-no-evil-review-documentary-channel-4-anglican-church-child-abuse"
-      }
-    ],
-    "title": "See No Evil",
-    "tmdb_id": 308746,
-    "year": 2025
   },
   "tt39151344": {
     "age": {
@@ -24514,6 +24611,66 @@
     "watch": {
       "offers": [
         {
+          "audio": [],
+          "audio_pt": null,
+          "channel": null,
+          "host": null,
+          "kind": "included",
+          "links": {
+            "android": "https://www.paramountplus.com/shows/who-the-hell-is-hamish/video/ALVE01M9BJ0EBVEH5BG93Q7QJQ0TCK/who-the-hell-is-hamish-hamish-he-s-here-to-help-?amp%3Butm_source=publisher",
+            "androidtv": "intent://www.paramountplus.com/shows/who-the-hell-is-hamish/video/ALVE01M9BJ0EBVEH5BG93Q7QJQ0TCK/who-the-hell-is-hamish-hamish-he-s-here-to-help-#Intent;scheme=pplusintl;S.browser_fallback_url=https%3A%2F%2Fwww.paramountplus.com%2Fshows%2Fwho-the-hell-is-hamish%2Fvideo%2FALVE01M9BJ0EBVEH5BG93Q7QJQ0TCK%2Fwho-the-hell-is-hamish-hamish-he-s-here-to-help-%3FsearchReferral%3D%26amp%3Butm_source%3Dpublisher;end",
+            "tvos": "pplusintl://www.paramountplus.com/shows/who-the-hell-is-hamish/video/ALVE01M9BJ0EBVEH5BG93Q7QJQ0TCK/who-the-hell-is-hamish-hamish-he-s-here-to-help-?searchReferral=&amp;utm_source=publisher",
+            "web": "https://www.paramountplus.com/shows/who-the-hell-is-hamish/video/ALVE01M9BJ0EBVEH5BG93Q7QJQ0TCK/who-the-hell-is-hamish-hamish-he-s-here-to-help-?amp%3Butm_source=publisher"
+          },
+          "price": null,
+          "provider": "Paramount Plus",
+          "quality": "HD",
+          "state": "trusted",
+          "sub_pt": null,
+          "tech": "paramountplus",
+          "until": null
+        },
+        {
+          "audio": [],
+          "audio_pt": null,
+          "channel": null,
+          "host": null,
+          "kind": "included",
+          "links": {
+            "android": "https://www.paramountplus.com/shows/who-the-hell-is-hamish/video/ALVE01M9BJ0EBVEH5BG93Q7QJQ0TCK/who-the-hell-is-hamish-hamish-he-s-here-to-help-?amp%3Butm_source=publisher",
+            "androidtv": "intent://www.paramountplus.com/shows/who-the-hell-is-hamish/video/ALVE01M9BJ0EBVEH5BG93Q7QJQ0TCK/who-the-hell-is-hamish-hamish-he-s-here-to-help-#Intent;scheme=pplusintl;S.browser_fallback_url=https%3A%2F%2Fwww.paramountplus.com%2Fshows%2Fwho-the-hell-is-hamish%2Fvideo%2FALVE01M9BJ0EBVEH5BG93Q7QJQ0TCK%2Fwho-the-hell-is-hamish-hamish-he-s-here-to-help-%3FsearchReferral%3D%26amp%3Butm_source%3Dpublisher;end",
+            "tvos": "pplusintl://www.paramountplus.com/shows/who-the-hell-is-hamish/video/ALVE01M9BJ0EBVEH5BG93Q7QJQ0TCK/who-the-hell-is-hamish-hamish-he-s-here-to-help-?searchReferral=&amp;utm_source=publisher",
+            "web": "https://www.paramountplus.com/shows/who-the-hell-is-hamish/video/ALVE01M9BJ0EBVEH5BG93Q7QJQ0TCK/who-the-hell-is-hamish-hamish-he-s-here-to-help-?amp%3Butm_source=publisher"
+          },
+          "price": null,
+          "provider": "Paramount Plus Premium",
+          "quality": "HD",
+          "state": "trusted",
+          "sub_pt": null,
+          "tech": "paramountpluspremium",
+          "until": null
+        },
+        {
+          "audio": [],
+          "audio_pt": null,
+          "channel": "Paramount Plus",
+          "host": "Apple TV",
+          "kind": "channel",
+          "links": {
+            "android": null,
+            "androidtv": null,
+            "tvos": null,
+            "web": null
+          },
+          "price": null,
+          "provider": "Paramount Plus Apple TV channel",
+          "quality": "HD",
+          "state": "verified",
+          "sub_pt": null,
+          "tech": "appletvparamountplus",
+          "until": null
+        },
+        {
           "audio": [
             "de",
             "en",
@@ -24542,9 +24699,14 @@
         }
       ],
       "providers": [
+        "Paramount Plus",
+        "Paramount Plus Apple TV channel",
+        "Paramount Plus Premium",
         "Paramount+ Amazon Channel"
       ],
       "urls": {
+        "Paramount Plus": "https://www.paramountplus.com/shows/who-the-hell-is-hamish/video/ALVE01M9BJ0EBVEH5BG93Q7QJQ0TCK/who-the-hell-is-hamish-hamish-he-s-here-to-help-?amp%3Butm_source=publisher",
+        "Paramount Plus Premium": "https://www.paramountplus.com/shows/who-the-hell-is-hamish/video/ALVE01M9BJ0EBVEH5BG93Q7QJQ0TCK/who-the-hell-is-hamish-hamish-he-s-here-to-help-?amp%3Butm_source=publisher",
         "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4472ef9d-6942-4876-8912-b8ca16930313"
       }
     },
@@ -24995,6 +25157,29 @@
     "tmdb_id": 341984,
     "year": 2026
   },
+  "tt52101992": {
+    "age": {
+      "classind": "14",
+      "source": "BR"
+    },
+    "genres": [
+      99
+    ],
+    "media_type": "tv",
+    "original_title": "Timberlake",
+    "poster": "/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
+    "recs": [
+      {
+        "date": "2026-12-11",
+        "outlet": "The Guardian",
+        "rating": "5★",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/justin-timberlake-documentary-review-fisher-stevens"
+      }
+    ],
+    "title": "Timberlake",
+    "tmdb_id": 343253,
+    "year": 2026
+  },
   "tt6037988": {
     "age": {
       "classind": "16",
@@ -25197,6 +25382,30 @@
           "audio_pt": true,
           "channel": null,
           "host": null,
+          "kind": "included",
+          "links": {
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.8f4f1580-7160-4702-ad70-74fca740c8c7",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.8f4f1580-7160-4702-ad70-74fca740c8c7&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/watch?gti=amzn1.dv.gti.8f4f1580-7160-4702-ad70-74fca740c8c7&territory=BR&time=auto",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8f4f1580-7160-4702-ad70-74fca740c8c7"
+          },
+          "price": null,
+          "provider": "Amazon Prime Video",
+          "quality": "HD",
+          "state": "verified",
+          "sub_pt": true,
+          "tech": "amazonprimevideo",
+          "until": null
+        },
+        {
+          "audio": [
+            "en",
+            "es",
+            "pt"
+          ],
+          "audio_pt": true,
+          "channel": null,
+          "host": null,
           "kind": "rent",
           "links": {
             "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.8f4f1580-7160-4702-ad70-74fca740c8c7",
@@ -25283,8 +25492,12 @@
           "until": null
         }
       ],
-      "providers": [],
-      "urls": {}
+      "providers": [
+        "Amazon Prime Video"
+      ],
+      "urls": {
+        "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8f4f1580-7160-4702-ad70-74fca740c8c7"
+      }
     },
     "media_type": "movie",
     "original_title": "The Magic Faraway Tree",

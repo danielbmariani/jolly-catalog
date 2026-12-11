@@ -318,14 +318,17 @@
   "tt0411008": {
     "providers": [
       "Disney Plus",
+      "Globoplay",
       "Oldflix"
     ],
     "urls": {
       "Disney Plus": "https://www.disneyplus.com/browse/entity-466b3994-b574-44f1-88bc-63707507a6cb",
+      "Globoplay": "https://globoplay.globo.com/v/15005291",
       "Oldflix": "https://www.oldflix.com.br/title/play/59037bd41503ce26d05a51bf"
     },
     "verified": [
-      "Disney Plus"
+      "Disney Plus",
+      "Globoplay"
     ]
   },
   "tt0411027": {
@@ -639,15 +642,7 @@
     ]
   },
   "tt10098620": {
-    "providers": [
-      "Netflix"
-    ],
-    "urls": {
-      "Netflix": "https://www.netflix.com/title/80241545"
-    },
-    "verified": [
-      "Netflix"
-    ]
+    "providers": []
   },
   "tt10155688": {
     "providers": [
@@ -1644,7 +1639,7 @@
       "Paramount Plus Premium": "https://www.paramountplus.com/shows/rupauls-drag-race/video/moYKZo8bTgcdGPuwfRJM9x9_824Hpa47/rupaul-s-drag-race-drag-on-a-dime?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f162756e-ffa3-4b33-9043-f5a75474bf05",
       "Pluto TV": "https://pluto.tv/on-demand/series/rupauls-drag-race-br/season/1/episode/drag-de-um-centavo-2008-1-1",
-      "WOW Presents Plus": "https://www.wowpresentsplus.com/rupaul-s-drag-race-untucked"
+      "WOW Presents Plus": "https://www.wowpresentsplus.com/rupaul-s-drag-race-2"
     },
     "verified": [
       "Paramount Plus Apple TV channel",
@@ -2671,11 +2666,11 @@
       "Paramount+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7fdff20b-2548-4173-82f7-7f8a0a38866b",
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92d637b2-7485-4628-9dae-6b2bc960eae1",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-ef4342b5-3fb0-4b30-8fae-285347967776",
       "Paramount Plus": "https://www.paramountplus.com/shows/scandal/video/ALVE01M321RFRYE84RB7QD8QQ6PHTQ/scandal-sweet-baby?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/shows/scandal/video/ALVE01M321RFRYE84RB7QD8QQ6PHTQ/scandal-sweet-baby?amp%3Butm_source=publisher",
-      "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7fdff20b-2548-4173-82f7-7f8a0a38866b"
+      "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92d637b2-7485-4628-9dae-6b2bc960eae1"
     },
     "verified": [
       "Amazon Prime Video",
@@ -3727,7 +3722,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G4VUWKN4G",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UNXQ3W",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",

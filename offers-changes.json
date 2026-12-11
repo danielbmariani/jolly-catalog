@@ -1,145 +1,225 @@
 {
- "_generated": "2026-12-10",
- "_previous": "2026-12-09",
+ "_generated": "2026-12-11",
+ "_previous": "2026-12-10",
  "aho": {
   "movies": {
    "in": {
-    "1432547": "Você Só Precisa Matar"
+    "1280300": "O Assobiador",
+    "1302904": "Magia e Sedução: Segredos de Família",
+    "1560520": "Batman: Knightfall - Part 1: Knightfall",
+    "248861": "State Of Play: Crianças Troféu"
    },
    "out": {
-    "1372": "Diamante de Sangue",
-    "1816571": "Você Só Precisa Matar",
-    "345": "De Olhos Bem Fechados"
+    "1054864": "Natal Ao Vivo",
+    "521844": "Um Casamento a Mais"
    }
   },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "117420": "To Catch a Killer",
-    "117658": "George, o Curioso",
-    "202723": "Trixie Motel",
-    "344964": "Mundo Bita",
-    "40227": "The Howard Stern Show"
+    "119613": "Os Busbys + 5",
+    "157848": "A Mais Louca Corrida do Mundo",
+    "345099": "90 Dias Para Casar: Diário Dos Casais"
    },
    "out": {
-    "158352": "The Howard Stern Show",
-    "255295": "Trixie Motel",
-    "656": "George, o Curioso",
-    "67809": "Mundo Bita",
-    "86818": "To Catch a Killer"
+    "114659": "90 Dias Para Casar: Diário Dos Casais",
+    "66461": "Os Busbys + 5",
+    "985": "A Mais Louca Corrida do Mundo"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "1179628": "Devir",
-    "1366242": "Sobrevivênc.IA",
-    "1412598": "Baleia Assassina",
-    "1824132": "O Irmão Mais Novo",
-    "42741": "Expresso Para Bordeaux",
-    "485464": "Mentiras e Traições",
-    "545284": "Inimigo Íntimo",
-    "611114": "A Garota dos seus Sonhos",
-    "728300": "Bem-Vindo à Suécia",
-    "986719": "Garotas Não Choram"
+    "1007696": "Uma Terra Mágica",
+    "1057095": "As Pistas de Natal",
+    "1075822": "Sira",
+    "1128872": "Shrooms",
+    "1205307": "A Mulher de Rosa",
+    "1205901": "Lindas e Letais",
+    "1230052": "Quatro Homens e um Destino",
+    "35854": "Flashpoint",
+    "402612": "Pense em Mim",
+    "42369": "No Caminho de Emaús",
+    "64349": "Série Negra",
+    "878977": "Visitas na Neve"
    },
    "out": {
-    "140403": "Carne Fresca",
-    "16634": "Alien Trespass",
-    "354405": "Terror no Navio",
-    "450768": "Only for One Night",
-    "570871": "A Última Galáxia",
-    "649392": "Devir",
-    "695282": "O Sequestro",
-    "916386": "O Falsificador",
-    "926889": "O Irmão Mais Novo",
-    "977074": "Refém de Uma Mentira"
+    "13059": "O sinal",
+    "1642905": "No Caminho de Emaús",
+    "26722": "Nove Milhas para o Inferno",
+    "289225": "Encontrando o Amor em Sugarcreek",
+    "35691": "Cartas para Deus",
+    "440626": "Sobibor: A Revolta que Mudou os Rumos da Humanidade",
+    "485464": "Mentiras e Traições",
+    "600348": "Visões",
+    "680032": "Histórias da Fome no Brasil",
+    "752354": "Monstros da Califórnia",
+    "842353": "Ataque à Cabana",
+    "88067": "Outubro Negro"
    }
   },
-  "name": "Looke Amazon Channel"
+  "name": "Looke Amazon Channel",
+  "shows": {
+   "in": {
+    "119358": "Terra Brasil"
+   },
+   "out": {
+    "123824": "Terra Brasil"
+   }
+  }
  },
  "amu": {
   "movies": {
    "in": {
-    "1130948": "Rosebush Pruning"
-   },
-   "out": {}
-  },
-  "name": "MUBI Amazon Channel"
- },
- "bac": {
-  "movies": {
-   "in": {
-    "617587": "The Father"
+    "224": "O Homem de Mármore",
+    "225": "O Homem de Ferro",
+    "272045": "O Casamento",
+    "38775": "A Noite do Terror!",
+    "42199": "Sem Anestesia",
+    "511": "A Terra da Grande Promessa",
+    "80324": "Os inocentes Charmosos"
    },
    "out": {
-    "617692": "The Father"
+    "1389769": "A Noite do Terror!",
+    "147": "Os Quatrocentos Golpes",
+    "1628": "Jules e Jim",
+    "256": "Antoine and Colette",
+    "43026": "Paris nos Pertence",
+    "499": "Duas Horas na Vida de Uma Mulher",
+    "53023": "A Felicidade",
+    "60773": "A Baía dos Anjos"
    }
   },
-  "name": "Belas Artes à La Carte"
- },
- "cru": {
-  "name": "Crunchyroll",
+  "name": "MUBI Amazon Channel",
   "shows": {
    "in": {
-    "117310": "Girls' Frontline",
-    "117534": "IDOLiSH7",
-    "84435": "O rei da chama"
+    "96005": "Antidistúrbios"
+   },
+   "out": {}
+  }
+ },
+ "atl": {
+  "movies": {
+   "in": {},
+   "out": {
+    "1440447": "Nesta Data Querida"
+   }
+  },
+  "name": "Telecine Amazon Channel"
+ },
+ "atp": {
+  "name": "Apple TV",
+  "shows": {
+   "in": {
+    "343253": "Timberlake"
+   },
+   "out": {}
+  }
+ },
+ "dnp": {
+  "movies": {
+   "in": {
+    "1365683": "Primavera - As Quatro Estações",
+    "1383731": "Vingadora",
+    "38803": "Um Ritual Muito Louco",
+    "611698": "Herói de Dois Mundos",
+    "974453": "Último Alvo"
    },
    "out": {
-    "76128": "IDOLiSH7",
-    "91643": "Girls' Frontline"
+    "1138128": "No Interior da Caixa de Pandora: Captando Pandora | Avatar: O Caminho Da Água",
+    "1165491": "Black Belts",
+    "1631800": "Huz: Drawn to Life",
+    "804074": "Sophie e Baron",
+    "806685": "Um Ritual Muito Louco"
+   }
+  },
+  "name": "Disney Plus",
+  "shows": {
+   "in": {
+    "2288": "Prison Break: Fuga da Prisão",
+    "345210": "Overkill: O que aconteceu a Todd Stermer?"
+   },
+   "out": {
+    "329925": "Prison Break: Fuga da Prisão"
    }
   }
  },
  "gop": {
+  "movies": {
+   "in": {
+    "1614592": "Bolão da Firma",
+    "43678": "O Campeão"
+   },
+   "out": {}
+  },
   "name": "Globoplay",
   "shows": {
    "in": {
-    "95927": "Lugar de Mulher"
+    "202649": "Em Família",
+    "4607": "Perdidos"
    },
    "out": {
-    "1892": "O Príncipe de Bel-Air",
-    "232650": "Angélica: 50 & Tanto"
+    "79006": "Em Família"
    }
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "1824132": "O Irmão Mais Novo",
-    "40506": "Um Maluco Está no Ar",
-    "545284": "Inimigo Íntimo",
-    "611114": "A Garota dos seus Sonhos",
-    "728300": "Bem-Vindo à Suécia",
-    "81268": "O Quarto Sábio",
-    "986719": "Garotas Não Choram"
+    "1007696": "Uma Terra Mágica",
+    "1057095": "As Pistas de Natal",
+    "1075822": "Sira",
+    "1128872": "Shrooms",
+    "1205307": "A Mulher de Rosa",
+    "1205901": "Lindas e Letais",
+    "1230052": "Quatro Homens e um Destino",
+    "1241624": "A Estação Do Terror",
+    "1306284": "Wolfgang",
+    "167221": "Viva a Liberdade",
+    "267767": "A Maldição Maia",
+    "35854": "Flashpoint",
+    "402612": "Pense em Mim",
+    "42369": "No Caminho de Emaús",
+    "42741": "Expresso Para Bordeaux",
+    "469": "Para Além do Paraíso",
+    "64349": "Série Negra",
+    "651881": "Adeus, Idiotas",
+    "878977": "Visitas na Neve"
    },
    "out": {
-    "1048788": "A Bagagem de Natal",
-    "1085108": "Confissão",
-    "4911": "Azul Escuro",
-    "538207": "Guerra sem Quartel",
-    "741592": "Criatura Maligna",
-    "912032": "Mar.ia",
-    "926889": "O Irmão Mais Novo"
+    "10787": "O Homem Invisível",
+    "1131967": "Sobrevivendo na América",
+    "1171372": "No Silêncio das Ondas",
+    "1521009": "Para Além do Paraíso",
+    "1529249": "Finding Josef",
+    "1642905": "No Caminho de Emaús",
+    "186100": "Rei do Rio",
+    "216": "O Medo Come a Alma",
+    "335753": "O Teatro de Amityville",
+    "36815": "A agonia e o êxtase",
+    "42500": "Mato em Nome da Lei",
+    "42685": "A Noite da Emboscada",
+    "440626": "Sobibor: A Revolta que Mudou os Rumos da Humanidade",
+    "471291": "Inferninho",
+    "4952": "Conversa de Travesseiro",
+    "607338": "Kasa de Loucos",
+    "688343": "A Maldição de Audrey",
+    "897386": "Turma da Mônica: Especial de Férias",
+    "962": "A Quimera do Ouro"
    }
   },
   "name": "Looke"
  },
  "mbi": {
   "movies": {
-   "in": {},
+   "in": {
+    "38775": "A Noite do Terror!"
+   },
    "out": {
-    "147": "Os Quatrocentos Golpes",
-    "1628": "Jules e Jim",
-    "256": "Antoine and Colette",
-    "30810": "Olga's House of Shame",
-    "43026": "Paris nos Pertence",
-    "499": "Duas Horas na Vida de Uma Mulher",
-    "53023": "A Felicidade",
-    "60773": "A Baía dos Anjos"
+    "1389769": "A Noite do Terror!",
+    "376386": "Todas Estas Noites Sem Dormir",
+    "82185": "Semente do Mal"
    }
   },
   "name": "MUBI"
@@ -147,143 +227,153 @@
  "mxx": {
   "movies": {
    "in": {
-    "1432547": "Você Só Precisa Matar"
+    "1280300": "O Assobiador",
+    "1302904": "Magia e Sedução: Segredos de Família",
+    "1560520": "Batman: Knightfall - Part 1: Knightfall"
    },
    "out": {
-    "1816571": "Você Só Precisa Matar"
+    "1054864": "Natal Ao Vivo",
+    "521844": "Um Casamento a Mais"
    }
   },
   "name": "HBO Max",
   "shows": {
    "in": {
-    "117420": "To Catch a Killer",
-    "117658": "George, o Curioso",
-    "202723": "Trixie Motel",
-    "343376": "Entre Fãs - Com Tiago Abravanel",
-    "344964": "Mundo Bita"
+    "119613": "Os Busbys + 5",
+    "157848": "A Mais Louca Corrida do Mundo",
+    "345099": "90 Dias Para Casar: Diário Dos Casais"
    },
    "out": {
-    "255295": "Trixie Motel",
-    "656": "George, o Curioso",
-    "67809": "Mundo Bita",
-    "86818": "To Catch a Killer"
+    "114659": "90 Dias Para Casar: Diário Dos Casais",
+    "66461": "Os Busbys + 5",
+    "985": "A Mais Louca Corrida do Mundo"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1866031": "Cantar!: Concurso De Dança Natalício",
-    "789708": "Hilda e o Rei da Montanha"
+    "1008903": "Deixados para Trás: O Início do Fim",
+    "1419806": "Virtuosas",
+    "1625106": "Permafrost",
+    "287903": "Krampus: O Lado Negro do Natal",
+    "454640": "Angry Birds 2 - O Filme",
+    "485504": "Natal em El Camino",
+    "496698": "Hello Brother",
+    "80804": "Boss"
    },
    "out": {
-    "1379045": "Depois do Terremoto",
-    "49021": "Killer Elite - O Confronto"
+    "1222248": "Número 24",
+    "1321439": "A Outra Paris",
+    "1381548": "My Future You",
+    "1633264": "Louis Theroux: Por Dentro da Manosfera",
+    "454776": "Fukrey Returns",
+    "550205": "O Dragão dos Desejos",
+    "687156": "Secreto e Proibido",
+    "789708": "Hilda e o Rei da Montanha"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "216074": "Ririsa, Uma Garota em 2.5D",
-    "270596": "O Assassinato de JonBenét Ramsey",
-    "279518": "Cem Anos de Solidão",
-    "336108": "Rauls",
-    "336605": "A Casa de Bonecas da Gabby: Vamos Criar e Cozinhar no Natal",
-    "338215": "O Motim",
-    "64113": "W/ Bob and David",
-    "71349": "Parceira Suspeita"
+    "121854": "O Prelúdio do Sucesso",
+    "128068": "Desaparecido para Sempre",
+    "212818": "Cabeça Quente",
+    "292493": "Meu namorado coreano",
+    "342012": "Chainsmoker Cat",
+    "71577": "As Novas Lendas do Rei Macaco",
+    "81924": "Schooled",
+    "99356": "Carta ao Rei"
    },
    "out": {
-    "100698": "Tiger King: Morte, Caos e Loucura",
-    "127714": "O Tio de Outro Mundo",
-    "139799": "Kitz",
-    "203688": "The Future Of",
-    "207333": "Cem Anos de Solidão",
-    "276903": "Conexão Extraterrestre",
-    "69090": "O Julgamento de Tóquio",
-    "96989": "O Processo"
+    "152471": "Ghost Doctor",
+    "195841": "A Mania do Bem-estar",
+    "217662": "A Riqueza de Gunther",
+    "226938": "Desaparecido para Sempre",
+    "312949": "Chainsmoker Cat",
+    "73132": "Wet Hot American Summer: Dez Anos Depois",
+    "85418": "Comediantes do mundo",
+    "90660": "Kengan Ashura"
    }
   }
  },
  "pmp": {
+  "movies": {
+   "in": {
+    "611914": "Correio de Alto Risco"
+   },
+   "out": {}
+  },
   "name": "Paramount Plus",
   "shows": {
    "in": {
-    "283141": "Pequeno Kev",
-    "345067": "A Elite: Rangers do Exército Americano"
+    "331480": "Afinal, Quem É Hamish?"
    },
-   "out": {
-    "341792": "A Elite: Rangers do Exército Americano"
-   }
+   "out": {}
   }
  },
  "prv": {
   "movies": {
    "in": {
-    "103758": "Reality",
-    "1113278": "Um Conto Fatal",
-    "11583": "O Grande Ataque ao Comboio d'Ouro",
-    "1173255": "Amor Doentio",
-    "122081": "Spring Breakers: Viagem de Finalistas",
-    "12500": "O Regresso do Ninja Americano",
-    "1325734": "O Drama",
-    "15357": "Bairro 13 - Ultimato",
-    "17466": "Van Damme - Implacável",
-    "1824132": "O Irmão Mais Novo",
-    "2332": "Taxi 2 - Brigada Anti-Gang",
-    "40506": "Um Maluco Está no Ar",
-    "448763": "Amor.com",
-    "545284": "Inimigo Íntimo",
-    "608195": "Fantasmas de Guerra",
-    "664469": "Amesterdão",
-    "835113": "A Garota da Vez"
+    "1007696": "Uma Terra Mágica",
+    "1031731": "A CANÇÃO QUE ME SALVOU",
+    "1075822": "Sira",
+    "112205": "Malavita",
+    "1128872": "Shrooms",
+    "1140521": "A Maravilhosa Árvore Encantada",
+    "1379266": "Kokuho - O Preço da Perfeição",
+    "1400381": "Nunca Acaba, Jeff Buckley",
+    "14400": "Largo Winch - O Império",
+    "149": "Akira",
+    "1623188": "Not Afraid of Happiness",
+    "35854": "Flashpoint",
+    "63375": "Generation P",
+    "728300": "Bem-Vindo à Suécia",
+    "770499": "O Milagre da Rodovia 34",
+    "88273": "Um Caso Real",
+    "986719": "Garotas Não Choram"
    },
    "out": {
-    "1023845": "Silver e o Livro dos Sonhos",
-    "13825": "O Projecto Lazarus",
-    "1479945": "Wicked: One Wonderful Night",
-    "1721121": "O Drama",
-    "451877": "Agora Estamos Sozinhos",
-    "489929": "Destino: Casamento",
-    "539649": "Mentira Incondicional",
-    "550485": "Batla House",
-    "613296": "Minha Família e o Lobo",
-    "621003": "Capitão Vermelho",
-    "62395": "Marcelino, Pão e Vinho",
-    "652009": "Vidas Que Se Encontram",
-    "679776": "Macbeth - Vozes do Harlem",
-    "820525": "After - Depois de Tudo",
-    "869112": "Alguém Que Eu Costumava Conhecer",
-    "875303": "Amor Doentio",
-    "926889": "O Irmão Mais Novo"
+    "1027604": "A Princesa e o Feitiço do Tempo",
+    "10384": "Supernova",
+    "1113278": "Um Conto Fatal",
+    "17466": "Van Damme - Implacável",
+    "17577": "O Alvo - Bem-Vindo ao Inferno",
+    "30071": "Lições de Vida",
+    "32071": "Obsessão de Matar",
+    "43930": "Guerreiros do Amanhã",
+    "440626": "Sobibor: A Revolta que Mudou os Rumos da Humanidade",
+    "452910": "Rei Macaco",
+    "672489": "Entre Mentiras e Segredos",
+    "67744": "The Spell",
+    "700": "007 - Operação Tentáculo",
+    "802372": "Os Odiados do Casamento",
+    "811076": "Um Estranho Segredo",
+    "848123": "Zona de Perigo",
+    "865498": "O Novo Brinquedo",
+    "975762": "Sob as Estrelas"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "118101": "Hackers",
-    "282467": "Sivarapalli",
-    "344964": "Mundo Bita",
-    "40360": "Ben Hur"
+    "119358": "Terra Brasil",
+    "4622": "Código Lyoko",
+    "64757": "Vecinos"
    },
    "out": {
-    "288458": "Ben Hur",
-    "294935": "Sivarapalli",
-    "67809": "Mundo Bita",
-    "72572": "Hackers"
+    "123824": "Terra Brasil"
    }
   }
  },
  "ptv": {
   "movies": {
    "in": {
-    "1173255": "Amor Doentio",
-    "1179628": "Devir",
-    "125745": "Arco do Triunfo"
+    "41832": "Terra de Desafios",
+    "838289": "Luan, o cometinha"
    },
    "out": {
-    "649392": "Devir",
-    "875303": "Amor Doentio"
+    "1488496": "Terra de Desafios"
    }
   },
   "name": "Pluto TV"

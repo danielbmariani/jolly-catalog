@@ -421,7 +421,7 @@
     ],
     "urls": {
       "Apple TV": "https://tv.apple.com/br/movie/a-arte-de-ser-heumann/umc.cmc.5gf63v7zj97yiozkpj26lpy55?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
-      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6a1d9a1a-28a2-41bd-a040-307fe03a6405"
+      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb5bf8f-b2a8-4723-be31-8cb088507a4d"
     }
   },
   "1051": {
@@ -1253,7 +1253,12 @@
     }
   },
   "1140521": {
-    "providers": []
+    "providers": [
+      "Amazon Prime Video"
+    ],
+    "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8f4f1580-7160-4702-ad70-74fca740c8c7"
+    }
   },
   "11414": {
     "providers": [
@@ -2281,7 +2286,14 @@
     "providers": []
   },
   "1302904": {
-    "providers": []
+    "providers": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+    ],
+    "urls": {
+      "HBO Max": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43",
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
+    }
   },
   "1303336": {
     "providers": []
@@ -2315,7 +2327,7 @@
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144RURU",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144CAES",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-b8b65a37-0205-4771-bd07-24b5c4406034",
       "HBO Max": "https://play.hbomax.com/show/291804e2-d281-4934-97f5-5d305fd845fc",
@@ -2331,6 +2343,16 @@
   },
   "1318413": {
     "providers": []
+  },
+  "132": {
+    "providers": [
+      "Looke",
+      "NetMovies"
+    ],
+    "urls": {
+      "Looke": "https://www.looke.com.br/detalhes/43303",
+      "NetMovies": "https://www.netmovies.com.br/filmes/43303"
+    }
   },
   "132144": {
     "providers": [
@@ -2646,9 +2668,11 @@
   },
   "1379266": {
     "providers": [
+      "Amazon Prime Video",
       "Reserva Imovision Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96d07481-20bd-407e-adc1-96e6718e4a7a",
       "Reserva Imovision Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96d07481-20bd-407e-adc1-96e6718e4a7a"
     }
   },
@@ -2737,7 +2761,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     }
   },
@@ -3015,6 +3039,9 @@
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf087d0b-fc97-43d7-a76d-82a1773c27d5"
     }
   },
+  "14412": {
+    "providers": []
+  },
   "14421": {
     "providers": []
   },
@@ -3041,7 +3068,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-7534d4ac-d936-41cc-a2fb-37af15694964"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-09aa241f-b771-4323-a7ac-e2dae4f3782e"
     }
   },
   "145": {
@@ -3215,14 +3242,10 @@
   "147": {
     "providers": [
       "Arte Amazon Channel",
-      "MUBI",
-      "MUBI Amazon Channel",
       "Telecine Amazon Channel"
     ],
     "urls": {
       "Arte Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2fbfcf01-c3cc-4443-a277-7c0206819d31",
-      "MUBI": "https://mubi.com/films/the-400-blows",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2fbfcf01-c3cc-4443-a277-7c0206819d31",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2fbfcf01-c3cc-4443-a277-7c0206819d31"
     }
   },
@@ -3294,9 +3317,11 @@
   },
   "149": {
     "providers": [
+      "Amazon Prime Video",
       "Reserva Imovision Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.99e62b79-84f9-4620-8f83-3b66996668c3",
       "Reserva Imovision Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.99e62b79-84f9-4620-8f83-3b66996668c3"
     }
   },
@@ -3564,9 +3589,9 @@
       "HBO Max Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.002e9637-838c-46be-ab16-e3afdcb578fe",
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64b848e1-a914-4d47-bb21-5f4ec8ded4f4",
       "HBO Max": "https://play.hbomax.com/show/aa5b9295-8f9c-44f5-809b-3f2b84badfbf",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.002e9637-838c-46be-ab16-e3afdcb578fe"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64b848e1-a914-4d47-bb21-5f4ec8ded4f4"
     }
   },
   "15739": {
@@ -3639,7 +3664,7 @@
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Looke": "https://www.looke.com.br/detalhes/272196",
-      "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a617c4bc-0267-4962-930f-a7984c7d3083",
+      "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53869d95-56d0-49ff-87eb-73f5ea25488e",
       "NetMovies": "https://www.netmovies.com.br/filmes/272196",
       "Oldflix": "https://www.oldflix.com.br/title/play/58ef7e40d5a0d11a848ed90f"
     }
@@ -3805,13 +3830,9 @@
   },
   "1628": {
     "providers": [
-      "MUBI",
-      "MUBI Amazon Channel",
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "MUBI": "https://mubi.com/films/jules-and-jim",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c946406d-2965-43c3-9e2c-86139b653432",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c946406d-2965-43c3-9e2c-86139b653432"
     }
   },
@@ -5099,14 +5120,12 @@
   },
   "223": {
     "providers": [
-      "Filmzie",
       "JustWatch TV Beta",
       "Looke",
       "NetMovies",
       "Oldflix"
     ],
     "urls": {
-      "Filmzie": "https://filmzie.com/content/rebecca-1940",
       "Looke": "https://www.looke.com.br/detalhes/43019",
       "NetMovies": "https://www.netmovies.com.br/filmes/43019",
       "Oldflix": "https://www.oldflix.com.br/title/play/5a2040e74f3d73103c721e40"
@@ -5121,10 +5140,20 @@
     }
   },
   "224": {
-    "providers": []
+    "providers": [
+      "MUBI Amazon Channel"
+    ],
+    "urls": {
+      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d22da3ae-f3cc-4d26-ad7e-f958efb25a1e"
+    }
   },
   "225": {
-    "providers": []
+    "providers": [
+      "MUBI Amazon Channel"
+    ],
+    "urls": {
+      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92befa27-f162-4287-8770-7e345676e129"
+    }
   },
   "22501": {
     "providers": [
@@ -5761,9 +5790,6 @@
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90aa67d0-d827-951e-2cba-4c1f72ea07e2",
       "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90aa67d0-d827-951e-2cba-4c1f72ea07e2"
     }
-  },
-  "25904": {
-    "providers": []
   },
   "259316": {
     "providers": [
@@ -7101,9 +7127,6 @@
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/"
     }
   },
-  "31527": {
-    "providers": []
-  },
   "31532": {
     "providers": [
       "Pluto TV"
@@ -7837,7 +7860,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ITIT",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     }
   },
@@ -8706,12 +8729,10 @@
   },
   "44214": {
     "providers": [
-      "Disney Plus",
-      "Plex"
+      "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-0de850bd-a343-4dd7-86c4-c008cdaca86f",
-      "Plex": "https://watch.plex.tv/movie/black-swan-2010?catalog=1&autoplay=1"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-0de850bd-a343-4dd7-86c4-c008cdaca86f"
     }
   },
   "44379": {
@@ -9013,6 +9034,16 @@
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/511dd4f9-577b-4dc6-aa7a-2d42bfb7b4cb",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ca9f704-9145-b5a2-e99d-c5c15cba88c8"
+    }
+  },
+  "469": {
+    "providers": [
+      "Looke",
+      "NetMovies"
+    ],
+    "urls": {
+      "Looke": "https://www.looke.com.br/detalhes/8011",
+      "NetMovies": "https://www.netmovies.com.br/filmes/8011"
     }
   },
   "46918": {
@@ -9375,14 +9406,10 @@
   },
   "499": {
     "providers": [
-      "MUBI",
-      "MUBI Amazon Channel",
       "Reserva Imovision Amazon Channel",
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "MUBI": "https://mubi.com/films/cleo-from-5-to-7",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.00f81c4a-3211-4478-8b09-e540ec559b37",
       "Reserva Imovision Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.00f81c4a-3211-4478-8b09-e540ec559b37",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.00f81c4a-3211-4478-8b09-e540ec559b37"
     }
@@ -9808,7 +9835,6 @@
   },
   "541": {
     "providers": [
-      "JustWatch TV Beta",
       "Looke",
       "NetMovies",
       "Plex",
@@ -10575,7 +10601,7 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3504672f-1070-400f-a088-26c496b02b3b"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.18020ca2-6414-4515-a842-b5c68ba79e51"
     }
   },
   "59990": {
@@ -11389,7 +11415,7 @@
       "NetMovies"
     ],
     "urls": {
-      "Looke": "https://www.looke.com.br/detalhes/252381",
+      "Looke": "https://www.looke.com.br/detalhes/129202",
       "NetMovies": "https://www.netmovies.com.br/filmes/252381"
     }
   },
@@ -12084,7 +12110,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-154b2e5c-fbe7-49b7-b6be-fd0e6c75651f"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-e6ef640e-787e-4477-aba4-9e05925ebac2"
     }
   },
   "767": {
@@ -13687,7 +13713,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GEVUZXXKX",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GVWU0WWQ3",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
