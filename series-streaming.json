@@ -700,7 +700,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZ7D00",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GY79X321R",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd4b5aab-b901-4620-abc7-a476190a00ef"
     },
     "verified": [
@@ -1102,7 +1102,7 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.79d97760-02c4-4bcb-b450-85e02d35e924"
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b1ba29a1-3c76-4b71-9f43-52ec5abd4cf2"
     },
     "verified": [
       "Universal+ Amazon Channel"
@@ -3047,7 +3047,7 @@
       "The Great Courses Signature Collection Amazon Channel"
     ],
     "urls": {
-      "The Great Courses Signature Collection Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ae464a3-c62b-4c89-a2a0-d54b6f94a870"
+      "The Great Courses Signature Collection Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deba82c5-122e-4cf8-e041-76a116d9846c"
     },
     "verified": [
       "The Great Courses Signature Collection Amazon Channel"
@@ -3600,15 +3600,12 @@
   },
   "tt28093628": {
     "providers": [
-      "HBO Max",
       "HBO Max Amazon Channel"
     ],
     "urls": {
-      "HBO Max": "https://play.hbomax.com/video/watch/c54ad419-1625-47e5-9446-c6b097ee36ad",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.acae276d-ebf1-44ed-a137-cc373ae8c337"
     },
     "verified": [
-      "HBO Max",
       "HBO Max Amazon Channel"
     ]
   },
@@ -3722,7 +3719,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UNXQ3W",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G0DUMG7EX",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
@@ -4266,7 +4263,7 @@
       "Sony One Amazon Channel"
     ],
     "urls": {
-      "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.15055961-1765-4ce7-9235-19943585a4a8"
+      "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f6b79a52-128c-59d5-df4f-e4019297981a"
     },
     "verified": [
       "Sony One Amazon Channel"
@@ -4672,7 +4669,7 @@
       "Netflix"
     ],
     "urls": {
-      "Netflix": "https://www.netflix.com/title/80057281"
+      "Netflix": "https://www.netflix.com/title/82939566"
     },
     "verified": [
       "Netflix"

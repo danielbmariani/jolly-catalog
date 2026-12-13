@@ -1090,7 +1090,15 @@
     ]
   },
   "1275779": {
-    "providers": []
+    "providers": [
+      "Amazon Prime Video"
+    ],
+    "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.56bf57bc-6f3b-4cec-9d30-6ab7b71f977b"
+    },
+    "verified": [
+      "Amazon Prime Video"
+    ]
   },
   "127585": {
     "providers": [
@@ -1295,7 +1303,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     },
     "verified": [
@@ -1439,6 +1447,17 @@
     },
     "verified": [
       "Disney Plus"
+    ]
+  },
+  "15080": {
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/80092922"
+    },
+    "verified": [
+      "Netflix"
     ]
   },
   "15121": {
@@ -1940,6 +1959,9 @@
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ]
+  },
+  "21334": {
+    "providers": []
   },
   "21348": {
     "providers": []
@@ -3856,22 +3878,6 @@
       "Netflix"
     ]
   },
-  "5156": {
-    "providers": [
-      "Arte Amazon Channel",
-      "Belas Artes à La Carte",
-      "Oldflix"
-    ],
-    "urls": {
-      "Arte Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ef9010e2-74a2-4147-b0df-ed51fc9b9ce7",
-      "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "Oldflix": "https://www.oldflix.com.br/title/play/58ee5290d5a0d11a848c3136"
-    },
-    "verified": [
-      "Arte Amazon Channel",
-      "Belas Artes à La Carte"
-    ]
-  },
   "51739": {
     "providers": [
       "Netflix"
@@ -5702,7 +5708,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GVWU0WWQ3",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UD22PN",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -5895,7 +5901,15 @@
     ]
   },
   "947502": {
-    "providers": []
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/82946622"
+    },
+    "verified": [
+      "Netflix"
+    ]
   },
   "9479": {
     "providers": [

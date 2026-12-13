@@ -1164,9 +1164,6 @@
   "1124": {
     "providers": []
   },
-  "11257": {
-    "providers": []
-  },
   "1127282": {
     "providers": []
   },
@@ -2173,7 +2170,12 @@
     "providers": []
   },
   "1275779": {
-    "providers": []
+    "providers": [
+      "Amazon Prime Video"
+    ],
+    "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.56bf57bc-6f3b-4cec-9d30-6ab7b71f977b"
+    }
   },
   "127585": {
     "providers": [
@@ -2292,11 +2294,16 @@
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
     }
   },
   "1303336": {
-    "providers": []
+    "providers": [
+      "Looke"
+    ],
+    "urls": {
+      "Looke": "https://www.looke.com.br/detalhes/532247"
+    }
   },
   "13041": {
     "providers": []
@@ -2327,7 +2334,7 @@
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144CAES",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144HIIN",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-b8b65a37-0205-4771-bd07-24b5c4406034",
       "HBO Max": "https://play.hbomax.com/show/291804e2-d281-4934-97f5-5d305fd845fc",
@@ -2733,6 +2740,9 @@
   "1391": {
     "providers": []
   },
+  "1391239": {
+    "providers": []
+  },
   "1393151": {
     "providers": [
       "Filmelier Plus Amazon Channel"
@@ -2761,7 +2771,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     }
   },
@@ -3068,7 +3078,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-09aa241f-b771-4323-a7ac-e2dae4f3782e"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-7534d4ac-d936-41cc-a2fb-37af15694964"
     }
   },
   "145": {
@@ -3398,6 +3408,14 @@
     ],
     "urls": {
       "Disney Plus": "https://www.disneyplus.com/browse/entity-d4b87168-7d0b-49bc-b138-457ab7723feb"
+    }
+  },
+  "15080": {
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/80092922"
     }
   },
   "15121": {
@@ -4107,14 +4125,6 @@
   "1715914": {
     "providers": []
   },
-  "1716": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3b0bd855-2f15-48ed-8a13-f3bd1d54d893"
-    }
-  },
   "17234": {
     "providers": []
   },
@@ -4435,12 +4445,7 @@
     }
   },
   "186738": {
-    "providers": [
-      "TV Brasil Play"
-    ],
-    "urls": {
-      "TV Brasil Play": "https://play.ebc.com.br/programas/789/o-bandido-da-luz-vermelha"
-    }
+    "providers": []
   },
   "18785": {
     "providers": [
@@ -4915,12 +4920,7 @@
     "providers": []
   },
   "210577": {
-    "providers": [
-      "Universal+ Amazon Channel"
-    ],
-    "urls": {
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ab0f623-cfe3-4214-ae7f-2eaffa38f89f"
-    }
+    "providers": []
   },
   "21058": {
     "providers": []
@@ -4994,6 +4994,9 @@
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ea9f686-f3eb-a6ac-3cd2-6c3d6716be77",
       "Oldflix": "https://www.oldflix.com.br/title/play/58f64b4a7b472126a87f1601"
     }
+  },
+  "21334": {
+    "providers": []
   },
   "2134": {
     "providers": [
@@ -5120,12 +5123,14 @@
   },
   "223": {
     "providers": [
+      "Filmzie",
       "JustWatch TV Beta",
       "Looke",
       "NetMovies",
       "Oldflix"
     ],
     "urls": {
+      "Filmzie": "https://filmzie.com/content/rebecca-1940",
       "Looke": "https://www.looke.com.br/detalhes/43019",
       "NetMovies": "https://www.netmovies.com.br/filmes/43019",
       "Oldflix": "https://www.oldflix.com.br/title/play/5a2040e74f3d73103c721e40"
@@ -5141,17 +5146,21 @@
   },
   "224": {
     "providers": [
+      "MUBI",
       "MUBI Amazon Channel"
     ],
     "urls": {
+      "MUBI": "https://mubi.com/films/man-of-marble",
       "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d22da3ae-f3cc-4d26-ad7e-f958efb25a1e"
     }
   },
   "225": {
     "providers": [
+      "MUBI",
       "MUBI Amazon Channel"
     ],
     "urls": {
+      "MUBI": "https://mubi.com/films/man-of-iron",
       "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92befa27-f162-4287-8770-7e345676e129"
     }
   },
@@ -9642,18 +9651,6 @@
       "Plex": "https://watch.plex.tv/movie/obsession-1943?catalog=1&autoplay=1"
     }
   },
-  "5156": {
-    "providers": [
-      "Arte Amazon Channel",
-      "Belas Artes à La Carte",
-      "Oldflix"
-    ],
-    "urls": {
-      "Arte Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ef9010e2-74a2-4147-b0df-ed51fc9b9ce7",
-      "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "Oldflix": "https://www.oldflix.com.br/title/play/58ee5290d5a0d11a848c3136"
-    }
-  },
   "5165": {
     "providers": [
       "Looke",
@@ -10375,14 +10372,6 @@
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ed992183-760d-4179-8ee4-4c8098c0f72e"
     }
   },
-  "586940": {
-    "providers": [
-      "Netflix"
-    ],
-    "urls": {
-      "Netflix": "https://www.netflix.com/title/81120982"
-    }
-  },
   "586945": {
     "providers": [
       "Looke",
@@ -10430,9 +10419,6 @@
     }
   },
   "588564": {
-    "providers": []
-  },
-  "588852": {
     "providers": []
   },
   "588890": {
@@ -10787,14 +10773,12 @@
     "providers": [
       "Amazon Prime Video",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Netflix"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f72b-588f-f799-c4de-35da9d0f714b",
       "HBO Max": "https://play.hbomax.com/show/0bbbc3df-3f4c-45c6-928b-5155dd424187",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f72b-588f-f799-c4de-35da9d0f714b",
-      "Netflix": "https://www.netflix.com/title/60031274"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f72b-588f-f799-c4de-35da9d0f714b"
     }
   },
   "61791": {
@@ -11415,7 +11399,7 @@
       "NetMovies"
     ],
     "urls": {
-      "Looke": "https://www.looke.com.br/detalhes/129202",
+      "Looke": "https://www.looke.com.br/detalhes/252381",
       "NetMovies": "https://www.netmovies.com.br/filmes/252381"
     }
   },
@@ -12685,14 +12669,6 @@
       "Disney Plus": "https://www.disneyplus.com/browse/entity-bfad6284-a0aa-4ae1-8469-dc1653121dbb"
     }
   },
-  "812583": {
-    "providers": [
-      "Netflix"
-    ],
-    "urls": {
-      "Netflix": "https://www.netflix.com/title/81458424"
-    }
-  },
   "813": {
     "providers": []
   },
@@ -13677,9 +13653,6 @@
       "Netflix": "https://www.netflix.com/title/81565710"
     }
   },
-  "91378": {
-    "providers": []
-  },
   "914": {
     "providers": [
       "Arte Amazon Channel",
@@ -13713,7 +13686,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GVWU0WWQ3",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UD22PN",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -14043,7 +14016,12 @@
     }
   },
   "947502": {
-    "providers": []
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/82946622"
+    }
   },
   "947643": {
     "providers": []
@@ -14085,7 +14063,12 @@
     }
   },
   "950028": {
-    "providers": []
+    "providers": [
+      "Amazon Prime Video"
+    ],
+    "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.88dcf90e-d536-4243-8af9-ce38f369eb1b"
+    }
   },
   "9502": {
     "providers": [
