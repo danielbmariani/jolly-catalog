@@ -6104,61 +6104,8 @@
         "year": 2013
       }
     ],
-    "offers": [
-      {
-        "audio": [
-          "ar",
-          "cs",
-          "da",
-          "de",
-          "el",
-          "en",
-          "es",
-          "es-419",
-          "fi",
-          "fr",
-          "he",
-          "hu",
-          "id",
-          "it",
-          "ja",
-          "ko",
-          "ms",
-          "nl",
-          "no",
-          "pl",
-          "pt",
-          "pt-BR",
-          "ro",
-          "sk",
-          "sv",
-          "th",
-          "tr"
-        ],
-        "audio_pt": true,
-        "channel": null,
-        "host": null,
-        "kind": "included",
-        "links": {
-          "android": "https://www.disneyplus.com/play/1d879339-02e5-4051-9ce0-7874b64d9996",
-          "androidtv": "intent://www.disneyplus.com/play/1d879339-02e5-4051-9ce0-7874b64d9996#Intent;launchFlags=0x00800000;scheme=https;end",
-          "tvos": "https://www.disneyplus.com/play/1d879339-02e5-4051-9ce0-7874b64d9996",
-          "web": "https://www.disneyplus.com/browse/entity-158f0e51-8d09-44fe-852b-5c286767cc9a"
-        },
-        "price": null,
-        "provider": "Disney Plus",
-        "quality": "HD",
-        "state": "verified",
-        "sub_pt": false,
-        "tech": "disneyplus",
-        "until": null
-      }
-    ],
     "poster": "/eZHmUO1OQRpVkAOdj9VwYCCyQew.jpg",
     "providers": [
-      "Disney Plus"
-    ],
-    "providers_verified": [
       "Disney Plus"
     ],
     "status": "ended",

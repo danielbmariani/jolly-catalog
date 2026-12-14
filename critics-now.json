@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -9,7 +9,7 @@
       "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -17,7 +17,7 @@
       "url": "https://www.rogerebert.com/reviews/everybody-digs-bill-evans-anders-danielsen-lie-movie-review-2026"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -25,7 +25,7 @@
       "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -33,7 +33,7 @@
       "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -41,7 +41,7 @@
       "url": "https://www.rogerebert.com/reviews/tender-loving-care-mike-leigh-film-review-2026"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -49,7 +49,7 @@
       "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -57,12 +57,20 @@
       "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
       "title": "L&#8217;Innocente (1976)",
       "url": "https://www.rogerebert.com/reviews/linnocente-luchino-visconti-film-review-1976"
+    },
+    {
+      "date": "2026-12-13",
+      "media_type": "tv",
+      "outlet": "The Guardian",
+      "rating": "4★",
+      "title": "The Last to Disappear",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/13/the-last-to-disappear-review-scandi-crime-drama-itv"
     },
     {
       "date": "2026-12-12",
@@ -9818,7 +9826,7 @@
     "poster": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
     "recs": [
       {
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
@@ -12802,7 +12810,7 @@
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "recs": [
       {
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
@@ -14575,8 +14583,6 @@
         {
           "audio": [
             "en",
-            "es",
-            "fr",
             "pt"
           ],
           "audio_pt": true,
@@ -14584,10 +14590,10 @@
           "host": null,
           "kind": "included",
           "links": {
-            "android": "https://play.hbomax.com/video/watch/58be37a1-5e81-43b8-b2f1-a8c17b028d17",
-            "androidtv": "intent://play.hbomax.com/video/watch/58be37a1-5e81-43b8-b2f1-a8c17b028d17?utm_source=universal_search#Intent;launchFlags=0x00800000;scheme=https;end",
-            "tvos": "https://play.hbomax.com/video/watch/58be37a1-5e81-43b8-b2f1-a8c17b028d17?utm_source=universal_search",
-            "web": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43"
+            "android": "https://play.hbomax.com/video/watch/09551729-62c2-4633-bed4-6f77a3f36b79",
+            "androidtv": "intent://play.hbomax.com/video/watch/09551729-62c2-4633-bed4-6f77a3f36b79?utm_source=universal_search#Intent;launchFlags=0x00800000;scheme=https;end",
+            "tvos": "https://play.hbomax.com/video/watch/09551729-62c2-4633-bed4-6f77a3f36b79?utm_source=universal_search",
+            "web": "https://play.hbomax.com/show/d9f07cd5-2f75-4e14-bb3a-24b75f2bed22"
           },
           "price": null,
           "provider": "HBO Max",
@@ -14743,7 +14749,7 @@
         "HBO Max Amazon Channel"
       ],
       "urls": {
-        "HBO Max": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43",
+        "HBO Max": "https://play.hbomax.com/show/d9f07cd5-2f75-4e14-bb3a-24b75f2bed22",
         "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
       }
     },
@@ -16295,7 +16301,7 @@
     "poster": "/zXZel9xntywX8PV7GgeP5fRYH33.jpg",
     "recs": [
       {
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/everybody-digs-bill-evans-anders-danielsen-lie-movie-review-2026"
@@ -16776,7 +16782,7 @@
     "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
     "recs": [
       {
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
@@ -17866,7 +17872,7 @@
     "poster": "/PdHC9Es0lxxljSLbEjeIJOnvF8.jpg",
     "recs": [
       {
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/tender-loving-care-mike-leigh-film-review-2026"
@@ -19845,6 +19851,24 @@
     "title": "Pompei: Below the Clouds",
     "tmdb_id": 1457188,
     "year": 2025
+  },
+  "tt36932686": {
+    "age": null,
+    "genres": [],
+    "media_type": "tv",
+    "original_title": "Kylmään kadonneet",
+    "poster": "/qeJBCmfyjGILPFK7h9fcgNGlQYn.jpg",
+    "recs": [
+      {
+        "date": "2026-12-13",
+        "outlet": "The Guardian",
+        "rating": "4★",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/13/the-last-to-disappear-review-scandi-crime-drama-itv"
+      }
+    ],
+    "title": "Kylmään kadonneet",
+    "tmdb_id": 344984,
+    "year": 2026
   },
   "tt36943034": {
     "age": {
@@ -22210,7 +22234,7 @@
     "poster": "/c08mBqkNPZKtZ5H9Y5KH8UxDD9U.jpg",
     "recs": [
       {
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
@@ -23084,49 +23108,6 @@
     ],
     "title": "Scrubs",
     "tmdb_id": 295778,
-    "watch": {
-      "offers": [
-        {
-          "audio": [
-            "cs",
-            "de",
-            "en",
-            "es",
-            "es-419",
-            "fr",
-            "hu",
-            "it",
-            "pl",
-            "pt-BR",
-            "th",
-            "tr"
-          ],
-          "audio_pt": true,
-          "channel": null,
-          "host": null,
-          "kind": "included",
-          "links": {
-            "android": "https://www.disneyplus.com/play/6cb59467-fd78-4754-aacc-b540e5ebe478",
-            "androidtv": "intent://www.disneyplus.com/play/6cb59467-fd78-4754-aacc-b540e5ebe478#Intent;launchFlags=0x00800000;scheme=https;end",
-            "tvos": "https://www.disneyplus.com/play/6cb59467-fd78-4754-aacc-b540e5ebe478",
-            "web": "https://www.disneyplus.com/browse/entity-6ac12491-8b68-4764-9cbf-91f6f1fec18a"
-          },
-          "price": null,
-          "provider": "Disney Plus",
-          "quality": "HD",
-          "state": "verified",
-          "sub_pt": true,
-          "tech": "disneyplus",
-          "until": null
-        }
-      ],
-      "providers": [
-        "Disney Plus"
-      ],
-      "urls": {
-        "Disney Plus": "https://www.disneyplus.com/browse/entity-6ac12491-8b68-4764-9cbf-91f6f1fec18a"
-      }
-    },
     "year": 2026
   },
   "tt40311603": {
@@ -23186,7 +23167,7 @@
     "poster": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
     "recs": [
       {
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
