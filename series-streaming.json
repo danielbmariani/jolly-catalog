@@ -708,7 +708,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GY79X321R",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GK9U353V4",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd4b5aab-b901-4620-abc7-a476190a00ef"
     },
     "verified": [
@@ -3055,7 +3055,7 @@
       "The Great Courses Signature Collection Amazon Channel"
     ],
     "urls": {
-      "The Great Courses Signature Collection Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a5a3a6e5-a2e9-4fc4-a9bb-fb8f3ed32440"
+      "The Great Courses Signature Collection Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2bc63b0-75f2-35ee-7047-2cc4a4dcbae8"
     },
     "verified": [
       "The Great Courses Signature Collection Amazon Channel"
@@ -3727,7 +3727,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GG1UXW8P5",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GWDU7V1ZV",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
@@ -4271,7 +4271,7 @@
       "Sony One Amazon Channel"
     ],
     "urls": {
-      "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f6b79a52-128c-59d5-df4f-e4019297981a"
+      "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.15055961-1765-4ce7-9235-19943585a4a8"
     },
     "verified": [
       "Sony One Amazon Channel"
@@ -5634,7 +5634,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-deb3781c-9bfe-43a8-b82d-4b3d6b0a9cae"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-3e171a81-a5dc-42c7-9b31-43ec454e9940"
     },
     "verified": [
       "Disney Plus"
@@ -6063,17 +6063,6 @@
   },
   "tt8694364": {
     "providers": []
-  },
-  "tt8697554": {
-    "providers": [
-      "Netflix"
-    ],
-    "urls": {
-      "Netflix": "https://www.netflix.com/title/80198459"
-    },
-    "verified": [
-      "Netflix"
-    ]
   },
   "tt8712456": {
     "providers": [
