@@ -1,12 +1,60 @@
 {
   "_raw": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
       "title": "Jane Elliott Against the World",
       "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
+    },
+    {
+      "date": "2026-12-16",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Dune: Part Three",
+      "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
+    },
+    {
+      "date": "2026-12-16",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Rose (2026)",
+      "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
+    },
+    {
+      "date": "2026-12-16",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "Tender Loving Care",
+      "url": "https://www.rogerebert.com/reviews/tender-loving-care-mike-leigh-film-review-2026"
+    },
+    {
+      "date": "2026-12-16",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "The Debut (2026)",
+      "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
+    },
+    {
+      "date": "2026-12-16",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "George Michael: The Faith Tour",
+      "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
+    },
+    {
+      "date": "2026-12-16",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "L&#8217;Innocente (1976)",
+      "url": "https://www.rogerebert.com/reviews/linnocente-luchino-visconti-film-review-1976"
     },
     {
       "date": "2026-12-15",
@@ -15,54 +63,6 @@
       "rating": "3.5★",
       "title": "Everybody Digs Bill Evans",
       "url": "https://www.rogerebert.com/reviews/everybody-digs-bill-evans-anders-danielsen-lie-movie-review-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "Dune: Part Three",
-      "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "Rose (2026)",
-      "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "Tender Loving Care",
-      "url": "https://www.rogerebert.com/reviews/tender-loving-care-mike-leigh-film-review-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "The Debut (2026)",
-      "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "George Michael: The Faith Tour",
-      "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
-    },
-    {
-      "date": "2026-12-15",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "L&#8217;Innocente (1976)",
-      "url": "https://www.rogerebert.com/reviews/linnocente-luchino-visconti-film-review-1976"
     },
     {
       "date": "2026-12-13",
@@ -9826,7 +9826,7 @@
     "poster": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
     "recs": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
@@ -10443,7 +10443,7 @@
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": null
+          "until": "2026-12-18"
         },
         {
           "audio": [
@@ -10503,7 +10503,7 @@
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": null
+          "until": "2026-12-18"
         },
         {
           "audio": [
@@ -11061,7 +11061,7 @@
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": null
+          "until": "2026-12-18"
         },
         {
           "audio": [
@@ -12675,7 +12675,7 @@
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": null
+          "until": "2026-12-18"
         },
         {
           "audio": [
@@ -12810,7 +12810,7 @@
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "recs": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
@@ -16124,6 +16124,7 @@
             "fr",
             "hi",
             "it",
+            "ja",
             "pl",
             "pt",
             "sk",
@@ -16784,7 +16785,7 @@
     "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
     "recs": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
@@ -17874,7 +17875,7 @@
     "poster": "/PdHC9Es0lxxljSLbEjeIJOnvF8.jpg",
     "recs": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/tender-loving-care-mike-leigh-film-review-2026"
@@ -22236,7 +22237,7 @@
     "poster": "/c08mBqkNPZKtZ5H9Y5KH8UxDD9U.jpg",
     "recs": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
@@ -23212,7 +23213,7 @@
     "poster": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
     "recs": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"

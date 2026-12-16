@@ -1169,6 +1169,9 @@
   "1124": {
     "providers": []
   },
+  "1124142": {
+    "providers": []
+  },
   "1127282": {
     "providers": []
   },
@@ -1337,7 +1340,12 @@
     }
   },
   "114982": {
-    "providers": []
+    "providers": [
+      "Reserva Imovision Amazon Channel"
+    ],
+    "urls": {
+      "Reserva Imovision Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.635dc98a-6a80-4150-be7a-8a22732a85f5"
+    }
   },
   "115": {
     "providers": []
@@ -2339,7 +2347,7 @@
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144ITIT",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144ESES",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-b8b65a37-0205-4771-bd07-24b5c4406034",
       "HBO Max": "https://play.hbomax.com/show/291804e2-d281-4934-97f5-5d305fd845fc",
@@ -2776,7 +2784,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     }
   },
@@ -3185,6 +3193,9 @@
     "providers": []
   },
   "14626": {
+    "providers": []
+  },
+  "1462735": {
     "providers": []
   },
   "14633": {
@@ -5950,14 +5961,21 @@
     "providers": []
   },
   "265180": {
-    "providers": []
+    "providers": [
+      "Reserva Imovision Amazon Channel"
+    ],
+    "urls": {
+      "Reserva Imovision Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bdd4b2b5-4c1c-4ac6-b6df-06a109dd8170"
+    }
   },
   "265228": {
     "providers": [
-      "Reserva Imovision"
+      "Reserva Imovision",
+      "Reserva Imovision Amazon Channel"
     ],
     "urls": {
-      "Reserva Imovision": "https://reservaimovision.com.br/programs/Timbuktu"
+      "Reserva Imovision": "https://reservaimovision.com.br/programs/Timbuktu",
+      "Reserva Imovision Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.08db443e-a8cd-4301-9e73-12cd45d1f61c"
     }
   },
   "265712": {
@@ -7892,7 +7910,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ESES",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     }
   },
@@ -8719,6 +8737,14 @@
     ],
     "urls": {
       "Filmicca": "https://assista.filmicca.com.br/watch/30851687-7bb1-42b3-a6a2-eb0a5b757355"
+    }
+  },
+  "44018": {
+    "providers": [
+      "Oldflix"
+    ],
+    "urls": {
+      "Oldflix": "https://www.oldflix.com.br/title/play/58f67ded7b472126a880c2b3"
     }
   },
   "44065": {
@@ -10536,11 +10562,13 @@
     "providers": [
       "Oldflix",
       "Reserva Imovision",
+      "Reserva Imovision Amazon Channel",
       "Telecine Amazon Channel"
     ],
     "urls": {
       "Oldflix": "https://www.oldflix.com.br/title/play/61c8ab81c9734aa1103139d8",
       "Reserva Imovision": "https://reservaimovision.com.br/programs/os-guarda-chuvas-do-amor",
+      "Reserva Imovision Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d5e578d0-8139-47d6-8f0c-d12e2fc2660e",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d5e578d0-8139-47d6-8f0c-d12e2fc2660e"
     }
   },
@@ -11877,7 +11905,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEQ523",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GX9UQGJ4Z",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7501adcf-3dff-4a06-95e0-f16b73b52406"
     }
   },
@@ -12099,7 +12127,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-e6ef640e-787e-4477-aba4-9e05925ebac2"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-154b2e5c-fbe7-49b7-b6be-fd0e6c75651f"
     }
   },
   "767": {
@@ -12747,12 +12775,7 @@
     }
   },
   "826": {
-    "providers": [
-      "Netflix"
-    ],
-    "urls": {
-      "Netflix": "https://www.netflix.com/title/60002970"
-    }
+    "providers": []
   },
   "82690": {
     "providers": [
@@ -14705,7 +14728,7 @@
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Looke": "https://www.looke.com.br/detalhes/212330",
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bf1fab94-f318-41b8-b47a-65e03599c1a9",
-      "NetMovies": "https://www.netmovies.com.br/filmes/43290",
+      "NetMovies": "https://www.netmovies.com.br/filmes/212330",
       "Plex": "https://watch.plex.tv/movie/stagecoach-1939?catalog=1&autoplay=1",
       "Pluto TV": "https://pluto.tv/on-demand/movies/stagecoah-br-1939-1-1",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bf1fab94-f318-41b8-b47a-65e03599c1a9"

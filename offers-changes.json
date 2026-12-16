@@ -1,106 +1,95 @@
 {
- "_generated": "2026-12-15",
- "_previous": "2026-12-14",
+ "_generated": "2026-12-16",
+ "_previous": "2026-12-15",
  "aho": {
   "movies": {
    "in": {
-    "1392402": "Contágio"
+    "10525": "Esquecer Paris",
+    "10996": "O Pequeno Stuart Little 2",
+    "12193": "Surpresas do Amor",
+    "12912": "Teoria do Caos",
+    "1773042": "Return to Santa",
+    "1773353": "A Season of Promise",
+    "355547": "A Estrela de Natal",
+    "4327": "Os Anjos de Charlie",
+    "51170": "Boog & Elliot 3",
+    "619": "O Guarda-Costas"
    },
    "out": {
-    "1058615": "Fugitivo por Acidente",
-    "1143508": "O Poder de Acreditar",
-    "39538": "Contágio"
+    "714889": "Os Delinquentes"
    }
   },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "120910": "Monstros da Montanha",
-    "244218": "Quilos Mortais: Itália"
+    "157203": "O Assassino Happy Face: A Mente de um Monstro"
    },
    "out": {
-    "270609": "Quilos Mortais: Itália",
-    "293081": "Raízes da Champions",
-    "64728": "Monstros da Montanha"
+    "227081": "O Assassino Happy Face: A Mente de um Monstro"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
+    "1031731": "A CANÇÃO QUE ME SALVOU",
+    "1053194": "Luta Pelo Amanhã",
+    "1174969": "O Poder da Amizade",
+    "25172": "Dragões de Komodo",
+    "26202": "O Triturador",
+    "466174": "Sozinho com o Inimigo",
+    "586707": "Desejos Ocultos"
+   },
+   "out": {
     "1057095": "As Pistas de Natal",
     "140403": "Carne Fresca",
     "354405": "Terror no Navio",
-    "481220": "Assassinato no Congo",
+    "450768": "Only for One Night",
+    "530180": "O Poder da Amizade",
     "570871": "A Última Galáxia",
-    "583757": "A Princesa da Rua",
-    "752354": "Monstros da Califórnia",
-    "958772": "As Aventuras de Porco e Amendoim"
-   },
-   "out": {
-    "10133": "Cypher",
-    "10823": "Os Filhos da Terra",
-    "11569": "Hellraiser 3 - Inferno na Terra",
-    "1205307": "A Mulher de Rosa",
-    "1214361": "Sem Perdão no Velho Oeste",
-    "23599": "Procura-se Morto ou Vivo",
-    "25748": "Os Filhos da Terra II: Sacrifício Final",
-    "9064": "Hellraiser II - Renascido das Trevas"
+    "752354": "Monstros da Califórnia"
    }
   },
-  "name": "Looke Amazon Channel",
-  "shows": {
-   "in": {
-    "270952": "Louie",
-    "345141": "5x Machado"
-   },
-   "out": {
-    "41421": "Louie"
-   }
-  }
- },
- "amu": {
-  "movies": {
-   "in": {
-    "310131": "A Bruxa",
-    "503919": "O Farol"
-   },
-   "out": {
-    "6075": "Perseguido pelo Passado"
-   }
-  },
-  "name": "MUBI Amazon Channel"
+  "name": "Looke Amazon Channel"
  },
  "atl": {
   "movies": {
    "in": {
-    "708636": "A Fúria do Herói"
+    "1368": "A Fúria do Herói"
    },
    "out": {
-    "1368": "A Fúria do Herói"
+    "585257": "Heróis de Fogo",
+    "708636": "A Fúria do Herói"
    }
   },
   "name": "Telecine Amazon Channel"
  },
- "dnp": {
+ "bac": {
   "movies": {
-   "in": {
-    "1660175": "Disney+ Insider: World of Frozen",
-    "1844859": "The Wonderful World of Disney: Holiday Spectacular",
-    "508802": "Pinguins",
-    "804074": "Sophie e Baron"
-   },
+   "in": {},
    "out": {
-    "1589181": "The Wonderful World of Disney: Holiday Spectacular",
-    "491311": "A Rainha do Medo",
-    "679888": "La boda de Rosa",
-    "689244": "Pinguins"
+    "1416": "A Guarda Costeira"
    }
   },
+  "name": "Belas Artes à La Carte"
+ },
+ "cru": {
+  "name": "Crunchyroll",
+  "shows": {
+   "in": {
+    "121301": "Hetalia - World Stars"
+   },
+   "out": {
+    "35138": "Hetalia - World Stars"
+   }
+  }
+ },
+ "dnp": {
   "name": "Disney Plus",
   "shows": {
    "in": {
-    "63926": "One Punch Man"
+    "304633": "Bluey Vamos Cozinhar!",
+    "325065": "Encounters Without Borders"
    },
    "out": {}
   }
@@ -108,194 +97,223 @@
  "gop": {
   "movies": {
    "in": {
-    "723482": "O Grande Circo Místico"
+    "1839689": "A Fala da Liberdade da Mulher Moçambicana"
    },
-   "out": {
-    "397113": "O Grande Circo Místico"
-   }
+   "out": {}
   },
   "name": "Globoplay",
   "shows": {
-   "in": {
-    "219635": "Chega Mais",
-    "220935": "Amizade Colorida",
-    "273825": "Amor Amargo",
-    "282658": "Mulheres de Areia"
-   },
+   "in": {},
    "out": {
-    "244546": "Chega Mais",
-    "5576": "Mulheres de Areia"
+    "221684": "Isso Tem Nome"
    }
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "1057095": "As Pistas de Natal",
-    "481220": "Assassinato no Congo",
-    "583757": "A Princesa da Rua",
-    "958772": "As Aventuras de Porco e Amendoim"
-   },
-   "out": {
     "1128619": "Jardim do Éden",
     "1363224": "Cabana do Medo: O Último Fim de Semana do Verão",
-    "536936": "Setenta Vezes Sete",
-    "937895": "Atraídos pelo Desejo"
+    "25172": "Dragões de Komodo",
+    "26202": "O Triturador",
+    "38442": "O Baile dos Bombeiros",
+    "536936": "Setenta Vezes Sete"
+   },
+   "out": {
+    "1048465": "A Ilha da Boa Esperança",
+    "1057095": "As Pistas de Natal",
+    "10863": "O Buraco da Agulha",
+    "146227": "Getaway - Em Fuga",
+    "34019": "A Espada Oculta",
+    "450841": "Separation and Reunion"
    }
   },
-  "name": "Looke",
-  "shows": {
-   "in": {
-    "345141": "5x Machado"
-   },
-   "out": {}
-  }
+  "name": "Looke"
  },
  "mbi": {
   "movies": {
    "in": {
-    "153917": "O Casamento"
+    "310131": "A Bruxa",
+    "503919": "O Farol"
    },
-   "out": {}
+   "out": {
+    "272045": "O Casamento"
+   }
   },
   "name": "MUBI"
  },
  "mxx": {
   "movies": {
    "in": {
-    "1392402": "Contágio"
+    "10525": "Esquecer Paris",
+    "10996": "O Pequeno Stuart Little 2",
+    "12193": "Surpresas do Amor",
+    "12912": "Teoria do Caos",
+    "1773042": "Return to Santa",
+    "1773353": "A Season of Promise",
+    "355547": "A Estrela de Natal",
+    "4327": "Os Anjos de Charlie",
+    "51170": "Boog & Elliot 3",
+    "619": "O Guarda-Costas"
    },
    "out": {
-    "1058615": "Fugitivo por Acidente",
-    "1143508": "O Poder de Acreditar",
-    "39538": "Contágio"
+    "714889": "Os Delinquentes"
    }
   },
   "name": "HBO Max",
   "shows": {
    "in": {
-    "120910": "Monstros da Montanha",
-    "244218": "Quilos Mortais: Itália"
+    "157203": "O Assassino Happy Face: A Mente de um Monstro"
    },
    "out": {
-    "270609": "Quilos Mortais: Itália",
-    "64728": "Monstros da Montanha"
+    "227081": "O Assassino Happy Face: A Mente de um Monstro"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1210794": "Acusado",
-    "1323880": "Alimento de Família",
-    "81481": "Em Silêncio",
-    "976584": "O Livro de Clarence"
+    "11966": "Um Robô em Curto Circuito 2",
+    "1518812": "Apesar de Tudo",
+    "1620662": "Campioni",
+    "253065": "Miss Granny",
+    "299687": "A 5ª Vaga",
+    "454640": "Angry Birds 2 - O Filme",
+    "814338": "O Amante de Lady Chatterley",
+    "913290": "Bárbaro"
    },
    "out": {
-    "1070514": "Zom 100: Cem Coisas Para Fazer Antes de te Transformares Num Zombie",
-    "1444032": "Memórias Distorcidas",
-    "634541": "Dança dos Pássaros",
-    "975714": "Colisão"
+    "1152617": "Untold: A Vergonha do Doping",
+    "1201949": "Adire",
+    "1323880": "Alimento de Família",
+    "588001": "Apesar de Tudo",
+    "668461": "Slumberland: O Reino dos Sonhos",
+    "785534": "Vidas de Papel",
+    "83389": "A Colina das Papoilas",
+    "844185": "A Batalha das Pop-Tarts"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "110412": "Uma Morte em Vermelho",
-    "111625": "Dash e Lily",
-    "12782": "Marimar",
-    "221522": "Emergência: Nova York",
-    "324581": "A Essência do Amor",
-    "344150": "Good Morning STARTO",
-    "77031": "Vida"
+    "135035": "Hierarquia",
+    "158296": "A Sogra Que Te Pariu",
+    "195298": "O Cangaceiro do Futuro",
+    "206087": "Fogo no Coração",
+    "206232": "Nada Suspeitos",
+    "207333": "Cem Anos de Solidão",
+    "210107": "O Passado Está lá Atrás",
+    "214422": "Chegou a Hora da Verdade!",
+    "227381": "Johnny Depp X Amber Heard",
+    "233524": "Senhora Acero",
+    "243403": "Ready, Set, Love",
+    "249054": "Românticos Anónimos",
+    "252047": "Além do Mal",
+    "331822": "Sunshine Girls",
+    "65728": "Contrato de Casamento",
+    "76178": "O Próximo Convidado Dispensa Apresentações com David Letterman",
+    "91056": "Vidrados",
+    "96160": "My Holo Love"
    },
    "out": {
-    "112278": "Justiça em Julgamento",
-    "128246": "Minha Vida Nada Ortodoxa",
-    "128250": "Sexy Beasts: Amor Desmascarado",
-    "18712": "A Busca",
-    "223669": "Estrelas da Música",
-    "272730": "Os Quatro da Candelária",
-    "344863": "Dash e Lily"
+    "110412": "Uma Morte em Vermelho",
+    "116612": "Além do Mal",
+    "118443": "Assim Falava Kishibe Rohan",
+    "127425": "Jaguar",
+    "137003": "Na Cola dos Assassinos",
+    "154535": "Que Cilada!",
+    "158876": "O Assassino Midiático",
+    "207242": "Nada é o que Parece: O Caso Cassez-Vallarta",
+    "210942": "Lookism",
+    "217945": "Zombieverse",
+    "262277": "Atentados em Londres: A Caça aos Bombistas do 7 de Julho",
+    "279518": "Cem Anos de Solidão",
+    "293703": "Peixe Encarnado, Peixe Azulado",
+    "318906": "Salish & Jordan Matter",
+    "53441": "Retraçando Sonhos",
+    "63764": "Senhora Acero",
+    "78685": "The Confidence Man JP",
+    "81016": "Blues de Madrasta e Enteada",
+    "93490": "My Country: The New Age"
    }
   }
  },
  "pmp": {
+  "movies": {
+   "in": {
+    "1197662": "Um Natal Diferente",
+    "1245859": "A Mansão Savage",
+    "1733257": "Juan Gabriel: Mi Primer Bellas Artes",
+    "384401": "PAW Patrol"
+   },
+   "out": {
+    "14527": "A Toda a Prova",
+    "440472": "Novos Amigos Improváveis",
+    "800279": "Corner Office",
+    "83686": "As Palavras",
+    "991833": "PAW Patrol"
+   }
+  },
   "name": "Paramount Plus",
   "shows": {
    "in": {
-    "120617": "Geordie Shore"
+    "102562": "Little Baby Bum",
+    "218583": "Meekah - Aventuras Educacionais para Crianças",
+    "330938": "Dora, a Exploradora"
    },
    "out": {
-    "39416": "Geordie Shore"
+    "79": "Dora, a Exploradora"
    }
   }
  },
  "prv": {
   "movies": {
    "in": {
-    "1058615": "Fugitivo por Acidente",
-    "1061631": "A Ilha dos Ilús",
-    "1143508": "O Poder de Acreditar",
+    "1029369": "Você Não Está Sozinho",
+    "111190": "Paixões Proibidas",
+    "146536": "Os Trapalhões no Rabo do Cometa",
+    "172514": "Os Vagabundos Trapalhões",
+    "334179": "O Mundo Mágico dos Trapalhões",
+    "452947": "Pânico na Cabana",
+    "72705": "Feliz Natal",
+    "848685": "As Bestas",
+    "913290": "Bárbaro"
+   },
+   "out": {
+    "11616": "Espiões por Conta Própria",
     "129533": "Barbie - A Princesa e a Pop Star",
-    "1761050": "5 -Nossos Dias como ARASHI-",
-    "420292": "Entrelinhas",
-    "481220": "Assassinato no Congo",
-    "520276": "Last Seen in Idaho",
-    "573680": "O Ritual: Presença Maligna",
-    "583757": "A Princesa da Rua",
+    "369972": "O Primeiro Homem na Lua",
+    "413872": "Cora Coralina: Todas as Vidas",
     "765897": "Invencível",
     "778027": "Corsicana",
+    "8043": "O Comboio do Inferno",
+    "913740": "As Guardiâs do Tempo",
     "958772": "As Aventuras de Porco e Amendoim"
-   },
-   "out": {
-    "111190": "Paixões Proibidas",
-    "1116738": "Memórias Roubadas",
-    "1129598": "Presa",
-    "1180262": "Encontro em Manhattan (A Match in Manhattan)",
-    "1613798": "Vingança Brutal",
-    "2331": "Jesus",
-    "370992": "Shivaay",
-    "491854": "Esquadrão de Elite",
-    "585830": "Sequestro Noturno",
-    "71677": "Assassinos e Rivais",
-    "823491": "A Origem do Medo",
-    "888257": "O Mistério de Ozarks",
-    "980078": "Ursinho Pooh: Sangue e Mel"
    }
   },
-  "name": "Amazon Prime Video",
-  "shows": {
-   "in": {
-    "120667": "Princesas do Mar",
-    "134984": "El Hijo del Cacique",
-    "286729": "Animacars"
-   },
-   "out": {
-    "113250": "Animacars",
-    "43200": "Princesas do Mar"
-   }
-  }
+  "name": "Amazon Prime Video"
  },
  "ptv": {
   "movies": {
    "in": {
-    "1877052": "Luan, o cometinha"
+    "785499": "O Jantar",
+    "863747": "Até o Final"
    },
    "out": {
-    "476792": "Dummie A Múmia e a Tumba de Achnetut",
-    "838289": "Luan, o cometinha"
+    "707214": "Até o Final"
    }
   },
   "name": "Pluto TV",
   "shows": {
    "in": {
-    "286729": "Animacars",
-    "339975": "Novas Aventuras do Homem Morcego"
+    "121323": "Secrets & Mysteries",
+    "219581": "Jornada da Vida",
+    "330938": "Dora, a Exploradora"
    },
    "out": {
-    "113250": "Animacars",
-    "327489": "Novas Aventuras do Homem Morcego"
+    "212773": "Jornada da Vida",
+    "249300": "Secrets & Mysteries",
+    "79": "Dora, a Exploradora"
    }
   }
  }
