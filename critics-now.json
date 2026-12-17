@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -9,7 +9,7 @@
       "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -17,7 +17,7 @@
       "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -25,7 +25,7 @@
       "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -33,7 +33,7 @@
       "url": "https://www.rogerebert.com/reviews/tender-loving-care-mike-leigh-film-review-2026"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -41,7 +41,7 @@
       "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -49,12 +49,20 @@
       "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
       "title": "L&#8217;Innocente (1976)",
       "url": "https://www.rogerebert.com/reviews/linnocente-luchino-visconti-film-review-1976"
+    },
+    {
+      "date": "2026-12-17",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "To Hold a Mountain",
+      "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
     },
     {
       "date": "2026-12-15",
@@ -9826,7 +9834,7 @@
     "poster": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
     "recs": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
@@ -10101,6 +10109,7 @@
             "fr",
             "it",
             "ja",
+            "pl",
             "pt",
             "tr"
           ],
@@ -10130,6 +10139,7 @@
             "fr",
             "it",
             "ja",
+            "pl",
             "pt",
             "tr"
           ],
@@ -12810,7 +12820,7 @@
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "recs": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
@@ -14607,17 +14617,31 @@
         },
         {
           "audio": [
-            "pt"
+            "cs",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "hu",
+            "it",
+            "ms",
+            "pl",
+            "pt",
+            "ru",
+            "sk",
+            "th",
+            "tr",
+            "uk"
           ],
           "audio_pt": true,
           "channel": "HBO Max",
           "host": "Prime Video",
           "kind": "channel",
           "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
           },
           "price": null,
           "provider": "HBO Max Amazon Channel",
@@ -14752,7 +14776,7 @@
       ],
       "urls": {
         "HBO Max": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43",
-        "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
+        "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
       }
     },
     "media_type": "movie",
@@ -16785,7 +16809,7 @@
     "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
     "recs": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
@@ -17456,7 +17480,7 @@
             "tvos": "https://tv.apple.com/br/movie/o-ultimo-azul/umc.cmc.3gg8bxlp8iiziuf8nfaehvtw3?playableId=tvs.sbd.9001%3A1862605186",
             "web": "https://tv.apple.com/br/movie/o-ultimo-azul/umc.cmc.3gg8bxlp8iiziuf8nfaehvtw3?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1862605186"
           },
-          "price": "14,90 R$",
+          "price": "7,90 R$",
           "provider": "Apple TV Store",
           "quality": "HD",
           "state": "trusted",
@@ -17500,7 +17524,7 @@
             "tvos": "https://tv.apple.com/br/movie/o-ultimo-azul/umc.cmc.3gg8bxlp8iiziuf8nfaehvtw3?playableId=tvs.sbd.9001%3A1862605186",
             "web": "https://tv.apple.com/br/movie/o-ultimo-azul/umc.cmc.3gg8bxlp8iiziuf8nfaehvtw3?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1862605186"
           },
-          "price": "29,90 R$",
+          "price": "14,90 R$",
           "provider": "Apple TV Store",
           "quality": "HD",
           "state": "trusted",
@@ -17875,7 +17899,7 @@
     "poster": "/PdHC9Es0lxxljSLbEjeIJOnvF8.jpg",
     "recs": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/tender-loving-care-mike-leigh-film-review-2026"
@@ -22143,6 +22167,26 @@
     "tmdb_id": 1596326,
     "year": 2026
   },
+  "tt39150043": {
+    "age": null,
+    "genres": [
+      99
+    ],
+    "media_type": "movie",
+    "original_title": "Planina",
+    "poster": "/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
+    "recs": [
+      {
+        "date": "2026-12-17",
+        "outlet": "RogerEbert.com",
+        "rating": "4★",
+        "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
+      }
+    ],
+    "title": "To Hold a Mountain",
+    "tmdb_id": 1596276,
+    "year": 2026
+  },
   "tt39150080": {
     "age": null,
     "genres": [
@@ -22237,7 +22281,7 @@
     "poster": "/c08mBqkNPZKtZ5H9Y5KH8UxDD9U.jpg",
     "recs": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
@@ -23213,7 +23257,7 @@
     "poster": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
     "recs": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
