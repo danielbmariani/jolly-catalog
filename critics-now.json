@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -9,7 +9,7 @@
       "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -17,7 +17,7 @@
       "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -25,7 +25,7 @@
       "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -33,7 +33,7 @@
       "url": "https://www.rogerebert.com/reviews/tender-loving-care-mike-leigh-film-review-2026"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -41,7 +41,7 @@
       "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -49,7 +49,7 @@
       "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -57,12 +57,36 @@
       "url": "https://www.rogerebert.com/reviews/linnocente-luchino-visconti-film-review-1976"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
       "title": "To Hold a Mountain",
       "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
+    },
+    {
+      "date": "2026-12-18",
+      "media_type": "tv",
+      "outlet": "The Guardian",
+      "rating": "4★",
+      "title": "Living the Dream",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/18/living-the-dream-review-this-witty-surreal-animation-about-terrible-jobs-is-surprisingly-sweet"
+    },
+    {
+      "date": "2026-12-17",
+      "media_type": "movie",
+      "outlet": "IndieWire",
+      "rating": "A",
+      "title": "La Gradiva",
+      "url": "https://www.indiewire.com/criticism/movies/la-gradiva-review-marine-atlan-1235195477/"
+    },
+    {
+      "date": "2026-12-17",
+      "media_type": "tv",
+      "outlet": "The Guardian",
+      "rating": "4★",
+      "title": "Epstein: Secrets, Power and Lies With Emily Maitlis",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/17/jeffrey-epstein-secrets-power-and-lies-with-emily-maitlis-review-channel-4"
     },
     {
       "date": "2026-12-15",
@@ -4252,14 +4276,6 @@
       "date": "2026-05-21",
       "media_type": "movie",
       "outlet": "IndieWire",
-      "rating": "A",
-      "title": "La Gradiva",
-      "url": "https://www.indiewire.com/criticism/movies/la-gradiva-review-marine-atlan-1235195477/"
-    },
-    {
-      "date": "2026-05-21",
-      "media_type": "movie",
-      "outlet": "IndieWire",
       "rating": "B+",
       "title": "Viva Carmen",
       "url": "https://www.indiewire.com/criticism/movies/viva-carmen-animated-movie-review-sebastien-laudenbach-1235195382/"
@@ -6343,22 +6359,6 @@
       "rating": "3.5★",
       "title": "The Elephant",
       "url": "https://www.rogerebert.com/reviews/the-elephant-adult-swim-animated-anthology-tv-review-2025"
-    },
-    {
-      "date": "2025-12-17",
-      "media_type": "tv",
-      "outlet": "The Guardian",
-      "rating": "4★",
-      "title": "Fallout season two",
-      "url": "https://www.theguardian.com/tv-and-radio/2025/dec/17/fallout-season-two-review-prime-video"
-    },
-    {
-      "date": "2025-12-17",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "The Voice of Hind Rajab",
-      "url": "https://www.rogerebert.com/reviews/the-voice-of-hind-rajab-film-review-2025"
     }
   ],
   "movie:tmdb:1434103": {
@@ -7332,87 +7332,6 @@
     "title": "The Fox",
     "tmdb_id": 1045968,
     "year": 2026
-  },
-  "tt12637874": {
-    "age": {
-      "classind": "18",
-      "source": "BR"
-    },
-    "genres": [
-      10759,
-      10765,
-      18
-    ],
-    "media_type": "tv",
-    "original_title": "Fallout",
-    "poster": "/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
-    "recs": [
-      {
-        "date": "2025-12-17",
-        "outlet": "The Guardian",
-        "rating": "4★",
-        "url": "https://www.theguardian.com/tv-and-radio/2025/dec/17/fallout-season-two-review-prime-video"
-      }
-    ],
-    "title": "Fallout",
-    "tmdb_id": 106379,
-    "watch": {
-      "offers": [
-        {
-          "audio": [
-            "ar",
-            "cs",
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "he",
-            "hi",
-            "hu",
-            "id",
-            "it",
-            "ja",
-            "kn",
-            "ml",
-            "ms",
-            "nl",
-            "pl",
-            "pt",
-            "ro",
-            "ta",
-            "te",
-            "th",
-            "tr",
-            "vi"
-          ],
-          "audio_pt": true,
-          "channel": null,
-          "host": null,
-          "kind": "included",
-          "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.220a83cb-b9b4-4cad-b8a0-e768bb603fa7",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.220a83cb-b9b4-4cad-b8a0-e768bb603fa7&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/watch?gti=amzn1.dv.gti.220a83cb-b9b4-4cad-b8a0-e768bb603fa7&territory=BR&time=auto",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.220a83cb-b9b4-4cad-b8a0-e768bb603fa7"
-          },
-          "price": null,
-          "provider": "Amazon Prime Video",
-          "quality": "_4K",
-          "state": "verified",
-          "sub_pt": true,
-          "tech": "amazonprimevideo",
-          "until": null
-        }
-      ],
-      "providers": [
-        "Amazon Prime Video"
-      ],
-      "urls": {
-        "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.220a83cb-b9b4-4cad-b8a0-e768bb603fa7"
-      }
-    },
-    "year": 2024
   },
   "tt13138834": {
     "age": {
@@ -9834,7 +9753,7 @@
     "poster": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
     "recs": [
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
@@ -10420,43 +10339,6 @@
         },
         {
           "audio": [
-            "cs",
-            "de",
-            "en",
-            "es",
-            "fr",
-            "hu",
-            "it",
-            "ja",
-            "ms",
-            "pl",
-            "pt",
-            "ru",
-            "sk",
-            "th",
-            "tr",
-            "uk"
-          ],
-          "audio_pt": true,
-          "channel": null,
-          "host": null,
-          "kind": "rent",
-          "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f"
-          },
-          "price": "49,90 R$",
-          "provider": "Amazon Video",
-          "quality": "_4K",
-          "state": "trusted",
-          "sub_pt": true,
-          "tech": "amazon",
-          "until": "2026-12-18"
-        },
-        {
-          "audio": [
             "en",
             "pt"
           ],
@@ -10477,43 +10359,6 @@
           "sub_pt": true,
           "tech": "itunes",
           "until": null
-        },
-        {
-          "audio": [
-            "cs",
-            "de",
-            "en",
-            "es",
-            "fr",
-            "hu",
-            "it",
-            "ja",
-            "ms",
-            "pl",
-            "pt",
-            "ru",
-            "sk",
-            "th",
-            "tr",
-            "uk"
-          ],
-          "audio_pt": true,
-          "channel": null,
-          "host": null,
-          "kind": "buy",
-          "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f"
-          },
-          "price": "59,90 R$",
-          "provider": "Amazon Video",
-          "quality": "_4K",
-          "state": "trusted",
-          "sub_pt": true,
-          "tech": "amazon",
-          "until": "2026-12-18"
         },
         {
           "audio": [
@@ -11045,33 +10890,6 @@
           "sub_pt": true,
           "tech": "itunes",
           "until": null
-        },
-        {
-          "audio": [
-            "ca",
-            "en",
-            "es",
-            "eu",
-            "gl",
-            "pt"
-          ],
-          "audio_pt": true,
-          "channel": null,
-          "host": null,
-          "kind": "buy",
-          "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852"
-          },
-          "price": "39,90 R$",
-          "provider": "Amazon Video",
-          "quality": "_4K",
-          "state": "trusted",
-          "sub_pt": true,
-          "tech": "amazon",
-          "until": "2026-12-18"
         },
         {
           "audio": [
@@ -12666,30 +12484,6 @@
         {
           "audio": [
             "en",
-            "es",
-            "pt"
-          ],
-          "audio_pt": true,
-          "channel": null,
-          "host": null,
-          "kind": "buy",
-          "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.e4827820-d91e-48e3-a1f7-f58c2fd1da15",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.e4827820-d91e-48e3-a1f7-f58c2fd1da15&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.e4827820-d91e-48e3-a1f7-f58c2fd1da15&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4827820-d91e-48e3-a1f7-f58c2fd1da15"
-          },
-          "price": "39,90 R$",
-          "provider": "Amazon Video",
-          "quality": "_4K",
-          "state": "trusted",
-          "sub_pt": true,
-          "tech": "amazon",
-          "until": "2026-12-18"
-        },
-        {
-          "audio": [
-            "en",
             "pt"
           ],
           "audio_pt": true,
@@ -12820,7 +12614,7 @@
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "recs": [
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
@@ -13161,6 +12955,7 @@
             "fr",
             "it",
             "ja",
+            "pl",
             "pt",
             "tr"
           ],
@@ -16809,7 +16604,7 @@
     "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
     "recs": [
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
@@ -17899,7 +17694,7 @@
     "poster": "/PdHC9Es0lxxljSLbEjeIJOnvF8.jpg",
     "recs": [
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/tender-loving-care-mike-leigh-film-review-2026"
@@ -18707,7 +18502,7 @@
     "poster": "/hiIIvVlOuTpyLbKdeuGg5OmQoA0.jpg",
     "recs": [
       {
-        "date": "2026-05-21",
+        "date": "2026-12-17",
         "outlet": "IndieWire",
         "rating": "A",
         "url": "https://www.indiewire.com/criticism/movies/la-gradiva-review-marine-atlan-1235195477/"
@@ -19896,30 +19691,6 @@
     "title": "Kylmään kadonneet",
     "tmdb_id": 344984,
     "year": 2026
-  },
-  "tt36943034": {
-    "age": {
-      "classind": "14",
-      "source": "BR"
-    },
-    "genres": [
-      18,
-      36
-    ],
-    "media_type": "movie",
-    "original_title": "صوت هند رجب",
-    "poster": "/q7M8kQB46T11vmDMD6E239jsqTz.jpg",
-    "recs": [
-      {
-        "date": "2025-12-17",
-        "outlet": "RogerEbert.com",
-        "rating": "4★",
-        "url": "https://www.rogerebert.com/reviews/the-voice-of-hind-rajab-film-review-2025"
-      }
-    ],
-    "title": "The Voice of Hind Rajab",
-    "tmdb_id": 1480382,
-    "year": 2025
   },
   "tt36966956": {
     "age": null,
@@ -21652,6 +21423,60 @@
     },
     "year": 2026
   },
+  "tt38935871": {
+    "age": {
+      "classind": "12",
+      "source": "BR"
+    },
+    "genres": [
+      16,
+      35
+    ],
+    "media_type": "tv",
+    "original_title": "Living the Dream",
+    "poster": "/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
+    "recs": [
+      {
+        "date": "2026-12-18",
+        "outlet": "The Guardian",
+        "rating": "4★",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/18/living-the-dream-review-this-witty-surreal-animation-about-terrible-jobs-is-surprisingly-sweet"
+      }
+    ],
+    "title": "Living the Dream",
+    "tmdb_id": 305520,
+    "watch": {
+      "offers": [
+        {
+          "audio": [],
+          "audio_pt": null,
+          "channel": null,
+          "host": null,
+          "kind": "included",
+          "links": {
+            "android": "https://www.netflix.com/watch/81917187",
+            "androidtv": "intent://www.netflix.com/watch/81682772#Intent;launchFlags=0x00800000;scheme=https;package=com.netflix.ninja;S.source=30;end",
+            "tvos": "nflx://www.netflix.com/watch/81682772?source=topshelf",
+            "web": "https://www.netflix.com/title/81682772"
+          },
+          "price": null,
+          "provider": "Netflix",
+          "quality": "SD",
+          "state": "verified",
+          "sub_pt": null,
+          "tech": "netflix",
+          "until": null
+        }
+      ],
+      "providers": [
+        "Netflix"
+      ],
+      "urls": {
+        "Netflix": "https://www.netflix.com/title/81682772"
+      }
+    },
+    "year": 2026
+  },
   "tt38952225": {
     "age": null,
     "genres": [
@@ -22177,7 +22002,7 @@
     "poster": "/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
     "recs": [
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
@@ -22281,7 +22106,7 @@
     "poster": "/c08mBqkNPZKtZ5H9Y5KH8UxDD9U.jpg",
     "recs": [
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026"
@@ -23257,7 +23082,7 @@
     "poster": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
     "recs": [
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
@@ -26279,6 +26104,28 @@
     ],
     "title": "Prue and Sandi's South African Adventure",
     "tmdb_id": 342119,
+    "year": 2026
+  },
+  "tv:tmdb:344926": {
+    "age": null,
+    "genres": [
+      99,
+      80,
+      10763
+    ],
+    "media_type": "tv",
+    "original_title": "Epstein: Secrets, Power and Lies - with Emily Maitlis",
+    "poster": "/jJO68fUxbpF6BUjDA7OdEDFCT3s.jpg",
+    "recs": [
+      {
+        "date": "2026-12-17",
+        "outlet": "The Guardian",
+        "rating": "4★",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/17/jeffrey-epstein-secrets-power-and-lies-with-emily-maitlis-review-channel-4"
+      }
+    ],
+    "title": "Epstein: Secrets, Power and Lies - with Emily Maitlis",
+    "tmdb_id": 344926,
     "year": 2026
   },
   "tv:tmdb:87012": {

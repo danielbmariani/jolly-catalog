@@ -702,20 +702,6 @@
       "Lionsgate+ Amazon Channel"
     ]
   },
-  "tt10320398": {
-    "providers": [
-      "Crunchyroll",
-      "Crunchyroll Amazon Channel"
-    ],
-    "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZ7D00",
-      "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd4b5aab-b901-4620-abc7-a476190a00ef"
-    },
-    "verified": [
-      "Crunchyroll",
-      "Crunchyroll Amazon Channel"
-    ]
-  },
   "tt1034007": {
     "providers": [
       "Netflix"
@@ -2824,9 +2810,6 @@
       "HBO Max Amazon Channel"
     ]
   },
-  "tt20242042": {
-    "providers": []
-  },
   "tt20418088": {
     "providers": [
       "Amazon Prime Video"
@@ -3716,7 +3699,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GWDU7V1ZV",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GVWU8NKGQ",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
@@ -4666,7 +4649,7 @@
       "Netflix"
     ],
     "urls": {
-      "Netflix": "https://www.netflix.com/title/82939566"
+      "Netflix": "https://www.netflix.com/title/80057281"
     },
     "verified": [
       "Netflix"
