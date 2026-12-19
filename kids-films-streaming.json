@@ -258,7 +258,7 @@
     ],
     "urls": {
       "Disney Plus": "https://www.disneyplus.com/browse/entity-f8a68a49-f7c3-417d-baed-1ff7c7b862de",
-      "Plex": "https://watch.plex.tv/movie/lady-and-the-tramp-1955?catalog=1&autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/la-dama-y-el-vagabundo-2026?catalog=1&autoplay=1"
     },
     "verified": [
       "Disney Plus"
@@ -1336,16 +1336,19 @@
   "140300": {
     "providers": [
       "Amazon Prime Video",
+      "Netflix",
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deb0a816-b022-8b17-40cf-b862b7952e47",
+      "Netflix": "https://www.netflix.com/title/80071348",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.deb0a816-b022-8b17-40cf-b862b7952e47",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b0637b66-816d-4539-9670-61e4c0af92c2"
     },
     "verified": [
       "Amazon Prime Video",
+      "Netflix",
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ]
@@ -1480,7 +1483,15 @@
     ]
   },
   "15137": {
-    "providers": []
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/83162991"
+    },
+    "verified": [
+      "Netflix"
+    ]
   },
   "15171": {
     "providers": []
@@ -2083,7 +2094,15 @@
     ]
   },
   "22843": {
-    "providers": []
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/70129020"
+    },
+    "verified": [
+      "Netflix"
+    ]
   },
   "2300": {
     "providers": [
@@ -3029,7 +3048,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ESES",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     },
     "verified": [
@@ -3659,16 +3678,19 @@
   "49444": {
     "providers": [
       "Amazon Prime Video",
+      "Netflix",
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4ba6579-5d5f-935a-6972-e02d1792022a",
+      "Netflix": "https://www.netflix.com/title/70126574",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4ba6579-5d5f-935a-6972-e02d1792022a",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53ecb263-1a81-48ee-b456-8db23847b4ec"
     },
     "verified": [
       "Amazon Prime Video",
+      "Netflix",
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ]
@@ -4963,7 +4985,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GX9UQGJ4Z",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEQ523",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7501adcf-3dff-4a06-95e0-f16b73b52406"
     },
     "verified": [
@@ -5710,7 +5732,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUE5537",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GJWU29952",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -5952,14 +5974,17 @@
   "9502": {
     "providers": [
       "Amazon Prime Video",
+      "Netflix",
       "Telecine Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d0b0a846-c40e-4fdf-74ba-be366aa7b5fb",
+      "Netflix": "https://www.netflix.com/title/70075480",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d0b0a846-c40e-4fdf-74ba-be366aa7b5fb"
     },
     "verified": [
       "Amazon Prime Video",
+      "Netflix",
       "Telecine Amazon Channel"
     ]
   },

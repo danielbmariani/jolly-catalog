@@ -1,320 +1,327 @@
 {
- "_generated": "2026-12-18",
- "_previous": "2026-12-17",
+ "_generated": "2026-12-19",
+ "_previous": "2026-12-18",
  "aho": {
   "movies": {
    "in": {
-    "1423191": "Resident Evil",
-    "1441198": "Deu Ruim",
-    "1772673": "Kashpirovsky: Hipnose de uma Nação",
-    "671": "Harry Potter e a Pedra Filosofal"
+    "601165": "Legado de Mentiras"
    },
    "out": {
-    "1883281": "Harry Potter e a Pedra Filosofal",
-    "438424": "Deu Ruim",
-    "529983": "Segredos do Passado"
+    "1390010": "Rose Matafeo: Sem Parar",
+    "333185": "Skinheads USA: Soldiers of the Race War"
    }
   },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "241749": "How Do They Do It?",
-    "261445": "90 Dias Para Casar:  Seguindo Michael e Juliana"
+    "131892": "Quem Está a Teu Lado",
+    "339206": "Pocoyo"
    },
    "out": {
-    "1292": "How Do They Do It?",
-    "251422": "90 Dias Para Casar:  Seguindo Michael e Juliana"
+    "113305": "Pocoyo"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
+    "1103812": "Take My Hand - Uma Nova Oportunidade",
+    "27917": "Beco do Crime",
+    "498155": "O Quarto de Vidro",
+    "553928": "Karma - Aqui se faz, aqui se paga",
+    "763426": "Mãe dos Apóstolos",
+    "76772": "Um Caso Diabólico",
+    "880109": "Depois do Apocalipse"
+   },
+   "out": {
     "1048788": "A Bagagem de Natal",
-    "10703": "Sete Espadas",
-    "1193380": "Minha Vida Fora dos Trilhos",
-    "1287392": "AfterDeath",
-    "1306284": "Wolfgang",
-    "1416195": "O Segredo do Porão",
-    "181009": "Salvando o General Yang",
-    "534271": "A Moça da Limpeza",
-    "701044": "Modigliani - O Pintor Maldito"
-   },
-   "out": {
-    "1117379": "Tráfico Sexual",
-    "214256": "AfterDeath",
-    "232454": "Chofer de Praça",
-    "493591": "Meu Pequeno Macaco",
-    "514886": "O Terremoto de Spitak",
-    "522637": "Nona: Se Me Molham, Eu os Queimo",
-    "581599": "A Menina Invisível",
-    "719270": "Minha Vida Fora dos Trilhos",
-    "78550": "Matar Por Dever"
+    "11940": "Simbad e o Olho do Tigre",
+    "1362029": "Karma - Aqui se faz, aqui se paga",
+    "19274": "A Vingança do Dragão",
+    "27367": "A Família Miniver",
+    "289269": "Lady Bloodfight - Matar ou Morrer",
+    "461992": "Depois do Apocalipse"
    }
   },
-  "name": "Looke Amazon Channel",
-  "shows": {
-   "in": {
-    "41421": "Louie"
-   },
-   "out": {
-    "270952": "Louie"
-   }
-  }
- },
- "amu": {
-  "movies": {
-   "in": {
-    "1462735": "Tabi to hibi",
-    "408779": "No quiero volver a casa"
-   },
-   "out": {}
-  },
-  "name": "MUBI Amazon Channel"
+  "name": "Looke Amazon Channel"
  },
  "atl": {
   "movies": {
    "in": {
-    "1215798": "O Peso da Vitória",
-    "1366215": "O Último Metro"
+    "1390686": "Mar de Dentro"
    },
    "out": {
-    "1015963": "Calor Mortal",
-    "1716": "O Último Metro"
+    "752637": "Mar de Dentro"
    }
   },
   "name": "Telecine Amazon Channel"
  },
- "bac": {
-  "movies": {
-   "in": {
-    "1468379": "A Dança da Morte"
-   },
-   "out": {
-    "13581": "A Dança da Morte"
-   }
-  },
-  "name": "Belas Artes à La Carte"
- },
  "cru": {
   "name": "Crunchyroll",
   "shows": {
-   "in": {},
+   "in": {
+    "346104": "Smoking Behind the Supermarket with You",
+    "67249": "The Prince of Tennis II"
+   },
    "out": {
-    "1018": "Bonanza"
+    "154842": "Hakuoki ~Demon of the Fleeting Blossom~ (Drama)",
+    "205493": "The Prince of Tennis II",
+    "296286": "Smoking Behind the Supermarket with You",
+    "29884": "Saki",
+    "45195": "You and Me",
+    "71008": "The Royal Tutor",
+    "72788": "Magical Circle Guruguru"
    }
   }
  },
  "dnp": {
   "movies": {
    "in": {
-    "1870711": "Avengers: Doomsday World Premiere"
+    "1861774": "Quando o Mundo Para",
+    "1862389": "The Muppets Yule Log",
+    "1882756": "‘Around the Room’ with the cast of Avengers: Doomsday",
+    "638911": "A Última Diligência"
    },
    "out": {
-    "1721723": "Stitch & Angel's Perfect Summer Day"
+    "1164598": "The Ghost",
+    "1660175": "Disney+ Insider: World of Frozen",
+    "39287": "A Última Diligência",
+    "884569": "Vale Night"
    }
   },
   "name": "Disney Plus",
   "shows": {
    "in": {
-    "256923": "Mr Inbetween"
+    "306567": "Marvel: Retrospectiva",
+    "339206": "Pocoyo"
    },
    "out": {
-    "81358": "Mr Inbetween"
+    "113305": "Pocoyo"
    }
   }
  },
  "gop": {
   "movies": {
-   "in": {},
-   "out": {
-    "11283": "Nanny McPhee - A Ama Mágica",
-    "35019": "Nanny McPhee e o Toque de Magia"
-   }
+   "in": {
+    "1822888": "The Chosen: Os Três Reis"
+   },
+   "out": {}
   },
-  "name": "Globoplay"
+  "name": "Globoplay",
+  "shows": {
+   "in": {
+    "154884": "Cozinha Prática com Rita Lobo",
+    "339206": "Pocoyo"
+   },
+   "out": {
+    "113305": "Pocoyo"
+   }
+  }
  },
  "lke": {
   "movies": {
    "in": {
-    "1020928": "A Bússola Mágica",
-    "1031731": "A Canção que me Salvou",
-    "1048788": "A Bagagem de Natal",
-    "10703": "Sete Espadas",
-    "1192174": "O Negociador",
-    "1193380": "Minha Vida Fora dos Trilhos",
-    "1287392": "AfterDeath",
-    "1416195": "O Segredo do Porão",
-    "1453499": "Animal Interior",
-    "181009": "Salvando o General Yang",
-    "190880": "Eu, Mamãe e os Meninos",
-    "212606": "Mil Vezes Boas Noite",
-    "214096": "Buscando um Velho Amor",
-    "466174": "Sozinho com o Inimigo",
-    "534271": "A Moça da Limpeza",
-    "586707": "Desejos Ocultos"
+    "1103812": "Take My Hand - Uma Nova Oportunidade",
+    "1355583": "Palhaço Assassino",
+    "27917": "Beco do Crime",
+    "485296": "RedBad: A Invasão dos Francos",
+    "498155": "O Quarto de Vidro",
+    "740903": "O Jogo Virou",
+    "763426": "Mãe dos Apóstolos",
+    "76772": "Um Caso Diabólico",
+    "880109": "Depois do Apocalipse"
    },
    "out": {
-    "1040738": "Ouvir Não é o Bastante",
-    "1073035": "Acompanhante de Luxo",
-    "1127407": "Frankie Freako",
-    "1128619": "Jardim do Éden",
-    "1315692": "Uma Carta de Natal",
-    "214256": "AfterDeath",
-    "484953": "A Escolhida do Diabo",
-    "522637": "Nona: Se Me Molham, Eu os Queimo",
-    "568165": "Copperman - Um Herói Especial",
-    "575842": "O Fantasma Vermelho",
-    "615617": "Swingers - Troca de Casais",
-    "631939": "O Legionário",
-    "65749": "Tango",
-    "719270": "Minha Vida Fora dos Trilhos",
-    "800989": "Todos Irão Queimar",
-    "919355": "O Último Dragão"
+    "1034751": "Vampiras: As Noivas de Drácula",
+    "1048788": "A Bagagem de Natal",
+    "1140648": "Fique Acordado",
+    "12183": "Ladrão que Engana Ladrão",
+    "135004": "O Túnel dos Ossos",
+    "135561": "Mangue Negro",
+    "35124": "Nazarín",
+    "461992": "Depois do Apocalipse",
+    "508817": "Vampariah"
    }
   },
-  "name": "Looke",
-  "shows": {
+  "name": "Looke"
+ },
+ "mbi": {
+  "movies": {
    "in": {
-    "122178": "Heroes of World War II"
+    "1462735": "Tabi to hibi",
+    "408779": "No quiero volver a casa",
+    "559401": "Sibyl"
    },
-   "out": {
-    "91020": "Heroes of World War II"
-   }
-  }
+   "out": {}
+  },
+  "name": "MUBI"
  },
  "mxx": {
   "movies": {
    "in": {
-    "1423191": "Resident Evil",
-    "1441198": "Deu Ruim",
-    "1772673": "Kashpirovsky: Hipnose de uma Nação",
-    "671": "Harry Potter e a Pedra Filosofal"
+    "601165": "Legado de Mentiras",
+    "635036": "Dr. Pimple Popper: The 12 Pops of Christmas"
    },
    "out": {
-    "1883281": "Harry Potter e a Pedra Filosofal",
-    "438424": "Deu Ruim",
-    "529983": "Segredos do Passado"
+    "1390010": "Rose Matafeo: Sem Parar",
+    "333185": "Skinheads USA: Soldiers of the Race War"
    }
   },
   "name": "HBO Max",
   "shows": {
    "in": {
-    "241749": "How Do They Do It?",
-    "261445": "90 Dias Para Casar:  Seguindo Michael e Juliana"
+    "339206": "Pocoyo"
    },
    "out": {
-    "1292": "How Do They Do It?",
-    "251422": "90 Dias Para Casar:  Seguindo Michael e Juliana"
+    "113305": "Pocoyo"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1180702": "Nice Girls",
-    "1375156": "Missão Enrascada",
-    "1417487": "Ladrão Que Rouba Ladrão... 2",
-    "1451022": "Medley",
-    "1505644": "ENE Repeat",
-    "1536008": "Confissões de Um Xamã",
-    "485869": "MCA, Classe Média Abbayi",
-    "63430": "Ye Maaya Chesave",
-    "823625": "O Agente das Sombras",
-    "9304": "Os Meus Duplos, a Minha Mulher e Eu",
-    "940009": "Ray Gunn"
+    "1272405": "Kung Fu (Versão Internacional)",
+    "1384528": "Missão Infiltrada",
+    "140300": "O Panda do Kung Fu 3",
+    "15137": "Evangelion - 1.11 Tu (Não) Estás Sozinho",
+    "1619544": "Infeliz Aniversário",
+    "1822888": "The Chosen: Os Três Reis",
+    "22843": "Evangelion - 2.0 Tu (Não) Podes Avançar",
+    "283566": "Evangelion-3.0+1.01 Três de uma Vez",
+    "429473": "Lou",
+    "49444": "O Panda do Kung Fu 2",
+    "75629": "Evangelion - 3.33 Tu (Não) Podes Refazer",
+    "9502": "O Panda do Kung Fu"
    },
    "out": {
-    "1073659": "Homens e Pais",
-    "1127211": "O Rei dos Clones",
-    "1213997": "Criptofraude",
-    "1241592": "Khel Khel Mein",
-    "1261188": "O Contacto Sueco",
-    "1387866": "Um Fiasco de Férias",
-    "1399633": "Nice Girls",
-    "649394": "Valor da Vida",
-    "783461": "Um Looop Eterno",
-    "785516": "Rua da Humanidade, 8",
-    "999087": "A Maldição da Ponte: Ritual"
+    "1038627": "Nosso Natal na Fazenda",
+    "1064450": "Cartas na Manga",
+    "1181548": "O Coração do Caçador",
+    "1230407": "Buddy",
+    "1272166": "Balada de um Pequeno Jogador",
+    "1307078": "O Meu Ano em Oxford",
+    "1310259": "O Preço da Noiva",
+    "1423024": "The New Yorker: Cem Anos em Revista",
+    "406990": "Sete Irmãs",
+    "485869": "MCA, Classe Média Abbayi",
+    "63430": "Ye Maaya Chesave",
+    "673392": "Radhe Shyam"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "112164": "Aunty Donna: Barraco da Diversão",
-    "137003": "Na Cola dos Assassinos",
-    "156934": "Daniel, o Caçador de Magia",
-    "206492": "Eu Matei Meu Pai",
-    "220229": "Waco: Apocalipse Norte-Americano",
-    "274820": "Caso Arquivado: Quem Matou JonBenét Ramsey?",
-    "283220": "Quiztopia",
-    "292044": "A História Não Contada",
-    "320759": "Quando os Olhos Veem"
+    "201331": "Prisioneiro da Madrugada",
+    "209504": "Sinfonia em Tons de Azul",
+    "231727": "O Rei-Lobo",
+    "235148": "Chasing Shadows",
+    "305520": "Curtindo a Vida",
+    "330808": "Além da Sociedade",
+    "339206": "Pocoyo",
+    "340391": "O Megaverso de Chiranjeevi",
+    "342511": "Nick Cannon: Pai de 12"
    },
    "out": {
-    "113457": "Match Imperfeito",
-    "117184": "Story of My Family!!!",
-    "134955": "Condo Ladies",
-    "230127": "A Colina dos Cães",
-    "247833": "Eternos Rivais: Índia vs. Paquistão",
-    "276083": "Tudo leva a Merdenburgo",
-    "336605": "A Casa de Bonecas da Gabby: Vamos Criar e Cozinhar no Natal",
-    "63787": "Olhos angelicais",
-    "84987": "Mônica Toy"
+    "113305": "Pocoyo",
+    "116041": "Amor, Casamento e Divórcio",
+    "156934": "Daniel, o Caçador de Magia",
+    "204027": "Em Busca do Unicórnio",
+    "204684": "As Bizarras Aventuras de James e Max",
+    "206706": "Sonhos que Voam!",
+    "213635": "Casos de Polícia: O Capítulo de Bihar",
+    "226907": "Sirene: Ilha de Fogo",
+    "51001": "Nada é o que Parece Ser",
+    "60956": "Doctor Stranger"
    }
   }
  },
  "pmp": {
   "movies": {
    "in": {
-    "81393": "Revivendo o Natal"
+    "1282159": "Vamos Ter Miúdos!"
    },
    "out": {}
   },
-  "name": "Paramount Plus"
+  "name": "Paramount Plus",
+  "shows": {
+   "in": {
+    "296244": "Frisco King"
+   },
+   "out": {}
+  }
  },
  "prv": {
   "movies": {
    "in": {
-    "1020928": "A Bússola Mágica",
-    "1030987": "Ligação Sombria",
-    "1047703": "Sinceramente Natal",
-    "136418": "Redenção",
-    "1377237": "Runner: Corrida Pela Vida",
-    "181009": "Salvando o General Yang",
-    "414597": "Selvagem",
-    "485869": "MCA, Classe Média Abbayi",
-    "555817": "Cano Serrado",
-    "671": "Harry Potter e a Pedra Filosofal",
-    "79949": "Resgate nas Profundezas",
-    "980477": "Ne Zha 2"
+    "10703": "Sete Espadas",
+    "1092934": "Il Ministero dell'Amore",
+    "1134607": "Pacto de casamento (The Marry Me Pact)",
+    "116741": "Os Estagiários",
+    "121856": "Assassin's Creed",
+    "1257742": "Beast Of Two Worlds (Ajakaju)",
+    "1266": "Os Reis da Rua",
+    "1291040": "Natal Sem Papai Noel",
+    "13969": "A Filha da América",
+    "1844": "A Armadilha",
+    "210577": "Em Parte Incerta",
+    "222936": "Aloha",
+    "340275": "Chi-Raq",
+    "41402": "Deixa-me Entrar",
+    "4474": "Minha Super Ex-Namorada",
+    "449924": "Ip Man 4",
+    "485296": "RedBad: A Invasão dos Francos",
+    "581528": "O Gângster, o Policia e o Diabo",
+    "880109": "Depois do Apocalipse",
+    "893086": "O Bom Vizinho"
    },
    "out": {
-    "1257742": "Beast Of Two Worlds (Ajakaju)",
-    "13777": "He Died with a Felafel in His Hand",
-    "143544": "Na Onda do Iê-Iê-Iê",
-    "1883281": "Harry Potter e a Pedra Filosofal",
-    "339877": "A Paixão de Van Gogh",
-    "340275": "Chi-Raq",
-    "433945": "Tokyo Ghoul",
-    "452947": "Pânico na Cabana",
-    "522637": "Nona: Se Me Molham, Eu os Queimo",
-    "570426": "Enterrados",
-    "573435": "Bad Boys: Tudo ou Nada",
-    "62495": "Primeiro amor"
+    "10641": "Amar Em Nova Iorque",
+    "11013": "A Secretária",
+    "1118595": "Jester: A Morte Sorri",
+    "136418": "Redenção",
+    "227156": "The Giver - O Dador de Memórias",
+    "27902": "S.O.S. do Amor",
+    "377263": "Frantz",
+    "37817": "Ó Paí, Ó",
+    "414597": "Selvagem",
+    "461992": "Depois do Apocalipse",
+    "475928": "A Hora da Saída",
+    "485869": "MCA, Classe Média Abbayi",
+    "555817": "Cano Serrado",
+    "585793": "Ilhas do Tesouro",
+    "637619": "Partida",
+    "798362": "A Filha do Rei do Pântano",
+    "862552": "Muti: Crime e Poder",
+    "875487": "Tempos de Escuridão",
+    "891743": "Facing Monsters",
+    "925471": "Vidas em Jogo"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "13892": "Razão e Sensibilidade",
-    "343243": "LOL: Kto się śmieje ostatni. Święta, święta!",
-    "344608": "Holey Moley"
+    "115901": "Casa da Vó",
+    "311355": "MrBeast: Luxury Experiences!",
+    "339206": "Pocoyo",
+    "886": "João Paulo II"
    },
    "out": {
-    "249537": "Razão e Sensibilidade",
-    "77420": "Game of Clones"
+    "113305": "Pocoyo"
    }
   }
+ },
+ "ptv": {
+  "movies": {
+   "in": {
+    "838503": "Risco de Morte",
+    "880109": "Depois do Apocalipse"
+   },
+   "out": {
+    "461992": "Depois do Apocalipse",
+    "818524": "Risco de Morte",
+    "879879": "Aranha Gigante no Sotão"
+   }
+  },
+  "name": "Pluto TV"
  }
 }

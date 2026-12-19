@@ -539,7 +539,7 @@
       "HBO Max Amazon Channel"
     ],
     "urls": {
-      "HBO Max": "https://play.hbomax.com/video/watch/b9a84244-7898-49bf-a629-f34d07684222",
+      "HBO Max": "https://play.hbomax.com/video/watch/80cc2664-c9d3-40fe-9651-bd4f8fedac05",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e2b683d9-58ef-d6e4-3822-729f7847d5b0"
     },
     "verified": [
@@ -2419,7 +2419,7 @@
       "Netflix"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0ad7ed1-73c7-d6c0-e839-10fb6a942d2c",
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.26a9f6de-0846-3dbf-7899-7b58a6216864",
       "Netflix": "https://www.netflix.com/title/70213223"
     },
     "verified": [
@@ -3563,19 +3563,16 @@
     "providers": [
       "Amazon Prime Video",
       "MGM Plus Amazon Channel",
-      "MGM+ Apple TV Channel",
-      "Netflix"
+      "MGM+ Apple TV Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3aa9f7ba-7328-4bc4-422f-a20ba2ad9584",
-      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3aa9f7ba-7328-4bc4-422f-a20ba2ad9584",
-      "Netflix": "https://www.netflix.com/title/70285785"
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3aa9f7ba-7328-4bc4-422f-a20ba2ad9584"
     },
     "verified": [
       "Amazon Prime Video",
       "MGM Plus Amazon Channel",
-      "MGM+ Apple TV Channel",
-      "Netflix"
+      "MGM+ Apple TV Channel"
     ]
   },
   "tt28093628": {
@@ -3699,7 +3696,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GVWU8NKGQ",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GG1UXW8P5",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",

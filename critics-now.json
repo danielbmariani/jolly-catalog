@@ -1,6 +1,70 @@
 {
   "_raw": [
     {
+      "date": "2026-12-19",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Dune: Part Three",
+      "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
+    },
+    {
+      "date": "2026-12-19",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Rose (2026)",
+      "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
+    },
+    {
+      "date": "2026-12-19",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "The Debut (2026)",
+      "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
+    },
+    {
+      "date": "2026-12-19",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "George Michael: The Faith Tour",
+      "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
+    },
+    {
+      "date": "2026-12-19",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "L&#8217;Innocente (1976)",
+      "url": "https://www.rogerebert.com/reviews/linnocente-luchino-visconti-film-review-1976"
+    },
+    {
+      "date": "2026-12-19",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "To Hold a Mountain",
+      "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
+    },
+    {
+      "date": "2026-12-19",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "Clarissa",
+      "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
+    },
+    {
+      "date": "2026-12-19",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "La Gradiva",
+      "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
+    },
+    {
       "date": "2026-12-18",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
@@ -12,57 +76,9 @@
       "date": "2026-12-18",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "Dune: Part Three",
-      "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
-    },
-    {
-      "date": "2026-12-18",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "Rose (2026)",
-      "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
-    },
-    {
-      "date": "2026-12-18",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
       "rating": "4★",
       "title": "Tender Loving Care",
       "url": "https://www.rogerebert.com/reviews/tender-loving-care-mike-leigh-film-review-2026"
-    },
-    {
-      "date": "2026-12-18",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "The Debut (2026)",
-      "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
-    },
-    {
-      "date": "2026-12-18",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "George Michael: The Faith Tour",
-      "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
-    },
-    {
-      "date": "2026-12-18",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "L&#8217;Innocente (1976)",
-      "url": "https://www.rogerebert.com/reviews/linnocente-luchino-visconti-film-review-1976"
-    },
-    {
-      "date": "2026-12-18",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "To Hold a Mountain",
-      "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
     },
     {
       "date": "2026-12-18",
@@ -8604,9 +8620,34 @@
       9648
     ],
     "kids": {
-      "offers": [],
-      "providers": [],
-      "urls": {}
+      "offers": [
+        {
+          "audio": [],
+          "audio_pt": null,
+          "channel": null,
+          "host": null,
+          "kind": "included",
+          "links": {
+            "android": "https://www.netflix.com/watch/81756797",
+            "androidtv": "intent://www.netflix.com/watch/81756797#Intent;launchFlags=0x00800000;scheme=https;package=com.netflix.ninja;S.source=30;end",
+            "tvos": "nflx://www.netflix.com/watch/81756797?source=topshelf",
+            "web": "https://www.netflix.com/title/81756797"
+          },
+          "price": null,
+          "provider": "Netflix",
+          "quality": "SD",
+          "state": "verified",
+          "sub_pt": null,
+          "tech": "netflix",
+          "until": null
+        }
+      ],
+      "providers": [
+        "Netflix"
+      ],
+      "urls": {
+        "Netflix": "https://www.netflix.com/title/81756797"
+      }
     },
     "media_type": "movie",
     "original_title": "Ray Gunn",
@@ -9753,7 +9794,7 @@
     "poster": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
     "recs": [
       {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
@@ -10088,6 +10129,7 @@
             "fr",
             "it",
             "ja",
+            "pl",
             "pt",
             "tr"
           ],
@@ -10890,6 +10932,33 @@
           "sub_pt": true,
           "tech": "itunes",
           "until": null
+        },
+        {
+          "audio": [
+            "ca",
+            "en",
+            "es",
+            "eu",
+            "gl",
+            "pt"
+          ],
+          "audio_pt": true,
+          "channel": null,
+          "host": null,
+          "kind": "buy",
+          "links": {
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48d299ed-91e4-4b64-9882-cecd69c9f852"
+          },
+          "price": "19,90 R$",
+          "provider": "Amazon Video",
+          "quality": "_4K",
+          "state": "trusted",
+          "sub_pt": true,
+          "tech": "amazon",
+          "until": "2027-01-07"
         },
         {
           "audio": [
@@ -12484,6 +12553,30 @@
         {
           "audio": [
             "en",
+            "es",
+            "pt"
+          ],
+          "audio_pt": true,
+          "channel": null,
+          "host": null,
+          "kind": "buy",
+          "links": {
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.e4827820-d91e-48e3-a1f7-f58c2fd1da15",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.e4827820-d91e-48e3-a1f7-f58c2fd1da15&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.e4827820-d91e-48e3-a1f7-f58c2fd1da15&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4827820-d91e-48e3-a1f7-f58c2fd1da15"
+          },
+          "price": "19,90 R$",
+          "provider": "Amazon Video",
+          "quality": "_4K",
+          "state": "trusted",
+          "sub_pt": true,
+          "tech": "amazon",
+          "until": "2027-01-07"
+        },
+        {
+          "audio": [
+            "en",
             "pt"
           ],
           "audio_pt": true,
@@ -12614,7 +12707,7 @@
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "recs": [
       {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
@@ -13014,6 +13107,7 @@
             "fr",
             "it",
             "ja",
+            "pl",
             "pt",
             "tr"
           ],
@@ -14412,31 +14506,17 @@
         },
         {
           "audio": [
-            "cs",
-            "de",
-            "en",
-            "es",
-            "fr",
-            "hu",
-            "it",
-            "ms",
-            "pl",
-            "pt",
-            "ru",
-            "sk",
-            "th",
-            "tr",
-            "uk"
+            "pt"
           ],
           "audio_pt": true,
           "channel": "HBO Max",
           "host": "Prime Video",
           "kind": "channel",
           "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
           },
           "price": null,
           "provider": "HBO Max Amazon Channel",
@@ -14571,7 +14651,7 @@
       ],
       "urls": {
         "HBO Max": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43",
-        "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
+        "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
       }
     },
     "media_type": "movie",
@@ -15534,6 +15614,12 @@
     "original_title": "Clarissa",
     "poster": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
     "recs": [
+      {
+        "date": "2026-12-19",
+        "outlet": "RogerEbert.com",
+        "rating": "4★",
+        "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
+      },
       {
         "date": "2026-05-16",
         "outlet": "The Guardian",
@@ -16604,7 +16690,7 @@
     "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
     "recs": [
       {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
@@ -18501,6 +18587,12 @@
     "original_title": "La Gradiva",
     "poster": "/hiIIvVlOuTpyLbKdeuGg5OmQoA0.jpg",
     "recs": [
+      {
+        "date": "2026-12-19",
+        "outlet": "RogerEbert.com",
+        "rating": "4★",
+        "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
+      },
       {
         "date": "2026-12-17",
         "outlet": "IndieWire",
@@ -22002,7 +22094,7 @@
     "poster": "/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
     "recs": [
       {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
@@ -23082,7 +23174,7 @@
     "poster": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
     "recs": [
       {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
