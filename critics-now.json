@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -9,7 +9,7 @@
       "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -17,7 +17,7 @@
       "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -25,7 +25,7 @@
       "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -33,7 +33,7 @@
       "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -41,7 +41,7 @@
       "url": "https://www.rogerebert.com/reviews/linnocente-luchino-visconti-film-review-1976"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -49,7 +49,7 @@
       "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -57,7 +57,7 @@
       "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -6351,30 +6351,6 @@
       "rating": "4★",
       "title": "Tea With Judi Dench",
       "url": "https://www.theguardian.com/tv-and-radio/2025/dec/22/tea-with-judi-dench-review-kenneth-branagh"
-    },
-    {
-      "date": "2025-12-19",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "Is This Thing On?",
-      "url": "https://www.rogerebert.com/reviews/is-this-thing-on-will-arnett-bradley-cooper-film-review-2025"
-    },
-    {
-      "date": "2025-12-19",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "The SpongeBob Movie: Search for SquarePants",
-      "url": "https://www.rogerebert.com/reviews/the-spongebob-movie-search-for-squarepants-movie-review-2025"
-    },
-    {
-      "date": "2025-12-19",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "The Elephant",
-      "url": "https://www.rogerebert.com/reviews/the-elephant-adult-swim-animated-anthology-tv-review-2025"
     }
   ],
   "movie:tmdb:1434103": {
@@ -7134,7 +7110,7 @@
           "state": "verified",
           "sub_pt": true,
           "tech": "amazonmgmplus",
-          "until": null
+          "until": "2027-06-18"
         },
         {
           "audio": [
@@ -7173,7 +7149,7 @@
           "state": "verified",
           "sub_pt": true,
           "tech": "appletvmgmplus",
-          "until": null
+          "until": "2027-06-18"
         },
         {
           "audio": [
@@ -9454,165 +9430,6 @@
     "tmdb_id": 1643143,
     "year": 2026
   },
-  "tt23572848": {
-    "age": {
-      "classind": "L",
-      "source": "BR"
-    },
-    "genres": [
-      12,
-      10751,
-      16,
-      35,
-      14
-    ],
-    "kids": {
-      "offers": [
-        {
-          "audio": [
-            "ca",
-            "cs",
-            "da",
-            "de",
-            "en",
-            "es",
-            "fi",
-            "fr",
-            "hi",
-            "hu",
-            "it",
-            "ja",
-            "nl",
-            "nn",
-            "pl",
-            "pt",
-            "ro",
-            "sv",
-            "tr"
-          ],
-          "audio_pt": true,
-          "channel": null,
-          "host": null,
-          "kind": "rent",
-          "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.188fa980-7444-4c0a-b53b-9478c4dedbf8",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.188fa980-7444-4c0a-b53b-9478c4dedbf8&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.188fa980-7444-4c0a-b53b-9478c4dedbf8&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.188fa980-7444-4c0a-b53b-9478c4dedbf8"
-          },
-          "price": "14,90 R$",
-          "provider": "Amazon Video",
-          "quality": "_4K",
-          "state": "trusted",
-          "sub_pt": true,
-          "tech": "amazon",
-          "until": "2027-03-25"
-        },
-        {
-          "audio": [
-            "en",
-            "pt"
-          ],
-          "audio_pt": true,
-          "channel": null,
-          "host": null,
-          "kind": "rent",
-          "links": {
-            "android": "https://tv.apple.com/br/movie/bob-esponja-em-busca-da-calca-quadrada/umc.cmc.1hhuyv8kcrbhhw877t5lawd0w?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1854387800",
-            "androidtv": "intent://tv.apple.com/br/movie/bob-esponja-em-busca-da-calca-quadrada/umc.cmc.1hhuyv8kcrbhhw877t5lawd0w?playableId=tvs.sbd.9001%3A1854387800#Intent;launchFlags=0x00800000;scheme=https;end",
-            "tvos": "https://tv.apple.com/br/movie/bob-esponja-em-busca-da-calca-quadrada/umc.cmc.1hhuyv8kcrbhhw877t5lawd0w?playableId=tvs.sbd.9001%3A1854387800",
-            "web": "https://tv.apple.com/br/movie/bob-esponja-em-busca-da-calca-quadrada/umc.cmc.1hhuyv8kcrbhhw877t5lawd0w?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1854387800"
-          },
-          "price": "14,90 R$",
-          "provider": "Apple TV Store",
-          "quality": "_4K",
-          "state": "trusted",
-          "sub_pt": true,
-          "tech": "itunes",
-          "until": null
-        },
-        {
-          "audio": [
-            "ca",
-            "cs",
-            "da",
-            "de",
-            "en",
-            "es",
-            "fi",
-            "fr",
-            "hi",
-            "hu",
-            "it",
-            "ja",
-            "nl",
-            "nn",
-            "pl",
-            "pt",
-            "ro",
-            "sv",
-            "tr"
-          ],
-          "audio_pt": true,
-          "channel": null,
-          "host": null,
-          "kind": "buy",
-          "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.188fa980-7444-4c0a-b53b-9478c4dedbf8",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.188fa980-7444-4c0a-b53b-9478c4dedbf8&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.188fa980-7444-4c0a-b53b-9478c4dedbf8&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.188fa980-7444-4c0a-b53b-9478c4dedbf8"
-          },
-          "price": "37,90 R$",
-          "provider": "Amazon Video",
-          "quality": "_4K",
-          "state": "trusted",
-          "sub_pt": true,
-          "tech": "amazon",
-          "until": "2027-03-11"
-        },
-        {
-          "audio": [
-            "en",
-            "pt"
-          ],
-          "audio_pt": true,
-          "channel": null,
-          "host": null,
-          "kind": "buy",
-          "links": {
-            "android": "https://tv.apple.com/br/movie/bob-esponja-em-busca-da-calca-quadrada/umc.cmc.1hhuyv8kcrbhhw877t5lawd0w?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1854387800",
-            "androidtv": "intent://tv.apple.com/br/movie/bob-esponja-em-busca-da-calca-quadrada/umc.cmc.1hhuyv8kcrbhhw877t5lawd0w?playableId=tvs.sbd.9001%3A1854387800#Intent;launchFlags=0x00800000;scheme=https;end",
-            "tvos": "https://tv.apple.com/br/movie/bob-esponja-em-busca-da-calca-quadrada/umc.cmc.1hhuyv8kcrbhhw877t5lawd0w?playableId=tvs.sbd.9001%3A1854387800",
-            "web": "https://tv.apple.com/br/movie/bob-esponja-em-busca-da-calca-quadrada/umc.cmc.1hhuyv8kcrbhhw877t5lawd0w?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1854387800"
-          },
-          "price": "37,90 R$",
-          "provider": "Apple TV Store",
-          "quality": "_4K",
-          "state": "trusted",
-          "sub_pt": true,
-          "tech": "itunes",
-          "until": null
-        }
-      ],
-      "providers": [],
-      "urls": {}
-    },
-    "media_type": "movie",
-    "original_title": "The SpongeBob Movie: Search for SquarePants",
-    "poster": "/xJnOMMsFASxNiFnG7v3TNIQ3ife.jpg",
-    "recs": [
-      {
-        "date": "2025-12-19",
-        "outlet": "RogerEbert.com",
-        "rating": "4★",
-        "url": "https://www.rogerebert.com/reviews/the-spongebob-movie-search-for-squarepants-movie-review-2025"
-      }
-    ],
-    "title": "The SpongeBob Movie: Search for SquarePants",
-    "tmdb_id": 991494,
-    "year": 2025
-  },
   "tt23743442": {
     "age": {
       "classind": "14",
@@ -9794,7 +9611,7 @@
     "poster": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
     "recs": [
       {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/rose-sandra-huller-film-review-2026"
@@ -11241,31 +11058,6 @@
     },
     "year": 2024
   },
-  "tt28083456": {
-    "age": {
-      "classind": "14",
-      "source": "BR"
-    },
-    "genres": [
-      35,
-      18,
-      10749
-    ],
-    "media_type": "movie",
-    "original_title": "Is This Thing On?",
-    "poster": "/YD6QzcokTMe3EViM0hLbNCxf4y.jpg",
-    "recs": [
-      {
-        "date": "2025-12-19",
-        "outlet": "RogerEbert.com",
-        "rating": "3.5★",
-        "url": "https://www.rogerebert.com/reviews/is-this-thing-on-will-arnett-bradley-cooper-film-review-2025"
-      }
-    ],
-    "title": "Is This Thing On?",
-    "tmdb_id": 1140498,
-    "year": 2025
-  },
   "tt28184314": {
     "age": null,
     "genres": [
@@ -12707,7 +12499,7 @@
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "recs": [
       {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
@@ -14482,8 +14274,6 @@
         {
           "audio": [
             "en",
-            "es",
-            "fr",
             "pt"
           ],
           "audio_pt": true,
@@ -14491,10 +14281,10 @@
           "host": null,
           "kind": "included",
           "links": {
-            "android": "https://play.hbomax.com/video/watch/58be37a1-5e81-43b8-b2f1-a8c17b028d17",
-            "androidtv": "intent://play.hbomax.com/video/watch/58be37a1-5e81-43b8-b2f1-a8c17b028d17?utm_source=universal_search#Intent;launchFlags=0x00800000;scheme=https;end",
-            "tvos": "https://play.hbomax.com/video/watch/58be37a1-5e81-43b8-b2f1-a8c17b028d17?utm_source=universal_search",
-            "web": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43"
+            "android": "https://play.hbomax.com/video/watch/09551729-62c2-4633-bed4-6f77a3f36b79",
+            "androidtv": "intent://play.hbomax.com/video/watch/09551729-62c2-4633-bed4-6f77a3f36b79?utm_source=universal_search#Intent;launchFlags=0x00800000;scheme=https;end",
+            "tvos": "https://play.hbomax.com/video/watch/09551729-62c2-4633-bed4-6f77a3f36b79?utm_source=universal_search",
+            "web": "https://play.hbomax.com/show/d9f07cd5-2f75-4e14-bb3a-24b75f2bed22"
           },
           "price": null,
           "provider": "HBO Max",
@@ -14650,7 +14440,7 @@
         "HBO Max Amazon Channel"
       ],
       "urls": {
-        "HBO Max": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43",
+        "HBO Max": "https://play.hbomax.com/show/d9f07cd5-2f75-4e14-bb3a-24b75f2bed22",
         "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
       }
     },
@@ -15615,7 +15405,7 @@
     "poster": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
     "recs": [
       {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
@@ -16690,7 +16480,7 @@
     "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
     "recs": [
       {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
@@ -18588,7 +18378,7 @@
     "poster": "/hiIIvVlOuTpyLbKdeuGg5OmQoA0.jpg",
     "recs": [
       {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
@@ -19229,7 +19019,7 @@
           },
           "price": "29,90 R$",
           "provider": "Amazon Video",
-          "quality": "_4K",
+          "quality": "HD",
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
@@ -22094,7 +21884,7 @@
     "poster": "/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
     "recs": [
       {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
@@ -23174,7 +22964,7 @@
     "poster": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
     "recs": [
       {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
