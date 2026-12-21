@@ -20,6 +20,17 @@
       "lists": [],
       "title": "37 Seconds"
     },
+    "title:70 Up::2026": {
+      "awards": [],
+      "lists": [
+        {
+          "edition": 2026,
+          "list": "guardian-50",
+          "rank": 27
+        }
+      ],
+      "title": "70 Up"
+    },
     "title:All Shapes of Us::2026": {
       "awards": [
         {
@@ -525,6 +536,17 @@
       "lists": [],
       "title": "Living on a Razor's Edge"
     },
+    "title:Louis Theroux: Inside the Manosphere::2026": {
+      "awards": [],
+      "lists": [
+        {
+          "edition": 2026,
+          "list": "guardian-50",
+          "rank": 48
+        }
+      ],
+      "title": "Louis Theroux: Inside the Manosphere"
+    },
     "title:Louis Theroux: The Settlers::2025": {
       "awards": [],
       "lists": [
@@ -911,6 +933,17 @@
         }
       ],
       "title": "The Tale"
+    },
+    "title:The Zero Line: Inside Russia’s War::2026": {
+      "awards": [],
+      "lists": [
+        {
+          "edition": 2026,
+          "list": "guardian-50",
+          "rank": 42
+        }
+      ],
+      "title": "The Zero Line: Inside Russia’s War"
     },
     "title:This is England 86, 88 and 90::all": {
       "awards": [],
@@ -2358,6 +2391,11 @@
       {
         "list": "nyt-100",
         "rank": 23
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 24
       }
     ],
     "poster": "/nFZF0ljINGUEa0wAW5d22Iqxjii.jpg",
@@ -4588,6 +4626,25 @@
     "title": "Just For Today",
     "tmdb_id": 93959
   },
+  "tt10970762": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      18
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 38
+      }
+    ],
+    "poster": "/xVsFopLisBoiKdXXecaNTN4pJ9A.jpg",
+    "seasons": 2,
+    "status": "returning",
+    "title": "The Testaments",
+    "tmdb_id": 287527
+  },
   "tt10975574": {
     "awards": [],
     "first_air_year": 2022,
@@ -4681,6 +4738,11 @@
         "edition": 2021,
         "list": "guardian-50",
         "rank": 14
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 23
       }
     ],
     "poster": "/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
@@ -5546,6 +5608,27 @@
     "title": "Fleishman Is in Trouble",
     "tmdb_id": 156401
   },
+  "tt11540908": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      9648,
+      18,
+      10765
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 17
+      }
+    ],
+    "poster": "/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
+    "seasons": 1,
+    "status": "ended",
+    "title": "Carrie",
+    "tmdb_id": 288673
+  },
   "tt11542694": {
     "awards": [
       {
@@ -5985,6 +6068,16 @@
         "edition": 2025,
         "list": "nyt-poniewozik",
         "rank": 15
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 20
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 18
       }
     ],
     "poster": "/ca5XiEFgyGsI38QT3wEKa1QVGX.jpg",
@@ -7046,6 +7139,11 @@
         "edition": 2023,
         "list": "guardian-50",
         "rank": 23
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 10
       }
     ],
     "poster": "/mhi7oohUBIufTjF9u41uMXYHsw2.jpg",
@@ -8619,6 +8717,11 @@
         "edition": 2023,
         "list": "vulture",
         "rank": 10
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 41
       }
     ],
     "poster": "/25ih0Xq2zWbxhhKxwhvswKYQyEr.jpg",
@@ -8970,6 +9073,16 @@
         "edition": 2025,
         "list": "nyt-poniewozik",
         "rank": 23
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 16
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 7
       }
     ],
     "poster": "/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
@@ -9010,6 +9123,11 @@
         "edition": 2025,
         "list": "nyt-hale-intl",
         "rank": 13
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 9
       }
     ],
     "poster": "/3C3c40DH8M6qdECHLlxk8o5nrC0.jpg",
@@ -10368,6 +10486,11 @@
         "edition": 2024,
         "list": "sepinwall",
         "rank": 6
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 19
       }
     ],
     "poster": "/zEFKMNPBKq6JG7uuDkzTQ9WwErn.jpg",
@@ -11068,6 +11191,16 @@
         "edition": 2024,
         "list": "nyt-poniewozik",
         "rank": 13
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 32
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 13
       }
     ],
     "poster": "/cOKXV0FalCYixNmZYCfHXgyQ0VX.jpg",
@@ -11396,6 +11529,11 @@
         "edition": 2024,
         "list": "vulture",
         "rank": 5
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 11
       }
     ],
     "poster": "/zYPRXAImgarNSKrwd4kXobjXQNQ.jpg",
@@ -12213,6 +12351,26 @@
     "title": "Scavengers Reign",
     "tmdb_id": 204154
   },
+  "tt21066182": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      35,
+      18
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 30
+      }
+    ],
+    "poster": "/6yy9nQlFt2l6UVWzrfhszFCaZ5C.jpg",
+    "seasons": 1,
+    "status": "canceled",
+    "title": "Wonder Man",
+    "tmdb_id": 198178
+  },
   "tt21084712": {
     "awards": [],
     "first_air_year": 2024,
@@ -12231,6 +12389,35 @@
     "status": "ended",
     "title": "Lost Boys and Fairies",
     "tmdb_id": 255117
+  },
+  "tt21097264": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      18
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "sepinwall",
+        "rank": 9
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 29
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 8
+      }
+    ],
+    "poster": "/axdUor6gLMTrrB1UF4Qfy0TTSyX.jpg",
+    "seasons": 1,
+    "status": "ended",
+    "title": "East of Eden",
+    "tmdb_id": 258165
   },
   "tt21111596": {
     "awards": [
@@ -12626,6 +12813,11 @@
         "edition": 2024,
         "list": "guardian-50",
         "rank": 8
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 5
       }
     ],
     "poster": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
@@ -12690,6 +12882,11 @@
         "edition": 2023,
         "list": "nyt-poniewozik",
         "rank": 6
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 22
       }
     ],
     "poster": "/ipiqT5uHeJudWy9ICSvuCby7NeI.jpg",
@@ -13422,6 +13619,11 @@
         "edition": 2025,
         "list": "guardian-50",
         "rank": 41
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 26
       }
     ],
     "poster": "/6KeLm8fSqBgK0lRNXorwlmcf6j2.jpg",
@@ -14061,6 +14263,27 @@
     "title": "Sharp Objects",
     "tmdb_id": 70453
   },
+  "tt26545992": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      18,
+      9648,
+      10765
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 21
+      }
+    ],
+    "poster": "/gpC7h43xPMEV3goYMQShfJbTtLq.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "Lanterns",
+    "tmdb_id": 95350
+  },
   "tt26571301": {
     "awards": [],
     "doc": true,
@@ -14358,6 +14581,11 @@
         "edition": 2024,
         "list": "guardian-50",
         "rank": 10
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 24
       }
     ],
     "poster": "/cUpIceeJJoRqUHSCzh6jRSmlpkA.jpg",
@@ -14609,6 +14837,11 @@
         "edition": 2025,
         "list": "nyt-poniewozik",
         "rank": 19
+      },
+      {
+        "edition": 2026,
+        "list": "sepinwall",
+        "rank": 10
       }
     ],
     "poster": "/h1gTM6eEsXqlTh4RykSgM22gIG9.jpg",
@@ -14728,7 +14961,18 @@
       10765,
       10759
     ],
-    "lists": [],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 18
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 4
+      }
+    ],
     "poster": "/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
     "seasons": 1,
     "status": "returning",
@@ -14955,6 +15199,11 @@
         "edition": 2024,
         "list": "guardian-50",
         "rank": 45
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 49
       }
     ],
     "poster": "/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
@@ -15208,6 +15457,27 @@
     "status": "ended",
     "title": "To the Wonder",
     "tmdb_id": 253747
+  },
+  "tt27995113": {
+    "awards": [],
+    "first_air_year": 2024,
+    "genres": [
+      10759,
+      9648,
+      80
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 19
+      }
+    ],
+    "poster": "/uoXtkm2P4HPPL8T3IBJ02G3hCC4.jpg",
+    "seasons": 2,
+    "status": "returning",
+    "title": "Black Doves",
+    "tmdb_id": 225385
   },
   "tt27995114": {
     "awards": [],
@@ -15848,6 +16118,26 @@
     "title": "Dying for Sex",
     "tmdb_id": 241405
   },
+  "tt30321173": {
+    "awards": [],
+    "doc": true,
+    "first_air_year": 2026,
+    "genres": [
+      99
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 10
+      }
+    ],
+    "poster": "/4LlbePEa8XlbL7ema4zj1RXucne.jpg",
+    "seasons": 1,
+    "status": "ended",
+    "title": "Conbody vs Everybody",
+    "tmdb_id": 241601
+  },
   "tt3032476": {
     "awards": [
       {
@@ -16223,7 +16513,13 @@
       18,
       35
     ],
-    "lists": [],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 23
+      }
+    ],
     "poster": "/ea6hHjW8yWjROSYwynpWsYc4mYZ.jpg",
     "seasons": 1,
     "status": "returning",
@@ -16549,6 +16845,16 @@
         "edition": 2025,
         "list": "vulture",
         "rank": 3
+      },
+      {
+        "edition": 2026,
+        "list": "sepinwall",
+        "rank": 1
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 6
       }
     ],
     "poster": "/jgfHT7oLJtBDlRABiTTEp2AEret.jpg",
@@ -16942,6 +17248,21 @@
         "edition": 2025,
         "list": "vulture",
         "rank": 1
+      },
+      {
+        "edition": 2026,
+        "list": "sepinwall",
+        "rank": 7
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 7
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 2
       }
     ],
     "poster": "/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
@@ -17193,6 +17514,27 @@
     "title": "The Mothers of Penguins",
     "tmdb_id": 252747
   },
+  "tt32252887": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      18,
+      35,
+      10765
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 28
+      }
+    ],
+    "poster": "/gX9zWmUnrjCZEPpultvvFtSUb93.jpg",
+    "seasons": 1,
+    "status": "ended",
+    "title": "Bait",
+    "tmdb_id": 257519
+  },
   "tt3228420": {
     "awards": [
       {
@@ -17233,6 +17575,11 @@
         "edition": 2025,
         "list": "guardian-50",
         "rank": 22
+      },
+      {
+        "edition": 2026,
+        "list": "sepinwall",
+        "rank": 5
       }
     ],
     "poster": "/6fy35XZoMEBBjw8Nl1fgPpfVe5e.jpg",
@@ -17362,7 +17709,18 @@
     "genres": [
       18
     ],
-    "lists": [],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 50
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 14
+      }
+    ],
     "poster": "/fV1XBxZSl0nxiMIhDuorIbfW8kG.jpg",
     "seasons": 1,
     "status": "ended",
@@ -17495,6 +17853,30 @@
     "status": "ended",
     "title": "The Deal",
     "tmdb_id": 286648
+  },
+  "tt33049767": {
+    "awards": [],
+    "first_air_year": 2025,
+    "genres": [
+      35
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "sepinwall",
+        "rank": 3
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 16
+      }
+    ],
+    "poster": "/h8GrwttOjjQEoQJ72W9ugkyIVaB.jpg",
+    "seasons": 3,
+    "status": "returning",
+    "title": "Adults",
+    "tmdb_id": 260458
   },
   "tt33059458": {
     "awards": [],
@@ -17640,6 +18022,11 @@
         "edition": 2025,
         "list": "guardian-50",
         "rank": 3
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 15
       }
     ],
     "poster": "/uziPOqxQotCE9g0wBgDvHCOvRhP.jpg",
@@ -17647,6 +18034,66 @@
     "status": "returning",
     "title": "The Celebrity Traitors",
     "tmdb_id": 291431
+  },
+  "tt33265765": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      10759,
+      80,
+      18
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 33
+      }
+    ],
+    "poster": "/cJxlnz1vNKJd74ZivoCDTnXEaPf.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "Legends",
+    "tmdb_id": 262280
+  },
+  "tt33270224": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      18
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 9
+      }
+    ],
+    "poster": "/70AhJpOqU2oKyQF2paJA764CSje.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "Cupertino",
+    "tmdb_id": 303630
+  },
+  "tt33270420": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      18,
+      80
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 45
+      }
+    ],
+    "poster": "/5SFjDV42IMWpZDAcu3fT9LUpFHY.jpg",
+    "seasons": 1,
+    "status": "canceled",
+    "title": "PONIES",
+    "tmdb_id": 262793
   },
   "tt33305711": {
     "awards": [],
@@ -17659,6 +18106,11 @@
         "edition": 2025,
         "list": "guardian-50",
         "rank": 29
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 34
       }
     ],
     "poster": "/4QDYK4EpwuLb54TmRPZioKJwUtE.jpg",
@@ -17722,7 +18174,23 @@
       35,
       9648
     ],
-    "lists": [],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "sepinwall",
+        "rank": 2
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 2
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 1
+      }
+    ],
     "poster": "/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
     "seasons": 2,
     "status": "returning",
@@ -17936,6 +18404,26 @@
     "title": "BoJack Horseman",
     "tmdb_id": 61222
   },
+  "tt33995822": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      18,
+      80
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 43
+      }
+    ],
+    "poster": "/hAcICUwR1wuP4PzGaVWlMVhD50l.jpg",
+    "seasons": 1,
+    "status": "canceled",
+    "title": "The Cage",
+    "tmdb_id": 287230
+  },
   "tt3428912": {
     "awards": [
       {
@@ -18004,7 +18492,13 @@
       35,
       9648
     ],
-    "lists": [],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 35
+      }
+    ],
     "poster": "/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg",
     "seasons": 1,
     "status": "ended",
@@ -18266,6 +18760,11 @@
         "edition": 2025,
         "list": "guardian-50",
         "rank": 16
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 22
       }
     ],
     "poster": "/ehddE5xt4kqpSLk5c374h94zfVd.jpg",
@@ -18518,7 +19017,13 @@
     "genres": [
       18
     ],
-    "lists": [],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 40
+      }
+    ],
     "poster": "/3YCKbtAkYWCMDLHvkUjGhG7eWoS.jpg",
     "seasons": 1,
     "status": "returning",
@@ -18767,6 +19272,64 @@
     "title": "Babies",
     "tmdb_id": 278283
   },
+  "tt35926686": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      35
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 36
+      }
+    ],
+    "poster": "/vdvHHnAzYGt4OEhTmUdErjZIGBG.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "It Gets Worse",
+    "tmdb_id": 334470
+  },
+  "tt35946742": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      35
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 39
+      }
+    ],
+    "poster": "/oeD9rnfk7AohNiJTRoCx4SOKhXj.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "Maximum Pleasure Guaranteed",
+    "tmdb_id": 285404
+  },
+  "tt35949226": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      35,
+      18
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 6
+      }
+    ],
+    "poster": "/t0X9TVBkqJlTsdWZCTADsQqg4gC.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "Youth",
+    "tmdb_id": 285418
+  },
   "tt36056620": {
     "awards": [
       {
@@ -18820,7 +19383,18 @@
     "genres": [
       35
     ],
-    "lists": [],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "sepinwall",
+        "rank": 6
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 12
+      }
+    ],
     "poster": "/lrF8Ve4GoazCalfbrSY52tUIXSN.jpg",
     "seasons": 2,
     "status": "returning",
@@ -18886,6 +19460,36 @@
     "title": "Reformed",
     "tmdb_id": 286960
   },
+  "tt36303968": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      18,
+      80
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "sepinwall",
+        "rank": 8
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 1
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 3
+      }
+    ],
+    "poster": "/xnxxrEKtBaIcI1ewq50pLkOMU6u.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "Furious",
+    "tmdb_id": 287238
+  },
   "tt36325198": {
     "awards": [
       {
@@ -18950,6 +19554,25 @@
     "status": "returning",
     "title": "These Sacred Vows",
     "tmdb_id": 312436
+  },
+  "tt36505443": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      35
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 14
+      }
+    ],
+    "poster": "/48j16bIyIkeUIRFYfwZ6nWovQE2.jpg",
+    "seasons": 2,
+    "status": "returning",
+    "title": "Saturday Night Live UK",
+    "tmdb_id": 288670
   },
   "tt3655448": {
     "awards": [],
@@ -19127,7 +19750,13 @@
     "genres": [
       18
     ],
-    "lists": [],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 3
+      }
+    ],
     "poster": "/7e10bTKGK1TwHgxEl06lMCTerAI.jpg",
     "seasons": 1,
     "status": "returning",
@@ -19164,6 +19793,26 @@
     "title": "The Late Show with Stephen Colbert",
     "tmdb_id": 63770
   },
+  "tt37022512": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      18,
+      35
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 25
+      }
+    ],
+    "poster": "/esU4D2XSA7hNHC8G2bmMkvX5g5H.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "The Other Bennet Sister",
+    "tmdb_id": 273866
+  },
   "tt37050740": {
     "awards": [
       {
@@ -19185,6 +19834,26 @@
     "title": "Se tiene que morir mucha gente",
     "tmdb_id": 292557
   },
+  "tt37196425": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      80,
+      18
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 44
+      }
+    ],
+    "poster": "/lj7oMz6fvrGPRuJ2pv5S4Io60kZ.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "Pierre",
+    "tmdb_id": 334151
+  },
   "tt37303446": {
     "awards": [],
     "doc": true,
@@ -19204,6 +19873,64 @@
     "status": "ended",
     "title": "Shifty",
     "tmdb_id": 293708
+  },
+  "tt37352716": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      18,
+      10751
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 37
+      }
+    ],
+    "poster": "/fhpa8B6USatHybK04XBbPAB6Mlz.jpg",
+    "seasons": 1,
+    "status": "ended",
+    "title": "My Brilliant Career",
+    "tmdb_id": 309798
+  },
+  "tt37788031": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      35
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 8
+      }
+    ],
+    "poster": "/rgg7vCZ9HIdT4vYGxOvg84L7ngF.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "Ann Droid",
+    "tmdb_id": 292108
+  },
+  "tt37972251": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      18
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 12
+      }
+    ],
+    "poster": "/AtCR5LMuvwepTi1kipKq878Rbuq.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "WAR",
+    "tmdb_id": 298852
   },
   "tt38044662": {
     "awards": [
@@ -19275,7 +20002,18 @@
       18,
       9648
     ],
-    "lists": [],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 4
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 20
+      }
+    ],
     "poster": "/hbWv5sI8vHGSlw4nGhTc7DK5Kjg.jpg",
     "seasons": 1,
     "status": "returning",
@@ -19487,6 +20225,26 @@
     "title": "Variola Vera",
     "tmdb_id": 294840
   },
+  "tt39374202": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      18,
+      80
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 17
+      }
+    ],
+    "poster": "/fZmwNjzVgSKXX9nfjI1sZBgxXLy.jpg",
+    "seasons": 1,
+    "status": "ended",
+    "title": "Dirty Business",
+    "tmdb_id": 58969
+  },
   "tt3960394": {
     "awards": [],
     "first_air_year": 2022,
@@ -19499,6 +20257,16 @@
         "edition": 2024,
         "list": "rogerebert-25",
         "rank": 18
+      },
+      {
+        "edition": 2026,
+        "list": "sepinwall",
+        "rank": 4
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 11
       }
     ],
     "poster": "/mQ0fbfc5ELwb2zjFZM4uwAnN3ee.jpg",
@@ -19506,6 +20274,45 @@
     "status": "ended",
     "title": "Interview with the Vampire",
     "tmdb_id": 128098
+  },
+  "tt40002142": {
+    "awards": [],
+    "doc": true,
+    "first_air_year": 2026,
+    "genres": [
+      99
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 31
+      }
+    ],
+    "poster": "/3K7dHJvcGy8RJNh46xZJcLmwfSJ.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "Blue Planet III",
+    "tmdb_id": 208929
+  },
+  "tt40197357": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      35
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 46
+      }
+    ],
+    "poster": "/l1EzNg0WMaoAu7oPa2oMXLizc4W.jpg",
+    "seasons": 2,
+    "status": "returning",
+    "title": "Scrubs",
+    "tmdb_id": 295778
   },
   "tt40407840": {
     "awards": [
@@ -19550,6 +20357,28 @@
     "status": "ended",
     "title": "The Bureau",
     "tmdb_id": 62476
+  },
+  "tt40826306": {
+    "awards": [],
+    "doc": true,
+    "first_air_year": 2026,
+    "genres": [
+      35,
+      99,
+      10764
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 21
+      }
+    ],
+    "poster": "/73dpQI4dVkq5ajPOn0muqSPBKYD.jpg",
+    "seasons": 1,
+    "status": "ended",
+    "title": "This Is a Gardening Show",
+    "tmdb_id": 316920
   },
   "tt4082744": {
     "awards": [],
@@ -21012,6 +21841,25 @@
     "status": "ended",
     "title": "Wynonna Earp",
     "tmdb_id": 65988
+  },
+  "tt4934214": {
+    "awards": [],
+    "first_air_year": 2015,
+    "genres": [
+      35
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 25
+      }
+    ],
+    "poster": "/3dD3EdDy3Br06YU6j40ddVH7EVW.jpg",
+    "seasons": 23,
+    "status": "returning",
+    "title": "Taskmaster",
+    "tmdb_id": 63404
   },
   "tt4947608": {
     "awards": [],
@@ -25123,6 +25971,16 @@
         "edition": 2024,
         "list": "vulture",
         "rank": 4
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 13
+      },
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 5
       }
     ],
     "poster": "/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg",
@@ -25743,6 +26601,26 @@
     "title": "The Feed",
     "tmdb_id": 93833
   },
+  "tt8014982": {
+    "awards": [],
+    "first_air_year": 2026,
+    "genres": [
+      9648,
+      18
+    ],
+    "lists": [
+      {
+        "edition": 2026,
+        "list": "rogerebert-25",
+        "rank": 15
+      }
+    ],
+    "poster": "/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+    "seasons": 1,
+    "status": "returning",
+    "title": "The Body",
+    "tmdb_id": 291507
+  },
   "tt8036272": {
     "awards": [],
     "first_air_year": 2019,
@@ -25872,6 +26750,11 @@
         "edition": 2025,
         "list": "guardian-50",
         "rank": 24
+      },
+      {
+        "edition": 2026,
+        "list": "guardian-50",
+        "rank": 47
       }
     ],
     "poster": "/lUfnzQCgJvunEVHW5eqpNfyhDZd.jpg",

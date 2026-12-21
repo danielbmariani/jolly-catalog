@@ -923,6 +923,17 @@
       "Netflix"
     ]
   },
+  "tt10970762": {
+    "providers": [
+      "Disney Plus"
+    ],
+    "urls": {
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-9e859f3c-4ba0-48ed-8421-37b34ceffa04"
+    },
+    "verified": [
+      "Disney Plus"
+    ]
+  },
   "tt10975574": {
     "providers": []
   },
@@ -1163,6 +1174,17 @@
     },
     "verified": [
       "Disney Plus"
+    ]
+  },
+  "tt11540908": {
+    "providers": [
+      "Amazon Prime Video"
+    ],
+    "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.66ebe2ae-822e-489e-a61b-df0daa550051"
+    },
+    "verified": [
+      "Amazon Prime Video"
     ]
   },
   "tt11610268": {
@@ -2880,6 +2902,28 @@
       "HBO Max Amazon Channel"
     ]
   },
+  "tt21066182": {
+    "providers": [
+      "Disney Plus"
+    ],
+    "urls": {
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-25ee768f-06e3-491c-ad8f-876b4c87ac42"
+    },
+    "verified": [
+      "Disney Plus"
+    ]
+  },
+  "tt21097264": {
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/81611854"
+    },
+    "verified": [
+      "Netflix"
+    ]
+  },
   "tt21364468": {
     "providers": [
       "Netflix"
@@ -3331,6 +3375,20 @@
       "HBO Max Amazon Channel"
     ]
   },
+  "tt26545992": {
+    "providers": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+    ],
+    "urls": {
+      "HBO Max": "https://play.hbomax.com/video/watch/bb988e99-2948-4cfe-b9e0-3d41f95380bf",
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.38bce32c-8377-4467-b4bf-0545d2aa759c"
+    },
+    "verified": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+    ]
+  },
   "tt26571301": {
     "providers": [
       "HBO Max",
@@ -3529,6 +3587,17 @@
     ],
     "urls": {
       "Netflix": "https://www.netflix.com/title/81087883"
+    },
+    "verified": [
+      "Netflix"
+    ]
+  },
+  "tt27995113": {
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/81682935"
     },
     "verified": [
       "Netflix"
@@ -4012,6 +4081,17 @@
       "Netflix"
     ]
   },
+  "tt32252887": {
+    "providers": [
+      "Amazon Prime Video"
+    ],
+    "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d47be599-adbd-4e99-a5dd-de7a535f8a88"
+    },
+    "verified": [
+      "Amazon Prime Video"
+    ]
+  },
   "tt3228420": {
     "providers": [
       "Disney Plus"
@@ -4081,6 +4161,17 @@
       "Paramount+ Amazon Channel"
     ]
   },
+  "tt33049767": {
+    "providers": [
+      "Disney Plus"
+    ],
+    "urls": {
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-09794373-fbd3-44fb-9f3b-869a2e976094"
+    },
+    "verified": [
+      "Disney Plus"
+    ]
+  },
   "tt3314218": {
     "providers": []
   },
@@ -4090,6 +4181,17 @@
     ],
     "urls": {
       "Netflix": "https://www.netflix.com/title/81686879"
+    },
+    "verified": [
+      "Netflix"
+    ]
+  },
+  "tt33265765": {
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/81708404"
     },
     "verified": [
       "Netflix"
@@ -4347,6 +4449,51 @@
       "HBO Max Amazon Channel"
     ]
   },
+  "tt35926686": {
+    "providers": [
+      "Paramount Plus",
+      "Paramount Plus Apple TV channel",
+      "Paramount Plus Premium",
+      "Paramount+ Amazon Channel"
+    ],
+    "urls": {
+      "Paramount Plus": "https://www.paramountplus.com/shows/it-gets-worse/video/ALVE01M5XGPGSYE2NS50RQR4F230Q3/it-gets-worse-ethan?amp%3Butm_source=publisher",
+      "Paramount Plus Premium": "https://www.paramountplus.com/shows/it-gets-worse/video/ALVE01M5XGPGSYE2NS50RQR4F230Q3/it-gets-worse-ethan?amp%3Butm_source=publisher",
+      "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.73caa9d2-7582-4213-a805-8a5cb3651a31"
+    },
+    "verified": [
+      "Paramount Plus Apple TV channel",
+      "Paramount+ Amazon Channel"
+    ]
+  },
+  "tt35946742": {
+    "providers": [
+      "Apple TV",
+      "Apple TV Amazon Channel"
+    ],
+    "urls": {
+      "Apple TV": "https://tv.apple.com/br/episode/imas/umc.cmc.1jljmv6citlyvyoqy5fiuf81n?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AA0130701001&showId=umc.cmc.10k6tes7rmc2ti0ho1ozgwezc",
+      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a77a2eef-a536-47cd-ac00-52487e6ee67f"
+    },
+    "verified": [
+      "Apple TV",
+      "Apple TV Amazon Channel"
+    ]
+  },
+  "tt35949226": {
+    "providers": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+    ],
+    "urls": {
+      "HBO Max": "https://play.hbomax.com/video/watch/27744f87-79fa-42b0-b458-28396bdc1b24",
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dabe4a27-2828-49e3-80a1-ccb85b1548f2"
+    },
+    "verified": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+    ]
+  },
   "tt36217717": {
     "providers": [
       "HBO Max",
@@ -4359,6 +4506,17 @@
     "verified": [
       "HBO Max",
       "HBO Max Amazon Channel"
+    ]
+  },
+  "tt36303968": {
+    "providers": [
+      "Disney Plus"
+    ],
+    "urls": {
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-5d4924b7-1cde-47c3-8852-f30bdd7fe979"
+    },
+    "verified": [
+      "Disney Plus"
     ]
   },
   "tt36325198": {
@@ -4397,6 +4555,34 @@
   },
   "tt3697842": {
     "providers": []
+  },
+  "tt37022512": {
+    "providers": []
+  },
+  "tt37352716": {
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/81655060"
+    },
+    "verified": [
+      "Netflix"
+    ]
+  },
+  "tt37972251": {
+    "providers": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+    ],
+    "urls": {
+      "HBO Max": "https://play.hbomax.com/video/watch/4d269596-6871-4419-892a-ca2b801d447d",
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1694a780-5798-4c72-99b1-fa9c0c36ebd3"
+    },
+    "verified": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+    ]
   },
   "tt3846642": {
     "providers": []
@@ -4450,6 +4636,17 @@
       "Netflix"
     ]
   },
+  "tt40197357": {
+    "providers": [
+      "Disney Plus"
+    ],
+    "urls": {
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-6ac12491-8b68-4764-9cbf-91f6f1fec18a"
+    },
+    "verified": [
+      "Disney Plus"
+    ]
+  },
   "tt40407840": {
     "providers": [
       "HBO Max",
@@ -4466,6 +4663,17 @@
   },
   "tt4063800": {
     "providers": []
+  },
+  "tt40826306": {
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/81902230"
+    },
+    "verified": [
+      "Netflix"
+    ]
   },
   "tt4082744": {
     "providers": []
@@ -4775,6 +4983,9 @@
     "providers": []
   },
   "tt4878326": {
+    "providers": []
+  },
+  "tt4934214": {
     "providers": []
   },
   "tt4955642": {
@@ -5736,6 +5947,17 @@
   },
   "tt8005176": {
     "providers": []
+  },
+  "tt8014982": {
+    "providers": [
+      "Netflix"
+    ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/81983578"
+    },
+    "verified": [
+      "Netflix"
+    ]
   },
   "tt8036272": {
     "providers": [
