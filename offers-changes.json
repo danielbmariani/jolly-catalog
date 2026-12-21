@@ -1,274 +1,289 @@
 {
- "_generated": "2026-12-20",
- "_previous": "2026-12-19",
+ "_generated": "2026-12-21",
+ "_previous": "2026-12-20",
  "aho": {
+  "movies": {
+   "in": {
+    "581644": "Ladrões de Elite"
+   },
+   "out": {
+    "1007462": "Ladrões de Elite",
+    "1863387": "Canelo: A História de um Campeão"
+   }
+  },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "201596": "A Produtora"
+    "114659": "90 Dias Para Casar: Diário Dos Casais",
+    "344964": "Mundo Bita"
    },
    "out": {
-    "234110": "Megan Thee Stallion vs Tory Lanez: Onde Está a Verdade?"
+    "345099": "90 Dias Para Casar: Diário Dos Casais",
+    "345291": "Mundo Bita"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "1144977": "Zona de Silêncio",
-    "11940": "Simbad e o Olho do Tigre",
-    "1309570": "Amnésia",
-    "19274": "A Vingança do Dragão",
-    "292030": "Impacto",
-    "836213": "Mormaço",
-    "942802": "A Verdadeira Força"
-   },
-   "out": {
-    "1158203": "A Verdadeira Força",
+    "1035253": "No Palco da Vida",
+    "1061814": "Os Putos",
     "1162185": "Andy Warhol - Um Sonho Americano",
-    "4199": "O Homem da Máscara de Ferro",
-    "498086": "Mormaço",
-    "543749": "Zona de Silêncio",
-    "77": "Amnésia",
-    "951544": "Um Broto Legal"
-   }
-  },
-  "name": "Looke Amazon Channel",
-  "shows": {
-   "in": {
-    "123824": "Terra Brasil",
-    "124266": "Os Hermanos perdidos no Brasil",
-    "124397": "Tunadas"
+    "1178532": "O Menino e o Panda",
+    "1886749": "Eu, Mamãe e os Meninos",
+    "273271": "Lapso Temporal",
+    "303977": "Sopro",
+    "612437": "Tu me Manques",
+    "616827": "Amores Improváveis"
    },
    "out": {
-    "100558": "Os Hermanos perdidos no Brasil",
-    "108855": "Tunadas",
-    "119358": "Terra Brasil",
-    "232589": "Lenda Imperial"
-   }
-  }
- },
- "atl": {
-  "movies": {
-   "in": {
-    "1008903": "Deixados para Trás: O Início do Fim",
-    "1544567": "Noé"
-   },
-   "out": {
-    "86834": "Noé"
+    "11940": "Simbad e o Olho do Tigre",
+    "190880": "Eu, Mamãe e os Meninos",
+    "19274": "A Vingança do Dragão",
+    "236881": "Eletrodoméstica",
+    "370964": "Ele - Dragão",
+    "808969": "Zona de Risco",
+    "850099": "À Beira da Extinção",
+    "898368": "Sopro",
+    "9794": "Funcionário do Mês"
    }
   },
-  "name": "Telecine Amazon Channel"
+  "name": "Looke Amazon Channel"
  },
  "bac": {
   "movies": {
    "in": {
-    "1309570": "Amnésia",
-    "735933": "Nazistas Africanos do Kung Fu"
+    "923090": "Orgia Dourada"
    },
    "out": {
-    "1193724": "Nazistas Africanos do Kung Fu",
-    "77": "Amnésia"
+    "31511": "Orgia Dourada"
    }
   },
   "name": "Belas Artes à La Carte"
  },
  "cru": {
-  "name": "Crunchyroll",
-  "shows": {
+  "movies": {
    "in": {},
    "out": {
-    "87364": "Nyanpire - The Vampire Cat"
+    "658558": "Kyochuu Rettou: A Ilha dos Insetos Gigantes"
+   }
+  },
+  "name": "Crunchyroll",
+  "shows": {
+   "in": {
+    "207743": "Ranking of Kings",
+    "345681": "Gundam Build Divers"
+   },
+   "out": {
+    "112613": "Ranking of Kings",
+    "65946": "Tonkatsu DJ Agetarō",
+    "76821": "Gundam Build Divers"
    }
   }
  },
  "dnp": {
   "movies": {
    "in": {
-    "1711665": "Submersos",
-    "884569": "Vale Night",
-    "988354": "Sharks That Eat Everything"
+    "1150895": "Power Rangers: O Filme",
+    "24589": "Uma Missão Especial de Dug",
+    "592687": "Marvel Rising - Batalha das Bandas",
+    "592688": "Marvel Rising - Operação Shuri",
+    "592689": "Marvel Rising - Brincar com o Fogo",
+    "660866": "Garfinho pergunta: O que é o UM PET?"
    },
    "out": {
-    "114499": "Planície Imensa",
-    "1870711": "Avengers: Doomsday World Premiere",
-    "443791": "Submersos"
+    "1113018": "Disney Entre Laços - Ao Vivo!",
+    "377460": "This Magic Moment",
+    "419354": "Catholics vs. Convicts",
+    "54732": "Silly Little Game",
+    "884569": "Vale Night",
+    "9070": "Power Rangers: O Filme"
    }
   },
-  "name": "Disney Plus"
+  "name": "Disney Plus",
+  "shows": {
+   "in": {
+    "112193": "Marvel's Ultimate Comics",
+    "211752": "Tangled: Short Cuts",
+    "23974": "Beach Boys",
+    "36327": "A MULHER IDEAL",
+    "36409": "EMERGENCY ROOM 24 HOURS",
+    "6100": "Longas Férias",
+    "68786": "Hirugao: assuntos amorosos à tarde",
+    "6964": "Galileu",
+    "78685": "The Confidence Man JP"
+   },
+   "out": {
+    "306567": "Marvel: Retrospectiva"
+   }
+  }
  },
  "gop": {
   "movies": {
    "in": {
-    "1008903": "Deixados para Trás: O Início do Fim",
-    "1544567": "Noé",
-    "23398": "Alvin e os Esquilos 2",
-    "258509": "Alvin e os Esquilos: A Grande Aventura",
-    "55301": "Alvin e os Esquilos 3: Naufragados",
-    "6477": "Alvin e os Esquilos"
+    "828216": "O Grande Circo Místico"
    },
    "out": {
-    "1015963": "Calor Mortal",
-    "86834": "Noé"
+    "723482": "O Grande Circo Místico"
    }
   },
   "name": "Globoplay",
   "shows": {
    "in": {
-    "124397": "Tunadas",
-    "124542": "Angélica Ao Vivo"
+    "125285": "Conta Comigo",
+    "83828": "Escolinha do Professor Raimundo: Nova Geração",
+    "85714": "Deus Nos Acuda"
    },
    "out": {
-    "108855": "Tunadas"
+    "237479": "Conta Comigo"
    }
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "1140648": "Fique Acordado",
-    "1144977": "Zona de Silêncio",
-    "1309570": "Amnésia",
-    "1312297": "Sem Defesa",
-    "135561": "Mangue Negro",
-    "292030": "Impacto",
-    "35124": "Nazarín",
-    "508817": "Vampariah",
-    "836213": "Mormaço",
-    "942802": "A Verdadeira Força"
+    "1040738": "Ouvir Não é o Bastante",
+    "1162185": "Andy Warhol - Um Sonho Americano",
+    "135004": "O Túnel dos Ossos",
+    "1886749": "Eu, Mamãe e os Meninos",
+    "303977": "Sopro",
+    "430343": "O Jogo Místico",
+    "631939": "O Legionário"
    },
    "out": {
-    "1158203": "A Verdadeira Força",
-    "1162185": "Andy Warhol - Um Sonho Americano",
-    "27917": "Beco do Crime",
-    "41787": "Sem Defesa",
-    "430343": "O Jogo Místico",
-    "498086": "Mormaço",
-    "50618": "A Fortaleza",
-    "543749": "Zona de Silêncio",
-    "77": "Amnésia",
-    "883219": "Emidoinã"
+    "1026542": "Baby Blue - Assassino em Série",
+    "190880": "Eu, Mamãe e os Meninos",
+    "35124": "Nazarín",
+    "370464": "O Vigilante Mascarado",
+    "42236": "Casanova",
+    "614199": "Espiral",
+    "898368": "Sopro"
    }
   },
-  "name": "Looke",
-  "shows": {
+  "name": "Looke"
+ },
+ "mxx": {
+  "movies": {
    "in": {
-    "124266": "Os Hermanos perdidos no Brasil",
-    "124397": "Tunadas"
+    "581644": "Ladrões de Elite"
    },
    "out": {
-    "100558": "Os Hermanos perdidos no Brasil",
-    "108855": "Tunadas"
+    "1007462": "Ladrões de Elite"
+   }
+  },
+  "name": "HBO Max",
+  "shows": {
+   "in": {
+    "114659": "90 Dias Para Casar: Diário Dos Casais",
+    "344964": "Mundo Bita"
+   },
+   "out": {
+    "345099": "90 Dias Para Casar: Diário Dos Casais",
+    "345291": "Mundo Bita"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1544567": "Noé",
-    "1780021": "Outro Fiasco de Férias",
-    "18480": "Brüno",
-    "340402": "Natal... Ou Quase!",
-    "588001": "Apesar de Tudo",
-    "614696": "#Alive",
-    "705861": "Hustle: O Grande Salto"
+    "11128": "Brigada 49",
+    "1202235": "O Rei Sem Reino",
+    "1305218": "A Salvação",
+    "1827575": "Untold: A Virada dos Giants",
+    "474155": "Marc Maron: Too Real",
+    "581644": "Ladrões de Elite",
+    "626393": "Uma Noite de Loucos",
+    "748167": "Feios"
    },
    "out": {
-    "1199400": "Mike Birbiglia: The Old Man and the Pool",
-    "1202235": "O Rei Sem Reino",
-    "1321139": "Doente de Amor",
-    "1518812": "Apesar de Tudo",
-    "474155": "Marc Maron: Too Real",
-    "535": "Flashdance: Em Ritmo de Embalo",
-    "626393": "Uma Noite de Loucos",
-    "86834": "Noé"
+    "1007462": "Ladrões de Elite",
+    "1383426": "Brigada 49",
+    "1478484": "O Fantasma e a Arma",
+    "1547050": "Lali: La que le gana al tiempo",
+    "705861": "Hustle: O Grande Salto",
+    "82": "Miami Vice",
+    "850018": "Visitas Inesperadas",
+    "930600": "A Salvação"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "116041": "Amor, Casamento e Divórcio",
-    "1639": "Heróis",
-    "206706": "Sonhos que Voam!",
-    "213635": "Casos de Polícia: O Capítulo de Bihar",
-    "51001": "Nada é o que Parece Ser",
-    "89113": "A Fábrica de Kota"
+    "100429": "100 Humanos",
+    "208834": "Irmãos milagrosos",
+    "214994": "Bitch X Rich",
+    "231727": "O Rei-Lobo",
+    "253384": "Dançar Para o Diabo: O Culto 7M do TikTok",
+    "289208": "O Julgamento de Tóquio",
+    "74153": "LEGO Bionicle: Juntos Como Um Só",
+    "97009": "The Disastrous Life of Saiki K.: Reawakened"
    },
    "out": {
-    "131532": "Escola de Monstros",
-    "201331": "Prisioneiro da Madrugada",
-    "217011": "Heróis",
-    "231727": "O Rei-Lobo",
-    "235148": "Chasing Shadows",
-    "36408": "A Sala de Aula da Rainha"
+    "108268": "The Home Edit - A Arte de Organizar",
+    "206706": "Sonhos que Voam!",
+    "271128": "A Nova Força",
+    "47008": "Midnight Diner",
+    "69090": "O Julgamento de Tóquio",
+    "80793": "Crime Patrol",
+    "86546": "O radiante",
+    "89233": "Away"
    }
   }
- },
- "pmp": {
-  "movies": {
-   "in": {
-    "1030076": "Padre no hay más que uno 4",
-    "1544567": "Noé"
-   },
-   "out": {
-    "1465038": "O Último Combate Armado",
-    "86834": "Noé"
-   }
-  },
-  "name": "Paramount Plus"
  },
  "prv": {
   "movies": {
    "in": {
-    "111190": "Paixões Proibidas",
-    "1160923": "DarkGame: O Jogo da Morte",
-    "1544567": "Noé",
-    "277597": "As Mercenárias",
-    "292030": "Impacto",
-    "45612": "O Código Base",
-    "643550": "Noturno",
-    "678496": "Vida em Silêncio",
-    "925471": "Vidas em Jogo"
-   },
-   "out": {
-    "11959": "TV Pirada",
-    "1291040": "Natal Sem Papai Noel",
+    "10799": "O Império dos Lobos",
+    "1162185": "Andy Warhol - Um Sonho Americano",
+    "254384": "O Noviço Rebelde",
+    "430343": "O Jogo Místico",
     "4474": "Minha Super Ex-Namorada",
     "485296": "RedBad: A Invasão dos Francos",
-    "501979": "Bill & Ted Salvam o Universo",
-    "514207": "Attraction 2 - A Invasão",
-    "52850": "Toast: A História de uma Criança com Fome",
-    "86834": "Noé",
-    "893086": "O Bom Vizinho"
+    "489929": "Destino: Casamento",
+    "581644": "Ladrões de Elite",
+    "655504": "The Nights Before Christmas",
+    "842934": "Jogo Perfeito",
+    "939899": "Não Olhe em Seus Olhos"
+   },
+   "out": {
+    "1007462": "Ladrões de Elite",
+    "1160923": "DarkGame: O Jogo da Morte",
+    "1173912": "Natal no Chalé",
+    "13751": "Letra a Letra",
+    "22274": "Caos Calmo",
+    "277597": "As Mercenárias",
+    "294793": "Velhas Traições",
+    "45612": "O Código Base",
+    "462883": "Pica-Pau: O Filme",
+    "787310": "Sobreviver ao Jogo",
+    "925471": "Vidas em Jogo"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "123824": "Terra Brasil",
-    "124266": "Os Hermanos perdidos no Brasil",
-    "124397": "Tunadas",
-    "1639": "Heróis",
-    "2304": "Tomás e os amigos"
+    "125762": "Jùlio & Verne: Os Irmãos Gemiais",
+    "344964": "Mundo Bita"
    },
    "out": {
-    "100558": "Os Hermanos perdidos no Brasil",
-    "108855": "Tunadas",
-    "119358": "Terra Brasil",
-    "217011": "Heróis",
-    "242531": "Tomás e os amigos"
+    "275266": "Jùlio & Verne: Os Irmãos Gemiais",
+    "345291": "Mundo Bita"
    }
   }
  },
  "ptv": {
   "movies": {
    "in": {
-    "16020": "Risco de Morte",
-    "713828": "Encurralada"
+    "252674": "Segunda Chance",
+    "637701": "Casamento",
+    "835168": "Turma da Mônica: Especial de Férias"
    },
    "out": {
-    "489280": "Encurralada",
-    "838503": "Risco de Morte"
+    "1508871": "Segunda Chance",
+    "484815": "Casamento",
+    "561297": "Encontro Inesperado",
+    "603931": "Um Conto Sobre o Tempo",
+    "897386": "Turma da Mônica: Especial de Férias"
    }
   },
   "name": "Pluto TV"

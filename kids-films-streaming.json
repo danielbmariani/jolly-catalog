@@ -1086,6 +1086,9 @@
   "12610": {
     "providers": []
   },
+  "126319": {
+    "providers": []
+  },
   "127380": {
     "providers": [
       "Disney Plus"
@@ -3051,7 +3054,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ES419",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ESES",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     },
     "verified": [
@@ -3211,6 +3214,9 @@
     "verified": [
       "Disney Plus"
     ]
+  },
+  "40623": {
+    "providers": []
   },
   "408": {
     "providers": [
@@ -5085,7 +5091,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-e6ef640e-787e-4477-aba4-9e05925ebac2"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-154b2e5c-fbe7-49b7-b6be-fd0e6c75651f"
     },
     "verified": [
       "Disney Plus"

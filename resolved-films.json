@@ -1,8 +1,8 @@
 {
  "_meta": {
   "by_imdb": 3215,
-  "by_title": 4972,
-  "generated": "2026-12-20",
+  "by_title": 5019,
+  "generated": "2026-12-21",
   "miss_imdb": 48,
   "miss_title": 115
  },
@@ -41609,6 +41609,19 @@
    "vote": 6.5,
    "year": 2023
   },
+  "14th|2026": {
+   "backdrop": "/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+   "genres": [
+    99,
+    36
+   ],
+   "original_title": "14th",
+   "poster": "/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+   "title": "14th",
+   "tmdb_id": 1732479,
+   "vote": 0.0,
+   "year": 2026
+  },
   "1917|2019": {
    "backdrop": "/2lBOQK06tltt8SQaswgb8d657Mv.jpg",
    "genres": [
@@ -41762,6 +41775,20 @@
    "tmdb_id": 378695,
    "vote": 6.5,
    "year": 2016
+  },
+  "28 years later: the bone temple|2026": {
+   "backdrop": "/hHDNOlATHhre4eZ7aYz5cdyJLik.jpg",
+   "genres": [
+    27,
+    53,
+    878
+   ],
+   "original_title": "28 Years Later: The Bone Temple",
+   "poster": "/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
+   "title": "28 Years Later: The Bone Temple",
+   "tmdb_id": 1272837,
+   "vote": 7.089,
+   "year": 2026
   },
   "28 years later|2025": {
    "backdrop": "/6WqqEjiycNvDLjbEClM1zCwIbDD.jpg",
@@ -42971,6 +42998,19 @@
    "vote": 8.752,
    "year": 2025
   },
+  "a poet|2026": {
+   "backdrop": "/kJQ56bguSWbXAzN7EK1RUekfY0S.jpg",
+   "genres": [
+    35,
+    18
+   ],
+   "original_title": "Un poeta",
+   "poster": "/o0MRVa3XMUUIxiSCZYaJ1jGXdk.jpg",
+   "title": "A Poet",
+   "tmdb_id": 1465563,
+   "vote": 8.768,
+   "year": 2025
+  },
   "a prayer before dawn|2017": {
    "backdrop": "/euCBYT2HASDMuaxu23yXDuzy3ju.jpg",
    "genres": [
@@ -43009,6 +43049,20 @@
    "title": "A Private Life",
    "tmdb_id": 1290432,
    "vote": 5.496,
+   "year": 2025
+  },
+  "a private life|2026": {
+   "backdrop": "/3fZ5HvkrjaS34sZERshWm9koXdF.jpg",
+   "genres": [
+    9648,
+    80,
+    18
+   ],
+   "original_title": "Vie privée",
+   "poster": "/grozteYTaspY4xaJRt3nw4zMtTs.jpg",
+   "title": "A Private Life",
+   "tmdb_id": 1290432,
+   "vote": 5.526,
    "year": 2025
   },
   "a professora de francês|2026": {
@@ -44605,12 +44659,12 @@
    "year": 2016
   },
   "all of a sudden|2026": {
-   "backdrop": "/40CATdVXthW3rHFM8JkoCz7uh88.jpg",
+   "backdrop": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
    "genres": [
     18
    ],
    "original_title": "急に具合が悪くなる",
-   "poster": "/kFD1vl6FPt8heIIgFiAyIbZqrYh.jpg",
+   "poster": "/fgxhBo4elwt89J5k9wzhHSXGQmY.jpg",
    "title": "All of a Sudden",
    "tmdb_id": 1476614,
    "vote": 8.0,
@@ -46529,6 +46583,19 @@
    "vote": 6.6,
    "year": 2025
   },
+  "artificial|2026": {
+   "backdrop": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+   "genres": [
+    18,
+    35
+   ],
+   "original_title": "Artificial",
+   "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+   "title": "Artificial",
+   "tmdb_id": 1492198,
+   "vote": 5.5,
+   "year": 2026
+  },
   "as happy as possible|2019": {
    "backdrop": "/dJ3k8sDsdW1Gq7LR0Uhg1Q2yhh0.jpg",
    "genres": [
@@ -48147,6 +48214,19 @@
    "vote": 5.8,
    "year": 2020
   },
+  "behemoth!|2026": {
+   "backdrop": "/gI3s8kkXsG0VHkpWjtZBKOz6sOk.jpg",
+   "genres": [
+    10402,
+    18
+   ],
+   "original_title": "Behemoth!",
+   "poster": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+   "title": "Behemoth!",
+   "tmdb_id": 1452168,
+   "vote": 0.0,
+   "year": 2026
+  },
   "behind the candelabra|2013": {
    "backdrop": "/47hvNE7yCYoc2NObbjl7bS9jnIA.jpg",
    "genres": [
@@ -49395,6 +49475,18 @@
    "year": 2025
   },
   "blue heron|2025": {
+   "backdrop": "/t62n8FPCo4kJZYnsxkcLojgThJF.jpg",
+   "genres": [
+    18
+   ],
+   "original_title": "Blue Heron",
+   "poster": "/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg",
+   "title": "Blue Heron",
+   "tmdb_id": 1184941,
+   "vote": 6.5,
+   "year": 2026
+  },
+  "blue heron|2026": {
    "backdrop": "/t62n8FPCo4kJZYnsxkcLojgThJF.jpg",
    "genres": [
     18
@@ -51921,6 +52013,20 @@
    "vote": 0.0,
    "year": 2026
   },
+  "chronovisor|2026": {
+   "backdrop": "/fpv7UeON9GgkOIjCHQV2LdY3J99.jpg",
+   "genres": [
+    9648,
+    878,
+    53
+   ],
+   "original_title": "Chronovisor",
+   "poster": "/AngfVgLk5EngnbuFpISjvFJkYBz.jpg",
+   "title": "Chronovisor",
+   "tmdb_id": 1599181,
+   "vote": 8.0,
+   "year": 2026
+  },
   "chuck|2016": {
    "backdrop": "/z8Hk7JSqXc2c86vAg17f73XSed1.jpg",
    "genres": [
@@ -52429,6 +52535,19 @@
    ],
    "original_title": "Club Kid",
    "poster": "/3CdM37GtEDMAp7fGlRn9MCpFjn1.jpg",
+   "title": "Club Kid",
+   "tmdb_id": 1585239,
+   "vote": 0.0,
+   "year": 2026
+  },
+  "club kid|2026": {
+   "backdrop": "/AjrgF2JZb8WAeIFTvUjJK6VA2CG.jpg",
+   "genres": [
+    35,
+    18
+   ],
+   "original_title": "Club Kid",
+   "poster": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
    "title": "Club Kid",
    "tmdb_id": 1585239,
    "vote": 0.0,
@@ -53257,6 +53376,21 @@
    "tmdb_id": 661348,
    "vote": 6.4,
    "year": 2022
+  },
+  "coyote vs. acme|2026": {
+   "backdrop": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+   "genres": [
+    35,
+    12,
+    10751,
+    16
+   ],
+   "original_title": "Coyote vs. Acme",
+   "poster": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+   "title": "Coyote vs. Acme",
+   "tmdb_id": 1204680,
+   "vote": 8.087,
+   "year": 2026
   },
   "crater|2017": {
    "backdrop": "/MwiLiVHyuSDZGnf6ycgNQ2MaOc.jpg",
@@ -54953,6 +55087,19 @@
    "tmdb_id": 472641,
    "vote": 6.0,
    "year": 2017
+  },
+  "disclosure day|2026": {
+   "backdrop": "/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
+   "genres": [
+    878,
+    53
+   ],
+   "original_title": "Disclosure Day",
+   "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+   "title": "Disclosure Day",
+   "tmdb_id": 1275779,
+   "vote": 7.433,
+   "year": 2026
   },
   "disco [ fr ]|2019": {
    "backdrop": "/fksS47qGBbIW382FGf7rGgshpEy.jpg",
@@ -57634,7 +57781,7 @@
    "poster": "/lbZ7ltgw8xiKfCEXme8GO5HcV9z.jpg",
    "title": "Everytime",
    "tmdb_id": 1655419,
-   "vote": 7.5,
+   "vote": 7.364,
    "year": 2026
   },
   "evil does not exist|2023": {
@@ -58263,7 +58410,7 @@
    "poster": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
    "title": "Fatherland",
    "tmdb_id": 1437696,
-   "vote": 7.4,
+   "vote": 7.3,
    "year": 2026
   },
   "father|2020": {
@@ -64203,6 +64350,19 @@
    "vote": 7.1,
    "year": 2025
   },
+  "i play rocky|2026": {
+   "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+   "genres": [
+    18,
+    36
+   ],
+   "original_title": "I Play Rocky",
+   "poster": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+   "title": "I Play Rocky",
+   "tmdb_id": 1286656,
+   "vote": 8.714,
+   "year": 2026
+  },
   "i rarely wake up dreaming|2026": {
    "backdrop": "/cK52W4bm7dh9vvX55CxBtJJ86a7.jpg",
    "genres": [
@@ -65457,6 +65617,19 @@
    "vote": 6.542,
    "year": 2014
   },
+  "ink|2026": {
+   "backdrop": "/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+   "genres": [
+    36,
+    18
+   ],
+   "original_title": "INK",
+   "poster": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+   "title": "INK",
+   "tmdb_id": 1532610,
+   "vote": 6.1,
+   "year": 2026
+  },
   "inner blooming springs|2025": {
    "backdrop": "/9njmAbBQEPiUuqfnGYSNfcPkSzw.jpg",
    "genres": [
@@ -65878,6 +66051,19 @@
    "tmdb_id": 667936,
    "vote": 8.0,
    "year": 2022
+  },
+  "is god is|2026": {
+   "backdrop": "/6AS9zVu3rUs7dj4N2ZNnKjI8YZ1.jpg",
+   "genres": [
+    18,
+    53
+   ],
+   "original_title": "Is God Is",
+   "poster": "/rCYQGHdoz7qwYsb6wXETJfUfDLX.jpg",
+   "title": "Is God Is",
+   "tmdb_id": 1380316,
+   "vote": 5.902,
+   "year": 2026
   },
   "is there anybody out there?|2023": {
    "backdrop": "/q4TTu9KqpsW7kn7goqN4Czcddgy.jpg",
@@ -68151,6 +68337,18 @@
    "tmdb_id": 423778,
    "vote": 7.3,
    "year": 2019
+  },
+  "la gradiva|2026": {
+   "backdrop": "/aFO0i3bl4d6o0odPix8xgiVsIYT.jpg",
+   "genres": [
+    18
+   ],
+   "original_title": "La Gradiva",
+   "poster": "/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
+   "title": "La Gradiva",
+   "tmdb_id": 1154730,
+   "vote": 6.5,
+   "year": 2026
   },
   "la grazia (opening film)|2025": {
    "backdrop": "/baIjN7xPyw2In1CuHACTgzcsF20.jpg",
@@ -70928,6 +71126,18 @@
    "vote": 8.0,
    "year": 2026
   },
+  "mad bills to pay|2026": {
+   "backdrop": "/yrbuUQooId6cMr9jpr5e39hQ2KS.jpg",
+   "genres": [
+    18
+   ],
+   "original_title": "Mad Bills to Pay (or Destiny, dile que no soy malo)",
+   "poster": "/vgCPDVjN7OTT30uCkQafFXSXNcm.jpg",
+   "title": "Mad Bills to Pay (or Destiny, dile que no soy malo)",
+   "tmdb_id": 1400756,
+   "vote": 8.0,
+   "year": 2026
+  },
   "mad fate|2023": {
    "backdrop": "/wBH2UUKQWAYUZ4QbDPf5ITdenjS.jpg",
    "genres": [
@@ -70982,6 +71192,19 @@
    "tmdb_id": 446171,
    "vote": 4.329,
    "year": 2018
+  },
+  "maddie's secret|2026": {
+   "backdrop": "/39RIvioR4KJWMnzjjZGUWOoQxzv.jpg",
+   "genres": [
+    35,
+    18
+   ],
+   "original_title": "Maddie's Secret",
+   "poster": "/vADal7sH7E9xFr4w2k4V3EPSzF6.jpg",
+   "title": "Maddie's Secret",
+   "tmdb_id": 1517868,
+   "vote": 5.02,
+   "year": 2026
   },
   "madeleine collins|2021": {
    "backdrop": "/djvmjphhq512QG4jCCePkyRUbM0.jpg",
@@ -71058,6 +71281,20 @@
    "title": "Magalhães",
    "tmdb_id": 975335,
    "vote": 6.288,
+   "year": 2025
+  },
+  "magellan|2026": {
+   "backdrop": "/8nv5MUtEBMX4DDkrFkDhkppRxuD.jpg",
+   "genres": [
+    36,
+    12,
+    18
+   ],
+   "original_title": "Magalhães",
+   "poster": "/iS6da0E4m3RyXRxNmQPzEGvofte.jpg",
+   "title": "Magalhães",
+   "tmdb_id": 975335,
+   "vote": 6.3,
    "year": 2025
   },
   "maggie's plan|2016": {
@@ -72896,7 +73133,7 @@
    "poster": "/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
    "title": "Minotaur",
    "tmdb_id": 848700,
-   "vote": 7.929,
+   "vote": 7.8,
    "year": 2026
   },
   "miracle|2021": {
@@ -72939,6 +73176,19 @@
    "title": "Miroirs No. 3",
    "tmdb_id": 1178602,
    "vote": 6.6,
+   "year": 2025
+  },
+  "miroirs no. 3|2026": {
+   "backdrop": "/sBmk1aaiepcBfC3l5NpEsdEoawP.jpg",
+   "genres": [
+    18,
+    9648
+   ],
+   "original_title": "Miroirs No. 3",
+   "poster": "/eGIcN5rKzULEQAOQuNImOe2hK64.jpg",
+   "title": "Miroirs No. 3",
+   "tmdb_id": 1178602,
+   "vote": 6.684,
    "year": 2025
   },
   "misericordia|2024": {
@@ -74311,6 +74561,18 @@
    "vote": 7.2,
    "year": 2025
   },
+  "my father's shadow|2026": {
+   "backdrop": "/AbxSu97NHWg3zXAPwoFnFzIo2VA.jpg",
+   "genres": [
+    18
+   ],
+   "original_title": "My Father's Shadow",
+   "poster": "/pwxgAsfKviP8pt6LHbU97N0UV9l.jpg",
+   "title": "My Father's Shadow",
+   "tmdb_id": 1432605,
+   "vote": 7.17,
+   "year": 2025
+  },
   "my father's shoes|2026": {
    "backdrop": null,
    "genres": [
@@ -74673,6 +74935,18 @@
    "vote": 7.167,
    "year": 2025
   },
+  "my undesirable friends: part ii — exile|2026": {
+   "backdrop": "/5ZYB2wWVfQmSvpxY43bnPYNB0Lj.jpg",
+   "genres": [
+    99
+   ],
+   "original_title": "My Undesirable Friends: Part II - Exile",
+   "poster": "/zt2bViOzNGvq4C8al6ub7x87433.jpg",
+   "title": "My Undesirable Friends: Part II - Exile",
+   "tmdb_id": 1594307,
+   "vote": 8.0,
+   "year": 2026
+  },
   "my wife cries|2026": {
    "backdrop": "/5fxEasPMUhcSYtwlpsZ8WTciKpA.jpg",
    "genres": [
@@ -74947,6 +75221,19 @@
    "tmdb_id": 926676,
    "vote": 7.3,
    "year": 2022
+  },
+  "naza|2026": {
+   "backdrop": "/7EzH0dlEN9OZWWBXBWwT5PbMNUz.jpg",
+   "genres": [
+    99,
+    10752
+   ],
+   "original_title": "NAZA",
+   "poster": "/b4Gyj8VRoJAeU13jfKPuOTMr5GL.jpg",
+   "title": "NAZA",
+   "tmdb_id": 1755291,
+   "vote": 8.106,
+   "year": 2026
   },
   "nazidanie|2017": {
    "backdrop": null,
@@ -77078,6 +77365,18 @@
    "vote": 0.0,
    "year": 2026
   },
+  "once upon a time in harlem|2026": {
+   "backdrop": "/wk9dLaji3CXpl5FxIYBXR5ojcY6.jpg",
+   "genres": [
+    99
+   ],
+   "original_title": "Once Upon a Time in Harlem",
+   "poster": "/9eukk5gby8NZCwraiC7mloZmasP.jpg",
+   "title": "Once Upon a Time in Harlem",
+   "tmdb_id": 1596300,
+   "vote": 0.0,
+   "year": 2026
+  },
   "once upon a time in hollywood|2019": {
    "backdrop": "/kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg",
    "genres": [
@@ -77698,6 +77997,18 @@
    "tmdb_id": 854547,
    "vote": 5.7,
    "year": 2023
+  },
+  "our land|2026": {
+   "backdrop": "/5HhhmRHu0WlTt5fq08W6dBrCuBT.jpg",
+   "genres": [
+    99
+   ],
+   "original_title": "Our Land",
+   "poster": "/cZRLNNdUahZgs2NccHxfr3ZasrH.jpg",
+   "title": "Our Land",
+   "tmdb_id": 1480446,
+   "vote": 0.0,
+   "year": 2026
   },
   "our men|2021": {
    "backdrop": "/sIF7qP7YF5oRc0J6PvNxsauqCT7.jpg",
@@ -79456,6 +79767,18 @@
    "vote": 7.0,
    "year": 2016
   },
+  "pompei: below the clouds|2026": {
+   "backdrop": "/iW32nm4xEn8Ku9NUBQM1zZNjECi.jpg",
+   "genres": [
+    99
+   ],
+   "original_title": "Sotto le nuvole",
+   "poster": "/xbmmOezxwLIOdjq7adujO6RyjTs.jpg",
+   "title": "Pompei: Below the Clouds",
+   "tmdb_id": 1457188,
+   "vote": 6.1,
+   "year": 2025
+  },
   "ponyboi|2024": {
    "backdrop": "/3cV8mjimj2mN3wZ3PmGyPJHLOF8.jpg",
    "genres": [
@@ -79606,7 +79929,7 @@
    "poster": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
    "title": "Possible Love",
    "tmdb_id": 1483525,
-   "vote": 8.1,
+   "vote": 7.875,
    "year": 2026
   },
   "post tenebras lux|2013": {
@@ -79810,6 +80133,19 @@
    "vote": 6.6,
    "year": 2025
   },
+  "primetime|2026": {
+   "backdrop": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+   "genres": [
+    18,
+    53
+   ],
+   "original_title": "Primetime",
+   "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+   "title": "Primetime",
+   "tmdb_id": 1375441,
+   "vote": 6.9,
+   "year": 2026
+  },
   "princess (opening film)|2022": {
    "backdrop": "/k6S5yaiqndCTrNGBsjB9b8daoIb.jpg",
    "genres": [
@@ -79948,6 +80284,19 @@
    "tmdb_id": 493675,
    "vote": 6.895,
    "year": 2018
+  },
+  "project hail mary|2026": {
+   "backdrop": "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+   "genres": [
+    878,
+    12
+   ],
+   "original_title": "Project Hail Mary",
+   "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+   "title": "Project Hail Mary",
+   "tmdb_id": 687163,
+   "vote": 8.633,
+   "year": 2026
   },
   "project silence|2023": {
    "backdrop": "/cIBp7rip1kZLSD7BQrEE4UXs6aq.jpg",
@@ -81112,6 +81461,18 @@
    "title": "Remake",
    "tmdb_id": 1329909,
    "vote": 8.0,
+   "year": 2026
+  },
+  "remake|2026": {
+   "backdrop": "/7Q2NBPXyK0hKnE7o58sPhQ0eTQ5.jpg",
+   "genres": [
+    99
+   ],
+   "original_title": "Remake",
+   "poster": "/zcN0Sv43IKkp5jrr0kNgqSkkpOk.jpg",
+   "title": "Remake",
+   "tmdb_id": 1329909,
+   "vote": 7.0,
    "year": 2026
   },
   "remember?|2018": {
@@ -83075,6 +83436,16 @@
    "vote": 7.0,
    "year": 2025
   },
+  "seeds|2026": {
+   "backdrop": "/l9smMrcTxp7CXPY5BxazaQqRy1t.jpg",
+   "genres": [],
+   "original_title": "Seeds",
+   "poster": "/enm6mkdU7aGqR62lYKQ7d2yChd9.jpg",
+   "title": "Seeds",
+   "tmdb_id": 1614475,
+   "vote": 0.0,
+   "year": 2026
+  },
   "seeing allred|2018": {
    "backdrop": "/nHMDV9T4zlGm1jBbjNCYA3rwgs5.jpg",
    "genres": [
@@ -84361,6 +84732,19 @@
    "year": 2026
   },
   "sirāt|2025": {
+   "backdrop": "/kOUV5WbisWMg56d8eB45ZHEVxYq.jpg",
+   "genres": [
+    18,
+    53
+   ],
+   "original_title": "Sirāt",
+   "poster": "/bzBtsLi17rK4G6kDvOXfUZfAhca.jpg",
+   "title": "Sirāt",
+   "tmdb_id": 1151272,
+   "vote": 6.8,
+   "year": 2025
+  },
+  "sirāt|2026": {
    "backdrop": "/kOUV5WbisWMg56d8eB45ZHEVxYq.jpg",
    "genres": [
     18,
@@ -87432,6 +87816,20 @@
    "vote": 6.171,
    "year": 2026
   },
+  "teenage sex and death at camp miasma|2026": {
+   "backdrop": "/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
+   "genres": [
+    35,
+    27,
+    10749
+   ],
+   "original_title": "Teenage Sex and Death at Camp Miasma",
+   "poster": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
+   "title": "Teenage Sex and Death at Camp Miasma",
+   "tmdb_id": 1240889,
+   "vote": 6.1,
+   "year": 2026
+  },
   "tehran taboo (cdo)|2017": {
    "backdrop": "/sVIlaD2hj4PTwgigGMyptzWZrfO.jpg",
    "genres": [
@@ -87557,6 +87955,19 @@
    "tmdb_id": 1214504,
    "vote": 5.8,
    "year": 2024
+  },
+  "tender loving care|2026": {
+   "backdrop": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
+   "genres": [
+    18,
+    35
+   ],
+   "original_title": "Tender Loving Care",
+   "poster": "/fgiGqeaBXfCM29xAUhmURCTyN2X.jpg",
+   "title": "Tender Loving Care",
+   "tmdb_id": 1370191,
+   "vote": 0.0,
+   "year": 2026
   },
   "tenet|2020": {
    "backdrop": "/mQOUyqDybTqxl73hO5LujCZsM1o.jpg",
@@ -89151,6 +89562,20 @@
    "vote": 6.9,
    "year": 2026
   },
+  "the christophers|2026": {
+   "backdrop": "/saEkWul1fGNixEug2w6RtOmTws2.jpg",
+   "genres": [
+    35,
+    18,
+    80
+   ],
+   "original_title": "The Christophers",
+   "poster": "/s6oUrGMNl8hVh7fn0O8oF2rHwrM.jpg",
+   "title": "The Christophers",
+   "tmdb_id": 1400357,
+   "vote": 6.824,
+   "year": 2026
+  },
   "the chronology of water (cdo)|2025": {
    "backdrop": "/vTiI8auKiV8KnewOqySCZkXB19t.jpg",
    "genres": [
@@ -89608,6 +90033,20 @@
    "tmdb_id": 402897,
    "vote": 7.019,
    "year": 2017
+  },
+  "the debut|2026": {
+   "backdrop": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+   "genres": [
+    10402,
+    35,
+    18
+   ],
+   "original_title": "The Debut",
+   "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+   "title": "The Debut",
+   "tmdb_id": 1391239,
+   "vote": 6.9,
+   "year": 2026
   },
   "the deep blue sea|2012": {
    "backdrop": "/iAyzpvldbIxLdDIjRMOJoBORola.jpg",
@@ -91760,7 +92199,7 @@
    "poster": "/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
    "title": "The History of Concrete",
    "tmdb_id": 1596296,
-   "vote": 6.944,
+   "vote": 6.9,
    "year": 2026
   },
   "the history of sound|2025": {
@@ -92391,7 +92830,7 @@
    "poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
    "title": "The Invite",
    "tmdb_id": 950028,
-   "vote": 7.207,
+   "vote": 7.203,
    "year": 2026
   },
   "the irishman|2019": {
@@ -93127,6 +93566,19 @@
    "vote": 7.069,
    "year": 2018
   },
+  "the liberation|2026": {
+   "backdrop": "/9hrTg5I0cH4kCtlEfdtsb9krxtS.jpg",
+   "genres": [
+    18,
+    53
+   ],
+   "original_title": "The Liberation",
+   "poster": "/dZC9oWiakzwuh2Sce3Fdh9jz0mf.jpg",
+   "title": "The Liberation",
+   "tmdb_id": 1287365,
+   "vote": 6.0,
+   "year": 2026
+  },
   "the librarians|2025": {
    "backdrop": "/6AK5MOWFItnOKTfrH3w1Y91Jbya.jpg",
    "genres": [
@@ -93436,6 +93888,18 @@
    "tmdb_id": 1258509,
    "vote": 6.2,
    "year": 2025
+  },
+  "the love that remains|2026": {
+   "backdrop": "/9Wbg8LyrHM8tltwcHaY6KBAvatW.jpg",
+   "genres": [
+    18
+   ],
+   "original_title": "The Love That Remains",
+   "poster": "/omg0rlcYF8UFT2oAO6FVcZxEPtK.jpg",
+   "title": "The Love That Remains",
+   "tmdb_id": 1758434,
+   "vote": 0.0,
+   "year": 2026
   },
   "the lovers|2017": {
    "backdrop": "/3PezXrFmOQhGkDcsmRj9nlwKgFn.jpg",
@@ -94506,6 +94970,20 @@
    "vote": 7.5,
    "year": 2021
   },
+  "the odyssey|2026": {
+   "backdrop": "/bulFtfy3oBQtCnAMSi7g6DSSds3.jpg",
+   "genres": [
+    12,
+    28,
+    14
+   ],
+   "original_title": "The Odyssey",
+   "poster": "/krVa7rKCQb4OBfsr2LTJv4rTz5q.jpg",
+   "title": "The Odyssey",
+   "tmdb_id": 1368337,
+   "vote": 8.015,
+   "year": 2026
+  },
   "the old guard|2020": {
    "backdrop": "/m0ObOaJBerZ3Unc74l471ar8Iiy.jpg",
    "genres": [
@@ -94551,10 +95029,10 @@
     99
    ],
    "original_title": "The Oldest Person in the World",
-   "poster": "/tlxL2d2iR2REv2t60tk5P7c2tt6.jpg",
+   "poster": "/iVMz3xDZEXXDCKEQbVeXZ7Qbzuf.jpg",
    "title": "The Oldest Person in the World",
    "tmdb_id": 1596302,
-   "vote": 0.0,
+   "vote": 9.0,
    "year": 2026
   },
   "the omission|2018": {
@@ -95660,6 +96138,20 @@
    "vote": 6.309,
    "year": 2017
   },
+  "the rivals of amziah king|2026": {
+   "backdrop": "/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
+   "genres": [
+    80,
+    18,
+    53
+   ],
+   "original_title": "The Rivals of Amziah King",
+   "poster": "/3iVDCDS1VwHIm95PjWEPwsfdhaf.jpg",
+   "title": "The Rivals of Amziah King",
+   "tmdb_id": 1124142,
+   "vote": 6.71,
+   "year": 2026
+  },
   "the river train|2026": {
    "backdrop": "/tsa9h5ucYfvDTmK9MCtvyXqSdWq.jpg",
    "genres": [
@@ -96246,6 +96738,20 @@
    "tmdb_id": 565389,
    "vote": 6.2,
    "year": 2019
+  },
+  "the sheep detectives|2026": {
+   "backdrop": "/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
+   "genres": [
+    35,
+    9648,
+    10751
+   ],
+   "original_title": "The Sheep Detectives",
+   "poster": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+   "title": "The Sheep Detectives",
+   "tmdb_id": 1301421,
+   "vote": 7.838,
+   "year": 2026
   },
   "the shepherdess and the seven songs|2020": {
    "backdrop": "/yj2UO1S9zjNAAcdLh5UBgEIw9Iw.jpg",
@@ -98388,6 +98894,18 @@
    "vote": 6.445,
    "year": 2026
   },
+  "the wizard of the kremlin|2026": {
+   "backdrop": "/bDBVzSp24aesVWJBBmWxDcoOSRw.jpg",
+   "genres": [
+    18
+   ],
+   "original_title": "Le Mage du Kremlin",
+   "poster": "/85EYON4oXVYTPdMuW5q5ELQLU88.jpg",
+   "title": "The Wizard of the Kremlin",
+   "tmdb_id": 1291659,
+   "vote": 6.433,
+   "year": 2026
+  },
   "the wolf house|2018": {
    "backdrop": "/u4CVC9VVpbfxxFqf8fcaPVegUmZ.jpg",
    "genres": [
@@ -100128,6 +100646,19 @@
    "vote": 4.8,
    "year": 2017
   },
+  "tony|2026": {
+   "backdrop": "/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
+   "genres": [
+    18,
+    35
+   ],
+   "original_title": "Tony",
+   "poster": "/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+   "title": "Tony",
+   "tmdb_id": 1329016,
+   "vote": 7.454,
+   "year": 2026
+  },
   "too many beasts (cdo)|2026": {
    "backdrop": "/7PZCUc6xYm4kHlqnKzwgtHRjm8K.jpg",
    "genres": [
@@ -100776,6 +101307,21 @@
    "year": 2023
   },
   "two prosecutors|2025": {
+   "backdrop": "/3bFyBL1gFghrWH3FG0wNwZc1BGp.jpg",
+   "genres": [
+    18,
+    9648,
+    53,
+    36
+   ],
+   "original_title": "Deux procureurs",
+   "poster": "/wV8A0YX9bVJ7CGnUAqDJtyYv6C2.jpg",
+   "title": "Two Prosecutors",
+   "tmdb_id": 1257406,
+   "vote": 6.8,
+   "year": 2025
+  },
+  "two prosecutors|2026": {
    "backdrop": "/3bFyBL1gFghrWH3FG0wNwZc1BGp.jpg",
    "genres": [
     18,
@@ -103393,6 +103939,20 @@
    "vote": 5.9,
    "year": 2026
   },
+  "wild horse nine|2026": {
+   "backdrop": "/b17UWf3LqHgKolQkXckne32qv0.jpg",
+   "genres": [
+    35,
+    80,
+    53
+   ],
+   "original_title": "Wild Horse Nine",
+   "poster": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+   "title": "Wild Horse Nine",
+   "tmdb_id": 891621,
+   "vote": 9.0,
+   "year": 2026
+  },
   "wild indian|2021": {
    "backdrop": "/nVsafGz36BIbtkUWX6pZcZmebrW.jpg",
    "genres": [
@@ -103510,6 +104070,20 @@
    "tmdb_id": 417812,
    "vote": 6.626,
    "year": 2018
+  },
+  "wildwood|2026": {
+   "backdrop": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+   "genres": [
+    16,
+    12,
+    14
+   ],
+   "original_title": "Wildwood",
+   "poster": "/wBIi4TyK0hy5IZr1mGGyR9ex96B.jpg",
+   "title": "Wildwood",
+   "tmdb_id": 791523,
+   "vote": 8.8,
+   "year": 2026
   },
   "wild|2014": {
    "backdrop": "/wlP3Sjw5WVvjsi2CGFp84QwrZZC.jpg",
@@ -104246,6 +104820,19 @@
    "vote": 5.0,
    "year": 2026
   },
+  "yes|2026": {
+   "backdrop": "/rOl9x0SK2x9CSl6bV9R7Zny8O2A.jpg",
+   "genres": [
+    18,
+    35
+   ],
+   "original_title": "כן",
+   "poster": "/5YCX8gMtto9j45sF8f4hHeEWlLS.jpg",
+   "title": "Yes",
+   "tmdb_id": 1149614,
+   "vote": 6.3,
+   "year": 2025
+  },
   "yo (love is a rebellious bird)|2026": {
    "backdrop": "/uimWQlMmUEz7sjZLnJySDocvUSC.jpg",
    "genres": [
@@ -104322,6 +104909,18 @@
    "tmdb_id": 654902,
    "vote": 5.5,
    "year": 2020
+  },
+  "you can see everything|2026": {
+   "backdrop": "/nhIL3O4W9h5V5JbNQm7yjoDk3So.jpg",
+   "genres": [
+    99
+   ],
+   "original_title": "You Can See Everything",
+   "poster": "/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+   "title": "You Can See Everything",
+   "tmdb_id": 1765072,
+   "vote": 9.184,
+   "year": 2026
   },
   "you don't belong here|2026": {
    "backdrop": "/zlTNrh3JMKFTOumP6bdIVHD2Fk3.jpg",
@@ -104537,6 +105136,21 @@
    "tmdb_id": 1098378,
    "vote": 6.53,
    "year": 2024
+  },
+  "your mother your mother your mother|2026": {
+   "backdrop": "/jiFLiatBtBALlAzV5R72gzspBad.jpg",
+   "genres": [
+    28,
+    80,
+    18,
+    53
+   ],
+   "original_title": "Your Mother Your Mother Your Mother",
+   "poster": "/4KaPZSKnInnArErTTgy9Oy14leR.jpg",
+   "title": "Your Mother Your Mother Your Mother",
+   "tmdb_id": 1437396,
+   "vote": 7.6,
+   "year": 2026
   },
   "your name|2017": {
    "backdrop": "/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg",

@@ -3029,6 +3029,7 @@
         "year": 2022
       }
     ],
+    "offers": [],
     "poster": "/3MEwgOMnsTfuOHcPoX8hAOKrKYn.jpg",
     "providers": [],
     "status": "returning",
@@ -3045,9 +3046,82 @@
         "year": 2021
       }
     ],
+    "offers": [
+      {
+        "audio": [],
+        "audio_pt": null,
+        "channel": null,
+        "host": null,
+        "kind": "included",
+        "links": {
+          "android": "https://globoplay.globo.com/v/10379639",
+          "androidtv": "intent://globoplay.globo.com/v/10379639#Intent;launchFlags=0x00800000;scheme=https;component=com.globo.globotv/.title.TitleActivity;end",
+          "tvos": "https://globoplay.globo.com/v/10379639?utm_origin=tv_apps",
+          "web": "https://globoplay.globo.com/v/10379639"
+        },
+        "price": null,
+        "provider": "Globoplay",
+        "quality": "SD",
+        "state": "verified",
+        "sub_pt": null,
+        "tech": "globoplay",
+        "until": null
+      },
+      {
+        "audio": [
+          "pt"
+        ],
+        "audio_pt": true,
+        "channel": "Box Brazil Play",
+        "host": "Prime Video",
+        "kind": "channel",
+        "links": {
+          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.018c8ac7-1d79-43d4-a2ae-fbced3543d5e",
+          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.018c8ac7-1d79-43d4-a2ae-fbced3543d5e&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.018c8ac7-1d79-43d4-a2ae-fbced3543d5e&territory=BR",
+          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.018c8ac7-1d79-43d4-a2ae-fbced3543d5e"
+        },
+        "price": null,
+        "provider": "Box Brazil Play Amazon Channel",
+        "quality": "HD",
+        "state": "verified",
+        "sub_pt": null,
+        "tech": "amazonboxbrazil",
+        "until": null
+      },
+      {
+        "audio": [
+          "pt"
+        ],
+        "audio_pt": true,
+        "channel": "Gloob",
+        "host": "Prime Video",
+        "kind": "channel",
+        "links": {
+          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.5e5513b7-6a94-47a8-9a73-685d41896d73",
+          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.5e5513b7-6a94-47a8-9a73-685d41896d73&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.5e5513b7-6a94-47a8-9a73-685d41896d73&territory=BR",
+          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5e5513b7-6a94-47a8-9a73-685d41896d73"
+        },
+        "price": null,
+        "provider": "Gloob Amazon Channel",
+        "quality": "HD",
+        "state": "verified",
+        "sub_pt": null,
+        "tech": "amazonglobokids",
+        "until": null
+      }
+    ],
     "poster": "/nSiUod5Sizy6VFAFLoK6uUbaPvy.jpg",
     "providers": [
-      "Box Brazil Play Amazon Channel"
+      "Box Brazil Play Amazon Channel",
+      "Globoplay",
+      "Gloob Amazon Channel"
+    ],
+    "providers_verified": [
+      "Box Brazil Play Amazon Channel",
+      "Globoplay",
+      "Gloob Amazon Channel"
     ],
     "status": "returning",
     "title": "Conta Comigo",
@@ -8711,10 +8785,10 @@
         "host": null,
         "kind": "included",
         "links": {
-          "android": "https://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7",
-          "androidtv": "intent://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7#Intent;launchFlags=0x00800000;scheme=https;end",
-          "tvos": "https://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7",
-          "web": "https://www.disneyplus.com/browse/entity-626e02ea-e139-4f45-995a-6856848d0f2f"
+          "android": "https://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0",
+          "androidtv": "intent://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0#Intent;launchFlags=0x00800000;scheme=https;end",
+          "tvos": "https://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0",
+          "web": "https://www.disneyplus.com/browse/entity-25405af5-cf5d-41fe-b5de-20c2f080571b"
         },
         "price": null,
         "provider": "Disney Plus",

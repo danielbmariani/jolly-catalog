@@ -1,4 +1,162 @@
 {
+  "2026": {
+    "New York Times": [
+      {
+        "critic": "Alissa Wilkinson",
+        "movies": [
+          "Remake",
+          "All of a Sudden",
+          "You Can See Everything",
+          "My Undesirable Friends: Part II — Exile",
+          "Tender Loving Care",
+          "Fatherland",
+          "Once Upon a Time in Harlem",
+          "The Odyssey",
+          "The History of Concrete",
+          "Blue Heron",
+          "Artificial",
+          "The Christophers",
+          "Clarissa",
+          "Coyote vs. Acme",
+          "The Debut",
+          "Disclosure Day",
+          "Everybody to Kenmure Street",
+          "Fjord",
+          "Josephine",
+          "The Love That Remains",
+          "Minotaur",
+          "NAZA",
+          "The Oldest Person in the World",
+          "One in a Million",
+          "The Only Living Pickpocket in New York",
+          "Paper Tiger",
+          "Possible Love",
+          "The Sheep Detectives",
+          "Teenage Sex and Death at Camp Miasma"
+        ]
+      },
+      {
+        "critic": "Manohla Dargis",
+        "movies": [
+          "Once Upon a Time in Harlem",
+          "All of a Sudden",
+          "Fatherland",
+          "La Gradiva",
+          "Pompei: Below the Clouds",
+          "Magellan",
+          "Miroirs No. 3",
+          "My Undesirable Friends: Part II — Exile",
+          "NAZA",
+          "You Can See Everything",
+          "Artificial",
+          "Behemoth!",
+          "Chronovisor",
+          "Clarissa",
+          "Coyote vs. Acme",
+          "The Debut",
+          "Disclosure Day",
+          "14th",
+          "Mad Bills to Pay",
+          "Maddie's Secret",
+          "My Father's Shadow",
+          "The Odyssey",
+          "A Poet",
+          "Paper Tiger",
+          "Possible Love",
+          "A Private Life",
+          "Rose",
+          "Seeds",
+          "Sirāt",
+          "Tender Loving Care",
+          "Two Prosecutors",
+          "Wildwood",
+          "The Wizard of the Kremlin",
+          "Yes"
+        ]
+      }
+    ],
+    "Wall Street Journal": [
+      {
+        "critic": "Kyle Smith",
+        "movies": [
+          "Tony",
+          "Wild Horse Nine",
+          "I Play Rocky",
+          "Project Hail Mary",
+          "The Odyssey",
+          "The Invite",
+          "Fjord",
+          "The Only Living Pickpocket in New York",
+          "The Liberation",
+          "You Can See Everything"
+        ]
+      }
+    ],
+    "IndieWire": [
+      {
+        "critic": "Indiewire The 25",
+        "movies": [
+          "Everytime",
+          "You Can See Everything",
+          "Possible Love",
+          "Paper Tiger",
+          "Minotaur",
+          "NAZA",
+          "All of a Sudden",
+          "The Invite",
+          "Mouse",
+          "Josephine",
+          "Tender Loving Care",
+          "Club Kid",
+          "Teenage Sex and Death at Camp Miasma",
+          "The Odyssey",
+          "Yes",
+          "Your Mother Your Mother Your Mother",
+          "La Gradiva",
+          "Rose",
+          "The Debut",
+          "28 Years Later: The Bone Temple",
+          "Blue Heron",
+          "My Undesirable Friends: Part II — Exile",
+          "The History of Concrete",
+          "Is God Is",
+          "Primetime"
+        ]
+      }
+    ],
+    "Vulture": [
+      {
+        "critic": "Bilge Ebiri",
+        "movies": [
+          "Once Upon a Time in Harlem",
+          "Paper Tiger",
+          "The Odyssey",
+          "Possible Love",
+          "NAZA",
+          "Ink",
+          "La Gradiva",
+          "All of a Sudden",
+          "Fjord",
+          "Rose"
+        ]
+      },
+      {
+        "critic": "Alison Willmore",
+        "movies": [
+          "You Can See Everything",
+          "Everytime",
+          "Possible Love",
+          "Blue Heron",
+          "Teenage Sex and Death at Camp Miasma",
+          "Chronovisor",
+          "28 Years Later: The Bone Temple",
+          "Tender Loving Care",
+          "Our Land",
+          "The Rivals of Amziah King"
+        ]
+      }
+    ]
+  },
   "2025": {
     "New York Times": [
       {
