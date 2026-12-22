@@ -51,15 +51,21 @@
   },
   "tt0121955": {
     "providers": [
+      "HBO Max",
+      "HBO Max Amazon Channel",
       "Paramount Plus",
       "Paramount Plus Apple TV channel",
       "Paramount Plus Premium"
     ],
     "urls": {
+      "HBO Max": "https://play.hbomax.com/video/watch/f4f4f29e-c5e8-4e03-a0bf-741f7cca48a8",
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5a01d862-ea5f-4bf5-824e-39746c3f54b8",
       "Paramount Plus": "https://www.paramountplus.com/shows/south-park/video/Qj3i7Ne_et1UXVtU66Vy_e6II6aofrEg/south-park-cartman-gets-an-anal-probe?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/shows/south-park/video/Qj3i7Ne_et1UXVtU66Vy_e6II6aofrEg/south-park-cartman-gets-an-anal-probe?amp%3Butm_source=publisher"
     },
     "verified": [
+      "HBO Max",
+      "HBO Max Amazon Channel",
       "Paramount Plus Apple TV channel"
     ]
   },
@@ -3765,7 +3771,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G0DUMG7EX",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UNXQ3W",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
@@ -6538,9 +6544,6 @@
     ]
   },
   "tt9573980": {
-    "providers": []
-  },
-  "tt9612102": {
     "providers": []
   },
   "tt9698520": {

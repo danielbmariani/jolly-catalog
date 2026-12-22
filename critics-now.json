@@ -1,12 +1,60 @@
 {
   "_raw": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
       "title": "Dune: Part Three",
       "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
+    },
+    {
+      "date": "2026-12-22",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "The Debut (2026)",
+      "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
+    },
+    {
+      "date": "2026-12-22",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "George Michael: The Faith Tour",
+      "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
+    },
+    {
+      "date": "2026-12-22",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "L&#8217;Innocente (1976)",
+      "url": "https://www.rogerebert.com/reviews/linnocente-luchino-visconti-film-review-1976"
+    },
+    {
+      "date": "2026-12-22",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "To Hold a Mountain",
+      "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
+    },
+    {
+      "date": "2026-12-22",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "Clarissa",
+      "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
+    },
+    {
+      "date": "2026-12-22",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "La Gradiva",
+      "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
     },
     {
       "date": "2026-12-21",
@@ -18,51 +66,11 @@
     },
     {
       "date": "2026-12-21",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "The Debut (2026)",
-      "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
+      "media_type": "tv",
+      "outlet": "The Guardian",
       "rating": "4★",
-      "title": "George Michael: The Faith Tour",
-      "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "L&#8217;Innocente (1976)",
-      "url": "https://www.rogerebert.com/reviews/linnocente-luchino-visconti-film-review-1976"
-    },
-    {
-      "date": "2026-12-21",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "To Hold a Mountain",
-      "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "Clarissa",
-      "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
-    },
-    {
-      "date": "2026-12-21",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "La Gradiva",
-      "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
+      "title": "Cracking Job Gromit: Aardman at 50",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary"
     },
     {
       "date": "2026-12-20",
@@ -12507,7 +12515,7 @@
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "recs": [
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
@@ -15415,7 +15423,7 @@
     "poster": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
     "recs": [
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
@@ -16490,7 +16498,7 @@
     "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
     "recs": [
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
@@ -18388,7 +18396,7 @@
     "poster": "/hiIIvVlOuTpyLbKdeuGg5OmQoA0.jpg",
     "recs": [
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
@@ -20857,9 +20865,38 @@
     "title": "The Killings at Parrish Station",
     "tmdb_id": 301284,
     "watch": {
-      "offers": [],
-      "providers": [],
-      "urls": {}
+      "offers": [
+        {
+          "audio": [
+            "en",
+            "es-419",
+            "pt-BR"
+          ],
+          "audio_pt": true,
+          "channel": null,
+          "host": null,
+          "kind": "included",
+          "links": {
+            "android": "https://www.disneyplus.com/play/f71755e2-1aa5-4b90-b715-0b758e2c907e",
+            "androidtv": "intent://www.disneyplus.com/play/f71755e2-1aa5-4b90-b715-0b758e2c907e#Intent;launchFlags=0x00800000;scheme=https;end",
+            "tvos": "https://www.disneyplus.com/play/f71755e2-1aa5-4b90-b715-0b758e2c907e",
+            "web": "https://www.disneyplus.com/browse/entity-369c24e0-5e82-4329-a2db-9ee3a1ebfdab"
+          },
+          "price": null,
+          "provider": "Disney Plus",
+          "quality": "_4K",
+          "state": "verified",
+          "sub_pt": true,
+          "tech": "disneyplus",
+          "until": null
+        }
+      ],
+      "providers": [
+        "Disney Plus"
+      ],
+      "urls": {
+        "Disney Plus": "https://www.disneyplus.com/browse/entity-369c24e0-5e82-4329-a2db-9ee3a1ebfdab"
+      }
     },
     "year": 2026
   },
@@ -21894,7 +21931,7 @@
     "poster": "/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
     "recs": [
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
@@ -22974,7 +23011,7 @@
     "poster": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
     "recs": [
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/george-michael-the-faith-tour-concert-documentary-film-review-2026"
