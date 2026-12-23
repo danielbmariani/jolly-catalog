@@ -1,181 +1,289 @@
 {
- "_generated": "2026-12-22",
- "_previous": "2026-12-21",
+ "_generated": "2026-12-23",
+ "_previous": "2026-12-22",
  "aho": {
   "movies": {
    "in": {
-    "1190012": "South Park: Entrando no Panderverso",
-    "1219926": "South Park (Não Recomendado para Menores)",
-    "1290938": "South Park - The End of Obesity",
-    "76360": "6 Days To Air: The Making of South Park",
-    "874299": "South Park - Post COVID",
-    "874300": "South Park: Pós-Covid: O Retorno da Covid",
-    "974691": "South Park: A Guerra dos Streaming",
-    "993729": "South Park the Streaming Wars Part 2"
+    "299": "Os Onze de Oceano",
+    "828900": "Aqua Teen Forever - Plantasm",
+    "9489": "Você Tem Uma Mensagem"
    },
-   "out": {}
+   "out": {
+    "1281640": "Aqua Teen Forever - Plantasm"
+   }
   },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "2190": "South Park",
-    "345099": "90 Dias Para Casar: Diário Dos Casais"
+    "138517": "Os Beachbuds",
+    "261174": "90 Dias Para Casar:  Seguindo Michael e Juliana",
+    "345291": "Mundo Bita"
    },
    "out": {
-    "114659": "90 Dias Para Casar: Diário Dos Casais"
+    "261445": "90 Dias Para Casar:  Seguindo Michael e Juliana",
+    "344964": "Mundo Bita"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "808969": "Zona de Risco",
-    "9794": "Funcionário do Mês"
+    "248934": "Duas Irmãs, Uma Paixão",
+    "370964": "Ele - Dragão",
+    "589048": "Os Olhos de Arthur"
    },
    "out": {
-    "292030": "Impacto",
-    "378671": "Hacker"
+    "131473": "O Gaúcho",
+    "1412598": "Baleia Assassina",
+    "733508": "A Viagem de Nossas Vidas"
    }
   },
   "name": "Looke Amazon Channel"
  },
  "amu": {
   "movies": {
-   "in": {
-    "47852": "Um Dia, um Gato"
-   },
-   "out": {}
+   "in": {},
+   "out": {
+    "271989": "Em Nome de Cristo",
+    "440086": "Occidental"
+   }
   },
   "name": "MUBI Amazon Channel"
  },
+ "atl": {
+  "movies": {
+   "in": {
+    "86834": "Noé"
+   },
+   "out": {
+    "1544567": "Noé"
+   }
+  },
+  "name": "Telecine Amazon Channel"
+ },
+ "bac": {
+  "movies": {
+   "in": {
+    "11028": "Nas Teias da Mafia",
+    "215743": "Moebius",
+    "3526": "Frances, a Filha da Fúria"
+   },
+   "out": {}
+  },
+  "name": "Belas Artes à La Carte"
+ },
+ "cru": {
+  "name": "Crunchyroll",
+  "shows": {
+   "in": {
+    "126323": "The Prince of Tennis II",
+    "127164": "Kaguya-sama: Love Is War"
+   },
+   "out": {
+    "67249": "The Prince of Tennis II",
+    "83121": "Kaguya-sama: Love Is War"
+   }
+  }
+ },
  "dnp": {
+  "movies": {
+   "in": {
+    "1523898": "Se Eu Fosse Você 3"
+   },
+   "out": {
+    "942400": "Felinos da Tailândia"
+   }
+  },
   "name": "Disney Plus",
   "shows": {
    "in": {
-    "301284": "The Killings at Parrish Station"
+    "314498": "Homem-Aranha (Curtas)"
    },
-   "out": {}
+   "out": {
+    "318652": "The Beauty: O podcast oficial"
+   }
   }
  },
  "gop": {
+  "movies": {
+   "in": {
+    "1884473": "Histórias do Porchat",
+    "1886628": "As Histórias das Histórias do Porchat",
+    "86834": "Noé"
+   },
+   "out": {
+    "1544567": "Noé"
+   }
+  },
   "name": "Globoplay",
   "shows": {
-   "in": {},
+   "in": {
+    "259634": "Pecado Rasgado",
+    "42688": "Agora é Que São Elas"
+   },
    "out": {
-    "100819": "Escolinha do Professor Raimundo"
+    "99137": "Agora é Que São Elas"
    }
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "1029132": "A Visita",
-    "1035253": "No Palco da Vida",
-    "1061814": "Os Putos",
-    "248934": "Duas Irmãs, Uma Paixão",
-    "273271": "Lapso Temporal",
-    "517093": "Heróis de Guerra",
-    "616827": "Amores Improváveis",
-    "61704": "Em Nome do Prazer",
-    "940": "Desaparecida!"
+    "589048": "Os Olhos de Arthur",
+    "608755": "Os Quatro Pais"
    },
    "out": {
-    "1040738": "Ouvir Não é o Bastante",
-    "1140648": "Fique Acordado",
-    "135004": "O Túnel dos Ossos",
-    "135561": "Mangue Negro",
-    "292030": "Impacto",
-    "456483": "Violet no Mundo da Fantasia",
-    "631939": "O Legionário",
-    "759688": "Elyse - A Coragem Vem do Coração",
-    "828481": "Bem-Vindo ao Crime"
+    "1090271": "Uma Enorme Distância",
+    "508817": "Vampariah",
+    "723949": "Julieta de Bicicleta"
    }
   },
   "name": "Looke"
  },
+ "mbi": {
+  "movies": {
+   "in": {
+    "270028": "A Escolha",
+    "47852": "Um Dia, um Gato"
+   },
+   "out": {
+    "271989": "Em Nome de Cristo",
+    "440086": "Occidental"
+   }
+  },
+  "name": "MUBI"
+ },
  "mxx": {
   "movies": {
    "in": {
-    "1190012": "South Park: Entrando no Panderverso",
-    "1219926": "South Park (Não Recomendado para Menores)",
-    "1290938": "South Park - The End of Obesity",
-    "76360": "6 Days To Air: The Making of South Park",
-    "874299": "South Park - Post COVID",
-    "874300": "South Park: Pós-Covid: O Retorno da Covid",
-    "974691": "South Park: A Guerra dos Streaming",
-    "993729": "South Park the Streaming Wars Part 2"
+    "299": "Os Onze de Oceano",
+    "828900": "Aqua Teen Forever - Plantasm",
+    "9489": "Você Tem Uma Mensagem"
    },
-   "out": {}
+   "out": {
+    "1281640": "Aqua Teen Forever - Plantasm"
+   }
   },
   "name": "HBO Max",
   "shows": {
    "in": {
-    "2190": "South Park",
-    "345099": "90 Dias Para Casar: Diário Dos Casais"
+    "261174": "90 Dias Para Casar:  Seguindo Michael e Juliana",
+    "345291": "Mundo Bita"
    },
    "out": {
-    "114659": "90 Dias Para Casar: Diário Dos Casais"
+    "261445": "90 Dias Para Casar:  Seguindo Michael e Juliana",
+    "344964": "Mundo Bita"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1260594": "Sumala",
-    "528491": "What Did Jack Do?"
+    "1147416": "Miraculous World: As Aventuras de Ladybug em Londres, A corrida contra o tempo",
+    "1222749": "A Branca de Neve e o Caçador",
+    "1455859": "A Plataforma",
+    "1457866": "As Novas Desventuras de Cliff Booth",
+    "1487852": "Marcha das Onças",
+    "86834": "Noé",
+    "911522": "Boog & Elliot Vão à Caça",
+    "923939": "A Incrível História de Henry Sugar",
+    "932420": "Code 8: Renegados - Parte II"
    },
    "out": {
-    "41109": "Don 2",
-    "960875": "Jaula"
+    "1001030": "Uma Mulher Diferente",
+    "1006724": "Sociedade dos talentos mortos",
+    "1071806": "Fome de Sucesso",
+    "1202235": "O Rei Sem Reino",
+    "1259365": "A Incrível História de Henry Sugar",
+    "1544567": "Noé",
+    "58595": "A Branca de Neve e o Caçador",
+    "619264": "A Plataforma",
+    "7484": "Boog & Elliot Vão à Caça",
+    "826": "A Ponte do Rio Kwai"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "204027": "Em Busca do Unicórnio",
-    "23974": "Beach Boys",
-    "346206": "Detetive Labrador",
+    "204321": "Equipe de Investigação",
+    "230372": "Estreantes",
+    "291485": "Outdoor Boys",
+    "344510": "O Segredo de Um Milhão de Dólares: México",
+    "59234": "Escola pra Cachorro"
+   },
+   "out": {
+    "278100": "A Nossa Cidade",
+    "316295": "O Predador de Sevilha",
     "6964": "Galileu",
     "78685": "The Confidence Man JP",
     "89233": "Away"
-   },
-   "out": {
-    "155094": "jeen-yuhs: Uma Trilogia Kanye",
-    "219799": "Detetive Labrador",
-    "279942": "Equipa Americana: Jerry Jones e os Seus Cowboys",
-    "306074": "Mark Rober's CrunchLabs",
-    "45857": "Reborn!",
-    "83247": "Eu Vi"
    }
   }
+ },
+ "pmp": {
+  "movies": {
+   "in": {
+    "1742458": "Enclausurada",
+    "615777": "Babilônia",
+    "86834": "Noé"
+   },
+   "out": {
+    "1512623": "Risqué - A Vingança",
+    "1544567": "Noé"
+   }
+  },
+  "name": "Paramount Plus"
  },
  "prv": {
   "movies": {
    "in": {
-    "1011911": "Molli e Max no Futuro",
-    "1029132": "A Visita",
-    "11013": "A Secretária",
-    "1103787": "O Primeiro Natal do Mundo",
-    "254201": "Departamento Q – O Ausente",
-    "26744": "Força do Mal",
-    "319337": "13 Minutos",
-    "526120": "Kill Mode - Modo de destruição",
-    "616827": "Amores Improváveis",
-    "754067": "Victoria e Mistério"
+    "1032425": "The Dead Don't Hurt - Até ao Fim do Mundo",
+    "1057872": "Tokyo Revengers 2, Arco Halloween de Sangue - Parte 1: Destino",
+    "1214509": "Uma Natureza Violenta",
+    "1222749": "A Branca de Neve e o Caçador",
+    "1278263": "A Semente do Fruto Sagrado",
+    "1283515": "Verity",
+    "1341138": "Escapadelas",
+    "172117": "Expiration Date",
+    "476195": "Aprendendo a Viver",
+    "517093": "Heróis de Guerra",
+    "608755": "Os Quatro Pais",
+    "86834": "Noé",
+    "888768": "O Melhor Torcedor do Mundo"
    },
    "out": {
-    "109451": "Chovem Almôndegas 2",
-    "1257742": "Beast Of Two Worlds (Ajakaju)",
-    "172117": "Expiration Date",
-    "204553": "Olhos Frios",
-    "257441": "Rosemont",
-    "28450": "Inferno Submarino",
-    "292030": "Impacto",
-    "466174": "Sozinho com o Inimigo",
-    "535579": "Tornado",
-    "565719": "Salve Satanás?"
+    "1166012": "Checkin’ It Twice",
+    "1175697": "DE VOLTA AO MEU CORAÇÃO",
+    "1288246": "Padrões de morte",
+    "151071": "É Natal, Carol!",
+    "15237": "De-Lovely - Vida e Amores de Cole Porter",
+    "1544567": "Noé",
+    "23614": "As Aventuras de um Anjo",
+    "283227": "Nos Jardins do Rei",
+    "417688": "Pimp: Rainha do Gueto",
+    "4474": "Minha Super Ex-Namorada",
+    "526120": "Kill Mode - Modo de destruição",
+    "564898": "Abaixo da Terra",
+    "58595": "A Branca de Neve e o Caçador"
    }
   },
-  "name": "Amazon Prime Video"
+  "name": "Amazon Prime Video",
+  "shows": {
+   "in": {
+    "126663": "A Viagem de Gurzi",
+    "127171": "Fofossauros",
+    "127202": "As Canções Animadas Do Reino Infantil",
+    "345259": "Holey Moley",
+    "345291": "Mundo Bita"
+   },
+   "out": {
+    "256931": "As Canções Animadas Do Reino Infantil",
+    "259874": "A Viagem de Gurzi",
+    "260690": "Fofossauros",
+    "343243": "LOL: Kto się śmieje ostatni. Święta, święta!",
+    "344608": "Holey Moley",
+    "344964": "Mundo Bita"
+   }
+  }
  }
 }

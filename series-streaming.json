@@ -708,6 +708,20 @@
       "Lionsgate+ Amazon Channel"
     ]
   },
+  "tt10320398": {
+    "providers": [
+      "Crunchyroll",
+      "Crunchyroll Amazon Channel"
+    ],
+    "urls": {
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GK9U353V4",
+      "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd4b5aab-b901-4620-abc7-a476190a00ef"
+    },
+    "verified": [
+      "Crunchyroll",
+      "Crunchyroll Amazon Channel"
+    ]
+  },
   "tt1034007": {
     "providers": [
       "Netflix"
@@ -4717,7 +4731,7 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.82a9f673-b075-bb1d-dea9-2d9ca58ebfdf"
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.05472350-acc6-4c1d-8442-fa4d590c85cd"
     },
     "verified": [
       "Universal+ Amazon Channel"
