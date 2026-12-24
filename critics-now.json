@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -9,12 +9,60 @@
       "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
       "title": "The Debut (2026)",
       "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
+    },
+    {
+      "date": "2026-12-24",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "To Hold a Mountain",
+      "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
+    },
+    {
+      "date": "2026-12-24",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "Clarissa",
+      "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
+    },
+    {
+      "date": "2026-12-24",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "La Gradiva",
+      "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
+    },
+    {
+      "date": "2026-12-24",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "Artificial",
+      "url": "https://www.rogerebert.com/reviews/artificial-andrew-garfield-luca-guadagnino-sam-altman-open-ai-film-review-2026"
+    },
+    {
+      "date": "2026-12-24",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Werwulf",
+      "url": "https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026"
+    },
+    {
+      "date": "2026-12-24",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Coward",
+      "url": "https://www.rogerebert.com/reviews/coward-lukas-dhont-film-review-2026"
     },
     {
       "date": "2026-12-23",
@@ -35,26 +83,10 @@
     {
       "date": "2026-12-23",
       "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "To Hold a Mountain",
-      "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
-    },
-    {
-      "date": "2026-12-23",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "Clarissa",
-      "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
-    },
-    {
-      "date": "2026-12-23",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "La Gradiva",
-      "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
+      "outlet": "IndieWire",
+      "rating": "A-",
+      "title": "Werwulf",
+      "url": "https://www.indiewire.com/criticism/movies/werwulf-review-robert-eggers-1235238320/"
     },
     {
       "date": "2026-12-22",
@@ -8942,6 +8974,29 @@
           "sub_pt": null,
           "tech": "amazon",
           "until": "2027-01-06"
+        },
+        {
+          "audio": [
+            "en",
+            "pt"
+          ],
+          "audio_pt": true,
+          "channel": null,
+          "host": null,
+          "kind": "buy",
+          "links": {
+            "android": "https://tv.apple.com/br/movie/o-bosque-selvagem-wildwood/umc.cmc.5bjftusuenktvslrkplp07th8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6847906891",
+            "androidtv": "intent://tv.apple.com/br/movie/o-bosque-selvagem-wildwood/umc.cmc.5bjftusuenktvslrkplp07th8?playableId=tvs.sbd.9001%3A6847906891#Intent;launchFlags=0x00800000;scheme=https;end",
+            "tvos": "https://tv.apple.com/br/movie/o-bosque-selvagem-wildwood/umc.cmc.5bjftusuenktvslrkplp07th8?playableId=tvs.sbd.9001%3A6847906891",
+            "web": "https://tv.apple.com/br/movie/o-bosque-selvagem-wildwood/umc.cmc.5bjftusuenktvslrkplp07th8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6847906891"
+          },
+          "price": "29,90 R$",
+          "provider": "Apple TV Store",
+          "quality": "HD",
+          "state": "trusted",
+          "sub_pt": null,
+          "tech": "itunes",
+          "until": null
         }
       ],
       "providers": [],
@@ -10263,6 +10318,43 @@
         },
         {
           "audio": [
+            "cs",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "hu",
+            "it",
+            "ja",
+            "ms",
+            "pl",
+            "pt",
+            "ru",
+            "sk",
+            "th",
+            "tr",
+            "uk"
+          ],
+          "audio_pt": true,
+          "channel": null,
+          "host": null,
+          "kind": "rent",
+          "links": {
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f"
+          },
+          "price": "49,90 R$",
+          "provider": "Amazon Video",
+          "quality": "_4K",
+          "state": "trusted",
+          "sub_pt": true,
+          "tech": "amazon",
+          "until": "2027-03-01"
+        },
+        {
+          "audio": [
             "en",
             "pt"
           ],
@@ -10283,6 +10375,43 @@
           "sub_pt": true,
           "tech": "itunes",
           "until": null
+        },
+        {
+          "audio": [
+            "cs",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "hu",
+            "it",
+            "ja",
+            "ms",
+            "pl",
+            "pt",
+            "ru",
+            "sk",
+            "th",
+            "tr",
+            "uk"
+          ],
+          "audio_pt": true,
+          "channel": null,
+          "host": null,
+          "kind": "buy",
+          "links": {
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44c05f67-8490-458a-9ce6-ddc17528574f"
+          },
+          "price": "59,90 R$",
+          "provider": "Amazon Video",
+          "quality": "_4K",
+          "state": "trusted",
+          "sub_pt": true,
+          "tech": "amazon",
+          "until": "2027-01-01"
         },
         {
           "audio": [
@@ -12587,7 +12716,7 @@
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "recs": [
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
@@ -14440,7 +14569,7 @@
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": null
+          "until": "2027-01-29"
         },
         {
           "audio": [
@@ -14499,7 +14628,7 @@
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": null
+          "until": "2027-01-29"
         },
         {
           "audio": [
@@ -15495,7 +15624,7 @@
     "poster": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
     "recs": [
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
@@ -15935,6 +16064,29 @@
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
+          "until": null
+        },
+        {
+          "audio": [
+            "en",
+            "pt"
+          ],
+          "audio_pt": true,
+          "channel": null,
+          "host": null,
+          "kind": "rent",
+          "links": {
+            "android": "https://tv.apple.com/br/movie/a-odisseia/umc.cmc.6eajl34lcx7px4ru72dciw40r?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6822007631",
+            "androidtv": "intent://tv.apple.com/br/movie/a-odisseia/umc.cmc.6eajl34lcx7px4ru72dciw40r?playableId=tvs.sbd.9001%3A6822007631#Intent;launchFlags=0x00800000;scheme=https;end",
+            "tvos": "https://tv.apple.com/br/movie/a-odisseia/umc.cmc.6eajl34lcx7px4ru72dciw40r?playableId=tvs.sbd.9001%3A6822007631",
+            "web": "https://tv.apple.com/br/movie/a-odisseia/umc.cmc.6eajl34lcx7px4ru72dciw40r?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6822007631"
+          },
+          "price": "14,90 R$",
+          "provider": "Apple TV Store",
+          "quality": "_4K",
+          "state": "trusted",
+          "sub_pt": true,
+          "tech": "itunes",
           "until": null
         },
         {
@@ -16606,7 +16758,7 @@
     "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
     "recs": [
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
@@ -17489,6 +17641,35 @@
     ],
     "title": "La bola negra",
     "tmdb_id": 1422041,
+    "year": 2026
+  },
+  "tt35514120": {
+    "age": {
+      "classind": "18",
+      "source": "BR"
+    },
+    "genres": [
+      27
+    ],
+    "media_type": "movie",
+    "original_title": "Werwulf",
+    "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+    "recs": [
+      {
+        "date": "2026-12-24",
+        "outlet": "RogerEbert.com",
+        "rating": "3.5★",
+        "url": "https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026"
+      },
+      {
+        "date": "2026-12-23",
+        "outlet": "IndieWire",
+        "rating": "A-",
+        "url": "https://www.indiewire.com/criticism/movies/werwulf-review-robert-eggers-1235238320/"
+      }
+    ],
+    "title": "Werwulf",
+    "tmdb_id": 1421903,
     "year": 2026
   },
   "tt35519455": {
@@ -18504,7 +18685,7 @@
     "poster": "/hiIIvVlOuTpyLbKdeuGg5OmQoA0.jpg",
     "recs": [
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
@@ -19149,7 +19330,7 @@
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": "2026-12-24"
+          "until": "2027-01-07"
         },
         {
           "audio": [
@@ -19218,7 +19399,7 @@
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": "2026-12-24"
+          "until": null
         },
         {
           "audio": [
@@ -19819,6 +20000,30 @@
     ],
     "title": "Minotaur",
     "tmdb_id": 848700,
+    "year": 2026
+  },
+  "tt37171180": {
+    "age": {
+      "classind": "12",
+      "source": "BR"
+    },
+    "genres": [
+      18,
+      35
+    ],
+    "media_type": "movie",
+    "original_title": "Artificial",
+    "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+    "recs": [
+      {
+        "date": "2026-12-24",
+        "outlet": "RogerEbert.com",
+        "rating": "4★",
+        "url": "https://www.rogerebert.com/reviews/artificial-andrew-garfield-luca-guadagnino-sam-altman-open-ai-film-review-2026"
+      }
+    ],
+    "title": "Artificial",
+    "tmdb_id": 1492198,
     "year": 2026
   },
   "tt37196425": {
@@ -22039,7 +22244,7 @@
     "poster": "/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
     "recs": [
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
@@ -22395,6 +22600,31 @@
     ],
     "title": "My Undesirable Friends: Part II - Exile",
     "tmdb_id": 1594307,
+    "year": 2026
+  },
+  "tt39328391": {
+    "age": {
+      "classind": "16",
+      "source": "BR"
+    },
+    "genres": [
+      18,
+      10749,
+      10752
+    ],
+    "media_type": "movie",
+    "original_title": "Les Braves",
+    "poster": "/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
+    "recs": [
+      {
+        "date": "2026-12-24",
+        "outlet": "RogerEbert.com",
+        "rating": "3.5★",
+        "url": "https://www.rogerebert.com/reviews/coward-lukas-dhont-film-review-2026"
+      }
+    ],
+    "title": "Coward",
+    "tmdb_id": 1437981,
     "year": 2026
   },
   "tt39368030": {

@@ -1,41 +1,45 @@
 {
- "_generated": "2026-12-23",
- "_previous": "2026-12-22",
+ "_generated": "2026-12-24",
+ "_previous": "2026-12-23",
  "aho": {
   "movies": {
    "in": {
-    "299": "Os Onze de Oceano",
-    "828900": "Aqua Teen Forever - Plantasm",
-    "9489": "Você Tem Uma Mensagem"
+    "181132": "Ponto de Partida"
    },
    "out": {
-    "1281640": "Aqua Teen Forever - Plantasm"
+    "674218": "Ponto de Partida"
    }
   },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "138517": "Os Beachbuds",
-    "261174": "90 Dias Para Casar:  Seguindo Michael e Juliana",
-    "345291": "Mundo Bita"
+    "128837": "Batalha do Churrasco"
    },
    "out": {
-    "261445": "90 Dias Para Casar:  Seguindo Michael e Juliana",
-    "344964": "Mundo Bita"
+    "132942": "Em Busca da Casa Perfeita: Família",
+    "2190": "South Park",
+    "82277": "Arthur's Law",
+    "91771": "Batalha do Churrasco"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "248934": "Duas Irmãs, Uma Paixão",
-    "370964": "Ele - Dragão",
-    "589048": "Os Olhos de Arthur"
+    "11916": "Os Abutres Têm Fome",
+    "1362029": "Karma - Aqui se faz, aqui se paga",
+    "17689": "Barreira de Fogo",
+    "20187": "A Escalada",
+    "33364": "Uma Réstea de Azul",
+    "743417": "Os Rebeldes"
    },
    "out": {
-    "131473": "O Gaúcho",
-    "1412598": "Baleia Assassina",
-    "733508": "A Viagem de Nossas Vidas"
+    "18666": "Shaolin Contra os Filhos do Sol",
+    "255551": "O Fim e o Princípio",
+    "370964": "Ele - Dragão",
+    "553928": "Karma - Aqui se faz, aqui se paga",
+    "808969": "Zona de Risco",
+    "9794": "Funcionário do Mês"
    }
   },
   "name": "Looke Amazon Channel"
@@ -44,29 +48,17 @@
   "movies": {
    "in": {},
    "out": {
-    "271989": "Em Nome de Cristo",
-    "440086": "Occidental"
+    "108543": "O Último a Rir",
+    "213373": "E Agora? Lembra-me",
+    "413580": "Dawson City: Tempo Congelado"
    }
   },
   "name": "MUBI Amazon Channel"
  },
- "atl": {
-  "movies": {
-   "in": {
-    "86834": "Noé"
-   },
-   "out": {
-    "1544567": "Noé"
-   }
-  },
-  "name": "Telecine Amazon Channel"
- },
  "bac": {
   "movies": {
    "in": {
-    "11028": "Nas Teias da Mafia",
-    "215743": "Moebius",
-    "3526": "Frances, a Filha da Fúria"
+    "43123": "Madame Bovary"
    },
    "out": {}
   },
@@ -76,79 +68,74 @@
   "name": "Crunchyroll",
   "shows": {
    "in": {
-    "126323": "The Prince of Tennis II",
-    "127164": "Kaguya-sama: Love Is War"
+    "206464": "Vampire Knight"
    },
    "out": {
-    "67249": "The Prince of Tennis II",
-    "83121": "Kaguya-sama: Love Is War"
+    "17149": "Vampire Knight"
    }
   }
  },
  "dnp": {
   "movies": {
    "in": {
-    "1523898": "Se Eu Fosse Você 3"
+    "983631": "Underdog — O Super-Cão"
    },
    "out": {
-    "942400": "Felinos da Tailândia"
+    "6589": "Underdog — O Super-Cão"
    }
   },
   "name": "Disney Plus",
   "shows": {
    "in": {
-    "314498": "Homem-Aranha (Curtas)"
+    "129323": "Dra. Joya: Dermatologista Animal"
    },
    "out": {
-    "318652": "The Beauty: O podcast oficial"
+    "154795": "Dra. Joya: Dermatologista Animal"
    }
   }
  },
  "gop": {
-  "movies": {
-   "in": {
-    "1884473": "Histórias do Porchat",
-    "1886628": "As Histórias das Histórias do Porchat",
-    "86834": "Noé"
-   },
-   "out": {
-    "1544567": "Noé"
-   }
-  },
   "name": "Globoplay",
   "shows": {
    "in": {
-    "259634": "Pecado Rasgado",
-    "42688": "Agora é Que São Elas"
+    "237353": "Leandro e Leonardo",
+    "42867": "Baila Comigo",
+    "42915": "Sinhá Moça"
    },
    "out": {
-    "99137": "Agora é Que São Elas"
+    "117815": "Sinhá Moça",
+    "259634": "Pecado Rasgado",
+    "95498": "Baila Comigo"
    }
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "589048": "Os Olhos de Arthur",
-    "608755": "Os Quatro Pais"
+    "11916": "Os Abutres Têm Fome",
+    "17689": "Barreira de Fogo",
+    "20187": "A Escalada",
+    "33364": "Uma Réstea de Azul",
+    "723949": "Julieta de Bicicleta",
+    "743417": "Os Rebeldes"
    },
    "out": {
-    "1090271": "Uma Enorme Distância",
-    "508817": "Vampariah",
-    "723949": "Julieta de Bicicleta"
+    "570292": "Fábrica de Sonhos - Ouse Sonhar",
+    "583984": "Reeleito",
+    "595149": "Minha Morte",
+    "692989": "Lorelei - Amores do Passado",
+    "836213": "Mormaço"
    }
   },
   "name": "Looke"
  },
  "mbi": {
   "movies": {
-   "in": {
-    "270028": "A Escolha",
-    "47852": "Um Dia, um Gato"
-   },
+   "in": {},
    "out": {
-    "271989": "Em Nome de Cristo",
-    "440086": "Occidental"
+    "108543": "O Último a Rir",
+    "213373": "E Agora? Lembra-me",
+    "413580": "Dawson City: Tempo Congelado"
    }
   },
   "name": "MUBI"
@@ -156,134 +143,140 @@
  "mxx": {
   "movies": {
    "in": {
-    "299": "Os Onze de Oceano",
-    "828900": "Aqua Teen Forever - Plantasm",
-    "9489": "Você Tem Uma Mensagem"
+    "181132": "Ponto de Partida"
    },
    "out": {
-    "1281640": "Aqua Teen Forever - Plantasm"
+    "674218": "Ponto de Partida"
    }
   },
   "name": "HBO Max",
   "shows": {
    "in": {
-    "261174": "90 Dias Para Casar:  Seguindo Michael e Juliana",
-    "345291": "Mundo Bita"
+    "128837": "Batalha do Churrasco"
    },
    "out": {
-    "261445": "90 Dias Para Casar:  Seguindo Michael e Juliana",
-    "344964": "Mundo Bita"
+    "132942": "Em Busca da Casa Perfeita: Família",
+    "82277": "Arthur's Law",
+    "91771": "Batalha do Churrasco"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1147416": "Miraculous World: As Aventuras de Ladybug em Londres, A corrida contra o tempo",
-    "1222749": "A Branca de Neve e o Caçador",
-    "1455859": "A Plataforma",
-    "1457866": "As Novas Desventuras de Cliff Booth",
-    "1487852": "Marcha das Onças",
-    "86834": "Noé",
-    "911522": "Boog & Elliot Vão à Caça",
-    "923939": "A Incrível História de Henry Sugar",
-    "932420": "Code 8: Renegados - Parte II"
+    "1581787": "Under the Shadow",
+    "1620334": "Vingança",
+    "477654": "Museu",
+    "615665": "Amor com Data Marcada",
+    "755339": "Tudo Bem no Natal Que Vem",
+    "897087": "Herói por Encomenda",
+    "926180": "Amandla"
    },
    "out": {
-    "1001030": "Uma Mulher Diferente",
-    "1006724": "Sociedade dos talentos mortos",
-    "1071806": "Fome de Sucesso",
-    "1202235": "O Rei Sem Reino",
-    "1259365": "A Incrível História de Henry Sugar",
-    "1544567": "Noé",
-    "58595": "A Branca de Neve e o Caçador",
-    "619264": "A Plataforma",
-    "7484": "Boog & Elliot Vão à Caça",
-    "826": "A Ponte do Rio Kwai"
+    "1353629": "Museu",
+    "1589248": "O Meu Melhor Amigo, a Namorada Dele e Eu",
+    "375012": "Under the Shadow",
+    "474155": "Marc Maron: Too Real",
+    "626393": "Uma Noite de Loucos",
+    "932420": "Code 8: Renegados - Parte II"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "204321": "Equipe de Investigação",
-    "230372": "Estreantes",
-    "291485": "Outdoor Boys",
-    "344510": "O Segredo de Um Milhão de Dólares: México",
-    "59234": "Escola pra Cachorro"
+    "115033": "Você não é especial",
+    "154822": "Pergunte às Estrelas",
+    "247453": "Todo Mundo Me Ama",
+    "249812": "As Variações de Grimm",
+    "296549": "The Biggest Loser: O Peso da Verdade",
+    "66776": "Love O2O",
+    "69090": "O Julgamento de Tóquio",
+    "99532": "23,5"
    },
    "out": {
-    "278100": "A Nossa Cidade",
-    "316295": "O Predador de Sevilha",
-    "6964": "Galileu",
-    "78685": "The Confidence Man JP",
-    "89233": "Away"
+    "203740": "Moonrise",
+    "204027": "Em Busca do Unicórnio",
+    "249046": "Os Corretores de Londres",
+    "289208": "O Julgamento de Tóquio",
+    "51001": "Nada é o que Parece Ser",
+    "57646": "Sol do Mestre",
+    "74706": "Rikuoh",
+    "97062": "Killer Inside: The Mind of Aaron Hernandez"
    }
   }
- },
- "pmp": {
-  "movies": {
-   "in": {
-    "1742458": "Enclausurada",
-    "615777": "Babilônia",
-    "86834": "Noé"
-   },
-   "out": {
-    "1512623": "Risqué - A Vingança",
-    "1544567": "Noé"
-   }
-  },
-  "name": "Paramount Plus"
  },
  "prv": {
   "movies": {
    "in": {
-    "1032425": "The Dead Don't Hurt - Até ao Fim do Mundo",
-    "1057872": "Tokyo Revengers 2, Arco Halloween de Sangue - Parte 1: Destino",
-    "1214509": "Uma Natureza Violenta",
-    "1222749": "A Branca de Neve e o Caçador",
-    "1278263": "A Semente do Fruto Sagrado",
-    "1283515": "Verity",
-    "1341138": "Escapadelas",
-    "172117": "Expiration Date",
-    "476195": "Aprendendo a Viver",
-    "517093": "Heróis de Guerra",
-    "608755": "Os Quatro Pais",
-    "86834": "Noé",
-    "888768": "O Melhor Torcedor do Mundo"
+    "1011477": "Karate Kid: Os Campeões",
+    "1255192": "Funmilayo Ransome-Kuti",
+    "1269420": "SAVING ONOME",
+    "146541": "O Mistério de Robin Hood",
+    "172435": "Os Trapalhões na Terra dos Monstros",
+    "18926": "O Justiceiro",
+    "564898": "Abaixo da Terra",
+    "63492": "A Lista dos Ex",
+    "760926": "Ouro",
+    "8092": "A Vida Deste Rapaz",
+    "842945": "Super Tornado",
+    "8583": "Mais Forte que o Destino",
+    "9631": "O Negociador",
+    "982752": "Massacre Americano"
    },
    "out": {
-    "1166012": "Checkin’ It Twice",
-    "1175697": "DE VOLTA AO MEU CORAÇÃO",
-    "1288246": "Padrões de morte",
-    "151071": "É Natal, Carol!",
-    "15237": "De-Lovely - Vida e Amores de Cole Porter",
-    "1544567": "Noé",
-    "23614": "As Aventuras de um Anjo",
-    "283227": "Nos Jardins do Rei",
-    "417688": "Pimp: Rainha do Gueto",
-    "4474": "Minha Super Ex-Namorada",
-    "526120": "Kill Mode - Modo de destruição",
-    "564898": "Abaixo da Terra",
-    "58595": "A Branca de Neve e o Caçador"
+    "103731": "Fuga",
+    "1057872": "Tokyo Revengers 2, Arco Halloween de Sangue - Parte 1: Destino",
+    "1165377": "Um Pouco de Mim, um Pouco de Nós",
+    "172117": "Expiration Date",
+    "21719": "Um a Menos",
+    "321751": "Um Dia Perfeito",
+    "373922": "Três",
+    "474977": "Natal em Evergreen",
+    "532812": "O Rei da Escócia",
+    "583757": "A Princesa da Rua",
+    "75900": "A Minha Semana Com Marilyn",
+    "791674": "Fé. Esperança. Amor.",
+    "945916": "Garota Rebelde",
+    "965024": "A Funcionária do Mês"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "126663": "A Viagem de Gurzi",
-    "127171": "Fofossauros",
-    "127202": "As Canções Animadas Do Reino Infantil",
-    "345259": "Holey Moley",
-    "345291": "Mundo Bita"
+    "158367": "A Família Silvestre",
+    "279739": "Settle Down"
    },
    "out": {
-    "256931": "As Canções Animadas Do Reino Infantil",
-    "259874": "A Viagem de Gurzi",
-    "260690": "Fofossauros",
-    "343243": "LOL: Kto się śmieje ostatni. Święta, święta!",
-    "344608": "Holey Moley",
-    "344964": "Mundo Bita"
+    "112208": "Babies in Car City",
+    "113295": "Aprenda com Dino o Dinossauro",
+    "113299": "Mini Caminhões",
+    "113308": "Ted o Trem",
+    "125790": "Super Truck the Transformer - Super Camion",
+    "157610": "Increditales",
+    "204930": "Ethan o caminhão basculante",
+    "274267": "The Supers",
+    "286642": "Shark Academy: Natal Branco",
+    "286729": "Animacars",
+    "286738": "RoboFuse: Missões definitivas",
+    "286743": "Shark Academy: Respingos de verão",
+    "288752": "Mama Drama",
+    "61537": "Amber, a ambulância",
+    "90055": "Carl O Supercaminhão",
+    "99560": "Troy o Trem"
    }
   }
+ },
+ "ptv": {
+  "movies": {
+   "in": {
+    "1313419": "Ali Baba and the Forty Thieves",
+    "2165": "Encurralada"
+   },
+   "out": {
+    "1708919": "Ali Baba and the Forty Thieves",
+    "22349": "Rua dos Conflitos"
+   }
+  },
+  "name": "Pluto TV"
  }
 }

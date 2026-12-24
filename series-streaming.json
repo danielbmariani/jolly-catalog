@@ -52,20 +52,16 @@
   "tt0121955": {
     "providers": [
       "HBO Max",
-      "HBO Max Amazon Channel",
       "Paramount Plus",
       "Paramount Plus Apple TV channel",
       "Paramount Plus Premium"
     ],
     "urls": {
-      "HBO Max": "https://play.hbomax.com/video/watch/f4f4f29e-c5e8-4e03-a0bf-741f7cca48a8",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5a01d862-ea5f-4bf5-824e-39746c3f54b8",
+      "HBO Max": "https://play.hbomax.com/video/watch/a22c9047-af88-44ef-be21-5a1cdb800801",
       "Paramount Plus": "https://www.paramountplus.com/shows/south-park/video/Qj3i7Ne_et1UXVtU66Vy_e6II6aofrEg/south-park-cartman-gets-an-anal-probe?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/shows/south-park/video/Qj3i7Ne_et1UXVtU66Vy_e6II6aofrEg/south-park-cartman-gets-an-anal-probe?amp%3Butm_source=publisher"
     },
     "verified": [
-      "HBO Max",
-      "HBO Max Amazon Channel",
       "Paramount Plus Apple TV channel"
     ]
   },
@@ -714,7 +710,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GK9U353V4",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZ7D00",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd4b5aab-b901-4620-abc7-a476190a00ef"
     },
     "verified": [
@@ -3087,7 +3083,7 @@
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/video/watch/f25c5b60-0012-4976-893b-da717648d16a",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a01ef974-305d-4178-830a-b7d88c89ab78"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f3acab42-4c66-4dd8-aecb-58ef8a5fdb08"
     },
     "verified": [
       "HBO Max",
@@ -3785,7 +3781,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UNXQ3W",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GVWU8NKGQ",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
