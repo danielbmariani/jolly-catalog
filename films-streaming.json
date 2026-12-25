@@ -421,7 +421,7 @@
     ],
     "urls": {
       "Apple TV": "https://tv.apple.com/br/movie/a-arte-de-ser-heumann/umc.cmc.5gf63v7zj97yiozkpj26lpy55?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
-      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb5bf8f-b2a8-4723-be31-8cb088507a4d"
+      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6a1d9a1a-28a2-41bd-a040-307fe03a6405"
     }
   },
   "1051": {
@@ -529,11 +529,13 @@
   "1061474": {
     "providers": [
       "HBO Max",
-      "HBO Max Amazon Channel"
+      "HBO Max Amazon Channel",
+      "Netflix"
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/b22d075e-d037-4c61-9b03-2e406f293b0e",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.72e041dc-573e-4d1d-87a0-c79ddb7004bd"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.72e041dc-573e-4d1d-87a0-c79ddb7004bd",
+      "Netflix": "https://www.netflix.com/title/83077833"
     }
   },
   "10617": {
@@ -1403,16 +1405,6 @@
       "NetMovies": "https://www.netmovies.com.br/filmes/272180"
     }
   },
-  "1159206": {
-    "providers": [
-      "MUBI",
-      "MUBI Amazon Channel"
-    ],
-    "urls": {
-      "MUBI": "https://mubi.com/films/father-mother-sister-brother",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4d92bcdb-9ea8-41cb-b847-f4ea6edddccf"
-    }
-  },
   "116146": {
     "providers": [
       "Doc Canal Brasil Amazon Channel",
@@ -1741,9 +1733,11 @@
   },
   "11901": {
     "providers": [
+      "Looke",
       "Telecine Amazon Channel"
     ],
     "urls": {
+      "Looke": "https://www.looke.com.br/detalhes/452585",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6a9f6fc-6490-1b6e-7230-793c5a4da987"
     }
   },
@@ -2348,7 +2342,7 @@
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144ENUS",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144PTBR",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-b8b65a37-0205-4771-bd07-24b5c4406034",
       "HBO Max": "https://play.hbomax.com/show/291804e2-d281-4934-97f5-5d305fd845fc",
@@ -2780,7 +2774,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     }
   },
@@ -2819,14 +2813,6 @@
     "urls": {
       "MUBI": "https://mubi.com/films/endless-cookie",
       "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bc6e71fb-4697-4e1a-8b99-cc2e102b430e"
-    }
-  },
-  "1401281": {
-    "providers": [
-      "Disney Plus"
-    ],
-    "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-a7fe8b37-3304-4eeb-a87b-74de9c7b3f03"
     }
   },
   "1401459": {
@@ -3066,7 +3052,14 @@
     }
   },
   "1437696": {
-    "providers": []
+    "providers": [
+      "MUBI",
+      "MUBI Amazon Channel"
+    ],
+    "urls": {
+      "MUBI": "https://mubi.com/films/fatherland-2026",
+      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b545b6cf-0a86-4081-b4c2-3151d47d7e71"
+    }
   },
   "1437981": {
     "providers": []
@@ -3108,7 +3101,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-7534d4ac-d936-41cc-a2fb-37af15694964"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-24ff6801-575d-45d4-a157-e95f4499e161"
     }
   },
   "145": {
@@ -3491,15 +3484,6 @@
     "urls": {
       "MUBI": "https://mubi.com/films/bouchra",
       "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.97ae80a3-52b7-42fc-9b55-527d39012794"
-    }
-  },
-  "15192": {
-    "providers": [
-      "Adrenalina Pura Amazon channel",
-      "Adrenalina Pura Apple TV channel"
-    ],
-    "urls": {
-      "Adrenalina Pura Amazon channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fd84a6d6-6409-4041-94c7-b5fd63dfe01e"
     }
   },
   "15242": {
@@ -4953,7 +4937,14 @@
     }
   },
   "209274": {
-    "providers": []
+    "providers": [
+      "MUBI",
+      "MUBI Amazon Channel"
+    ],
+    "urls": {
+      "MUBI": "https://mubi.com/films/ida",
+      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2f3c4460-0409-4a6f-b2f8-fba36a69780a"
+    }
   },
   "2103": {
     "providers": []
@@ -7694,12 +7685,14 @@
   },
   "361743": {
     "providers": [
+      "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
       "Paramount+ Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Netflix": "https://www.netflix.com/title/81198910",
       "Paramount Plus": "https://www.paramountplus.com/movies/top-gun-maverick/jOoM3HucCACLyhwV_WxUGuUzZFVeZIqZ?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/top-gun-maverick/jOoM3HucCACLyhwV_WxUGuUzZFVeZIqZ?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.874d1f8d-4abf-4c1a-af2b-ae6680aee4b0",
@@ -7937,7 +7930,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ES419",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     }
   },
@@ -8618,16 +8611,6 @@
     ],
     "urls": {
       "Disney Plus": "https://www.disneyplus.com/browse/entity-f8fa15ca-0c68-4ce9-85f5-d3f623ca111e"
-    }
-  },
-  "43278": {
-    "providers": [
-      "Looke",
-      "NetMovies"
-    ],
-    "urls": {
-      "Looke": "https://www.looke.com.br/detalhes/8010",
-      "NetMovies": "https://www.netmovies.com.br/filmes/8010"
     }
   },
   "433": {
@@ -10650,7 +10633,7 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3504672f-1070-400f-a088-26c496b02b3b"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.18020ca2-6414-4515-a842-b5c68ba79e51"
     }
   },
   "59990": {
@@ -11034,16 +11017,6 @@
     ],
     "urls": {
       "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ed63c965-c434-44ac-8e84-c9827c58aead"
-    }
-  },
-  "639988": {
-    "providers": [
-      "MUBI",
-      "MUBI Amazon Channel"
-    ],
-    "urls": {
-      "MUBI": "https://mubi.com/films/no-other-choice",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96c6bd33-df25-40f8-90c0-629f1a3329cd"
     }
   },
   "64": {
@@ -11530,9 +11503,6 @@
   "682012": {
     "providers": []
   },
-  "68427": {
-    "providers": []
-  },
   "6844": {
     "providers": []
   },
@@ -11926,7 +11896,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GX9UQGJ4Z",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEQ523",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7501adcf-3dff-4a06-95e0-f16b73b52406"
     }
   },
@@ -11943,11 +11913,13 @@
   },
   "744": {
     "providers": [
+      "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
       "Paramount+ Amazon Channel"
     ],
     "urls": {
+      "Netflix": "https://www.netflix.com/title/1056189",
       "Paramount Plus": "https://www.paramountplus.com/movies/top-gun/0roVPvRM_8J7Gs9eyqXovs2WN6ZX23C8?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/top-gun/0roVPvRM_8J7Gs9eyqXovs2WN6ZX23C8?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ad95bd5-79e1-4677-8453-ff5093abe3c7"
@@ -13710,7 +13682,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GG1U2440G",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4992E",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"

@@ -57,7 +57,7 @@
       "Paramount Plus Premium"
     ],
     "urls": {
-      "HBO Max": "https://play.hbomax.com/video/watch/a22c9047-af88-44ef-be21-5a1cdb800801",
+      "HBO Max": "https://play.hbomax.com/video/watch/f4f4f29e-c5e8-4e03-a0bf-741f7cca48a8",
       "Paramount Plus": "https://www.paramountplus.com/shows/south-park/video/Qj3i7Ne_et1UXVtU66Vy_e6II6aofrEg/south-park-cartman-gets-an-anal-probe?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/shows/south-park/video/Qj3i7Ne_et1UXVtU66Vy_e6II6aofrEg/south-park-cartman-gets-an-anal-probe?amp%3Butm_source=publisher"
     },
@@ -541,7 +541,7 @@
       "HBO Max Amazon Channel"
     ],
     "urls": {
-      "HBO Max": "https://play.hbomax.com/video/watch/b9a84244-7898-49bf-a629-f34d07684222",
+      "HBO Max": "https://play.hbomax.com/video/watch/80cc2664-c9d3-40fe-9651-bd4f8fedac05",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e2b683d9-58ef-d6e4-3822-729f7847d5b0"
     },
     "verified": [
@@ -3083,7 +3083,7 @@
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/video/watch/f25c5b60-0012-4976-893b-da717648d16a",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f3acab42-4c66-4dd8-aecb-58ef8a5fdb08"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.796096b4-41e8-4125-a0d2-3a51dd0be839"
     },
     "verified": [
       "HBO Max",
@@ -3781,7 +3781,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GVWU8NKGQ",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UNXQ3W",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
@@ -6588,6 +6588,9 @@
     "verified": [
       "Netflix"
     ]
+  },
+  "tt9805674": {
+    "providers": []
   },
   "tt9805708": {
     "providers": [

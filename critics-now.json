@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -9,7 +9,7 @@
       "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -17,7 +17,7 @@
       "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -25,7 +25,7 @@
       "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -33,7 +33,7 @@
       "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -41,7 +41,7 @@
       "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -49,7 +49,7 @@
       "url": "https://www.rogerebert.com/reviews/artificial-andrew-garfield-luca-guadagnino-sam-altman-open-ai-film-review-2026"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -57,7 +57,7 @@
       "url": "https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -6359,46 +6359,6 @@
       "rating": "4★",
       "title": "Sunny Nights",
       "url": "https://www.theguardian.com/tv-and-radio/2025/dec/25/sunny-nights-tv-show-review-will-forte-darcy-cardens-australian-comedy"
-    },
-    {
-      "date": "2025-12-24",
-      "media_type": "movie",
-      "outlet": "IndieWire",
-      "rating": "A-",
-      "title": "The Testament of Ann Lee",
-      "url": "https://www.indiewire.com/criticism/movies/the-testament-of-ann-lee-movie-review-amanda-seyfried-1235148432/"
-    },
-    {
-      "date": "2025-12-24",
-      "media_type": "movie",
-      "outlet": "IndieWire",
-      "rating": "B+",
-      "title": "The Plague",
-      "url": "https://www.indiewire.com/criticism/movies/the-plague-review-charlie-polinger-1235123901/"
-    },
-    {
-      "date": "2025-12-24",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "Father Mother Sister Brother",
-      "url": "https://www.rogerebert.com/reviews/father-mother-sister-brother-adam-driver-cate-blanchett-movie-review-2025"
-    },
-    {
-      "date": "2025-12-24",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "No Other Choice",
-      "url": "https://www.rogerebert.com/reviews/no-other-choice-park-chan-wook-film-review-2025"
-    },
-    {
-      "date": "2025-12-24",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "The Plague",
-      "url": "https://www.rogerebert.com/reviews/the-plague-joel-edgerton-film-review-2025"
     }
   ],
   "movie:tmdb:1434103": {
@@ -8208,31 +8168,6 @@
     "title": "Dead Man's Wire",
     "tmdb_id": 1263012,
     "year": 2026
-  },
-  "tt1527793": {
-    "age": {
-      "classind": "16",
-      "source": "BR"
-    },
-    "genres": [
-      35,
-      80,
-      53
-    ],
-    "media_type": "movie",
-    "original_title": "어쩔수가없다",
-    "poster": "/vc2S0dvgpsM0XfSiXZDMVkRCSSU.jpg",
-    "recs": [
-      {
-        "date": "2025-12-24",
-        "outlet": "RogerEbert.com",
-        "rating": "4★",
-        "url": "https://www.rogerebert.com/reviews/no-other-choice-park-chan-wook-film-review-2025"
-      }
-    ],
-    "title": "No Other Choice",
-    "tmdb_id": 639988,
-    "year": 2025
   },
   "tt15284556": {
     "age": {
@@ -12452,30 +12387,6 @@
     },
     "year": 2026
   },
-  "tt31189315": {
-    "age": {
-      "classind": "14",
-      "source": "BR"
-    },
-    "genres": [
-      35,
-      18
-    ],
-    "media_type": "movie",
-    "original_title": "Father Mother Sister Brother",
-    "poster": "/96O3Ol3f2veMxAxYqsML8rOumB9.jpg",
-    "recs": [
-      {
-        "date": "2025-12-24",
-        "outlet": "RogerEbert.com",
-        "rating": "4★",
-        "url": "https://www.rogerebert.com/reviews/father-mother-sister-brother-adam-driver-cate-blanchett-movie-review-2025"
-      }
-    ],
-    "title": "Father Mother Sister Brother",
-    "tmdb_id": 1159206,
-    "year": 2025
-  },
   "tt31189814": {
     "age": {
       "classind": "14",
@@ -12716,7 +12627,7 @@
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "recs": [
       {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
@@ -14845,18 +14756,6 @@
         "outlet": "The Guardian",
         "rating": "4★",
         "url": "https://www.theguardian.com/film/2026/apr/17/the-plague-review-charlie-polinger-debut-joel-edgerton"
-      },
-      {
-        "date": "2025-12-24",
-        "outlet": "IndieWire",
-        "rating": "B+",
-        "url": "https://www.indiewire.com/criticism/movies/the-plague-review-charlie-polinger-1235123901/"
-      },
-      {
-        "date": "2025-12-24",
-        "outlet": "RogerEbert.com",
-        "rating": "4★",
-        "url": "https://www.rogerebert.com/reviews/the-plague-joel-edgerton-film-review-2025"
       }
     ],
     "title": "The Plague",
@@ -15624,7 +15523,7 @@
     "poster": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
     "recs": [
       {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
@@ -16758,7 +16657,7 @@
     "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
     "recs": [
       {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
@@ -16809,31 +16708,6 @@
     "title": "Extra Geography",
     "tmdb_id": 1528830,
     "year": 2026
-  },
-  "tt34819091": {
-    "age": {
-      "classind": "16",
-      "source": "BR"
-    },
-    "genres": [
-      36,
-      18,
-      10402
-    ],
-    "media_type": "movie",
-    "original_title": "The Testament of Ann Lee",
-    "poster": "/hBGg3IGRM7LM6ydMmDrl8mEx33Y.jpg",
-    "recs": [
-      {
-        "date": "2025-12-24",
-        "outlet": "IndieWire",
-        "rating": "A-",
-        "url": "https://www.indiewire.com/criticism/movies/the-testament-of-ann-lee-movie-review-amanda-seyfried-1235148432/"
-      }
-    ],
-    "title": "The Testament of Ann Lee",
-    "tmdb_id": 1401281,
-    "year": 2025
   },
   "tt34888026": {
     "age": null,
@@ -17656,7 +17530,7 @@
     "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
     "recs": [
       {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026"
@@ -18685,7 +18559,7 @@
     "poster": "/hiIIvVlOuTpyLbKdeuGg5OmQoA0.jpg",
     "recs": [
       {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
@@ -19324,7 +19198,7 @@
             "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.0bee0dbd-b37b-40ea-8be3-6c14500ab2e4&territory=BR",
             "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0bee0dbd-b37b-40ea-8be3-6c14500ab2e4"
           },
-          "price": "29,90 R$",
+          "price": "16,90 R$",
           "provider": "Amazon Video",
           "quality": "_4K",
           "state": "trusted",
@@ -19347,7 +19221,7 @@
             "tvos": "https://tv.apple.com/br/movie/a-ilha-esquecida/umc.cmc.66c2hy95y80yqbhlcv58z84jl?playableId=tvs.sbd.9001%3A6808403213",
             "web": "https://tv.apple.com/br/movie/a-ilha-esquecida/umc.cmc.66c2hy95y80yqbhlcv58z84jl?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6808403213"
           },
-          "price": "29,90 R$",
+          "price": "16,90 R$",
           "provider": "Apple TV Store",
           "quality": "HD",
           "state": "trusted",
@@ -20016,7 +19890,7 @@
     "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
     "recs": [
       {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/artificial-andrew-garfield-luca-guadagnino-sam-altman-open-ai-film-review-2026"
@@ -22244,7 +22118,7 @@
     "poster": "/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
     "recs": [
       {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
@@ -22617,7 +22491,7 @@
     "poster": "/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
     "recs": [
       {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/coward-lukas-dhont-film-review-2026"
