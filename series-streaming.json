@@ -57,7 +57,7 @@
       "Paramount Plus Premium"
     ],
     "urls": {
-      "HBO Max": "https://play.hbomax.com/video/watch/f4f4f29e-c5e8-4e03-a0bf-741f7cca48a8",
+      "HBO Max": "https://play.hbomax.com/video/watch/8374b808-9453-4bec-8d73-a0b08109d44c",
       "Paramount Plus": "https://www.paramountplus.com/shows/south-park/video/Qj3i7Ne_et1UXVtU66Vy_e6II6aofrEg/south-park-cartman-gets-an-anal-probe?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/shows/south-park/video/Qj3i7Ne_et1UXVtU66Vy_e6II6aofrEg/south-park-cartman-gets-an-anal-probe?amp%3Butm_source=publisher"
     },
@@ -3083,7 +3083,7 @@
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/video/watch/f25c5b60-0012-4976-893b-da717648d16a",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.796096b4-41e8-4125-a0d2-3a51dd0be839"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a01ef974-305d-4178-830a-b7d88c89ab78"
     },
     "verified": [
       "HBO Max",
@@ -3781,7 +3781,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UNXQ3W",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G4VUWKN4G",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
@@ -4928,9 +4928,6 @@
       "Sony One Amazon Channel"
     ]
   },
-  "tt4677934": {
-    "providers": []
-  },
   "tt4687880": {
     "providers": [
       "Amazon Prime Video"
@@ -5983,12 +5980,10 @@
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/video/watch/e2b274f6-e893-420e-b5de-d0679f6da70d",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.589a882e-cd40-4fa0-88c0-f3a50cff48be",
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b39f22e5-aa78-4da6-90a9-a07750984ca9",
       "Netflix": "https://www.netflix.com/title/80198137"
     },
     "verified": [
-      "HBO Max",
-      "HBO Max Amazon Channel",
       "Netflix"
     ]
   },

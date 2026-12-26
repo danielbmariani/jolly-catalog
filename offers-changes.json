@@ -1,40 +1,35 @@
 {
- "_generated": "2026-12-25",
- "_previous": "2026-12-24",
+ "_generated": "2026-12-26",
+ "_previous": "2026-12-25",
  "aho": {
   "movies": {
    "in": {},
    "out": {
-    "938553": "Khun Pan 3"
+    "1136867": "O Match Perfeito"
    }
   },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "135165": "How Do They Do It?",
-    "224377": "Harry Potter e a Pedra Filosofal",
-    "261169": "90 Dias Para Casar:  Seguindo Michael e Juliana",
-    "297218": "Chapa e Pintura"
+    "130383": "90 Dias Para Casar:  Seguindo Michael e Juliana",
+    "236070": "Corridas ilegais",
+    "254999": "Hell on Earth: The Verónica Case"
    },
    "out": {
-    "138614": "Tudo Na Panela",
-    "241749": "How Do They Do It?",
-    "261174": "90 Dias Para Casar:  Seguindo Michael e Juliana",
-    "64928": "Chapa e Pintura"
+    "261169": "90 Dias Para Casar:  Seguindo Michael e Juliana",
+    "61019": "Corridas ilegais"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "1035369": "It's Christmas Again",
-    "1081679": "A Primeira Neve do Verão",
-    "999602": "Uma Surpresa de Natal"
+    "786193": "Adeus, Borboleta",
+    "926889": "O Irmão Mais Novo"
    },
    "out": {
-    "33364": "Uma Réstea de Azul",
-    "617366": "Falso Testemunho",
-    "786193": "Adeus, Borboleta"
+    "1824132": "O Irmão Mais Novo",
+    "999602": "Uma Surpresa de Natal"
    }
   },
   "name": "Looke Amazon Channel"
@@ -42,206 +37,202 @@
  "amu": {
   "movies": {
    "in": {
-    "1437696": "A Terra do Meu Pai",
-    "209274": "Ida"
+    "129882": "Amor Fantasma"
    },
-   "out": {}
+   "out": {
+    "1185294": "Amor Fantasma"
+   }
   },
   "name": "MUBI Amazon Channel"
  },
  "cru": {
   "movies": {
-   "in": {},
-   "out": {
+   "in": {
     "723343": "Date A Bullet: Nightmare or Queen"
-   }
+   },
+   "out": {}
   },
   "name": "Crunchyroll"
  },
  "dnp": {
   "movies": {
    "in": {
-    "942400": "Felinos da Tailândia"
+    "1824966": "Disney Parks Magical Christmas Day Parade 2026",
+    "689244": "Pinguins",
+    "896834": "Happier Than Ever: Carta de Amor a Los Angeles"
    },
    "out": {
-    "216904": "Dias de Vinil"
+    "508802": "Pinguins",
+    "853088": "Happier Than Ever: Carta de Amor a Los Angeles",
+    "942400": "Felinos da Tailândia"
    }
   },
   "name": "Disney Plus",
   "shows": {
    "in": {
-    "129900": "Nat Geo Lab Brasil"
+    "129925": "Tesouros Perdidos do Egito"
    },
    "out": {
-    "85919": "Nat Geo Lab Brasil"
+    "87994": "Tesouros Perdidos do Egito"
    }
   }
  },
  "gop": {
   "movies": {
    "in": {
-    "1380415": "A Última Ceia"
+    "20504": "O Livro de Eli",
+    "969492": "Zona de Risco"
    },
-   "out": {}
+   "out": {
+    "1839689": "A Fala da Liberdade da Mulher Moçambicana"
+   }
   },
   "name": "Globoplay",
   "shows": {
-   "in": {},
-   "out": {
-    "79744": "O Novato"
-   }
+   "in": {
+    "88377": "Aquarela do Brasil"
+   },
+   "out": {}
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "1035369": "It's Christmas Again",
-    "1081679": "A Primeira Neve do Verão",
-    "11901": "O Pistoleiro do Diabo",
-    "23908": "Patrulha Sem Nome",
-    "475660": "O Enigma da Rosa",
-    "8879": "Justiceiro Solitário",
-    "999602": "Uma Surpresa de Natal"
-   },
-   "out": {
-    "1235922": "Eu Sou Nevenka",
     "1255788": "O Jardineiro e a Lista da Morte",
-    "33364": "Uma Réstea de Azul",
     "33518": "Alligator - O Jacaré Gigante",
     "372124": "Samba & Jazz",
-    "600184": "O Ninho",
-    "9964": "Carne Humana Precisa-se"
+    "926889": "O Irmão Mais Novo"
+   },
+   "out": {
+    "1824132": "O Irmão Mais Novo",
+    "805473": "A Fenda",
+    "895957": "A Casa Entre Cactos",
+    "999602": "Uma Surpresa de Natal"
    }
   },
   "name": "Looke"
  },
+ "mbi": {
+  "movies": {
+   "in": {
+    "1437696": "A Terra do Meu Pai",
+    "209274": "Ida"
+   },
+   "out": {}
+  },
+  "name": "MUBI"
+ },
  "mxx": {
+  "movies": {
+   "in": {},
+   "out": {
+    "1136867": "O Match Perfeito"
+   }
+  },
   "name": "HBO Max",
   "shows": {
    "in": {
-    "135165": "How Do They Do It?",
-    "224377": "Harry Potter e a Pedra Filosofal",
-    "261169": "90 Dias Para Casar:  Seguindo Michael e Juliana",
-    "297218": "Chapa e Pintura"
+    "130383": "90 Dias Para Casar:  Seguindo Michael e Juliana",
+    "236070": "Corridas ilegais",
+    "254999": "Hell on Earth: The Verónica Case"
    },
    "out": {
-    "138614": "Tudo Na Panela",
-    "241749": "How Do They Do It?",
-    "261174": "90 Dias Para Casar:  Seguindo Michael e Juliana",
-    "64928": "Chapa e Pintura"
+    "261169": "90 Dias Para Casar:  Seguindo Michael e Juliana",
+    "61019": "Corridas ilegais"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1061474": "Superman",
-    "11702": "Assassinos Substitutos",
-    "1395907": "Corações Incompletos",
-    "1704200": "Uma Aposta Desesperada",
-    "1772549": "A Segunda Chance do Primeiro Amor",
-    "361743": "Top Gun: Maverick",
-    "555850": "O Feitiço do Natal",
-    "615777": "Babilônia",
-    "744": "Top Gun - Ases Indomáveis",
-    "9778": "Feliz Acaso"
+    "1214558": "Poder Policial nos EUA",
+    "1322273": "Uma Estrela no Céu",
+    "1579433": "Um Agente de Trazer Por Casa 2"
    },
    "out": {
-    "1065426": "Metro.... In Dino",
-    "1214558": "Poder Policial nos EUA",
-    "227493": "Tatuagem",
-    "477187": "The Inhabitant",
-    "581361": "Vingança",
-    "686002": "Buracos Negros: No Limite do Conhecimento",
-    "746957": "Teste de Paternidade",
-    "77950": "Turbo",
-    "897087": "Herói por Encomenda",
-    "926180": "Amandla",
-    "936622": "Bade Miyan Chote Miyan"
+    "1395907": "Corações Incompletos",
+    "376228": "Audrie & Daisy",
+    "555850": "O Feitiço do Natal"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "129478": "O Rei De Porcelana",
-    "129675": "Todo va a estar bien",
-    "129716": "Porque me visto elegantemente para o amor",
-    "129855": "Signal",
-    "204027": "Em Busca do Unicórnio",
-    "278100": "A Nossa Cidade",
-    "296069": "SEC Football: Um Sábado Qualquer",
-    "38233": "Grachi",
-    "64503": "Vai Que Cola"
+    "126824": "O Show do Patrick Estrela",
+    "131532": "Escola de Monstros",
+    "247453": "Todo Mundo Me Ama",
+    "90180": "Jezabel",
+    "96162": "Itaewon Class"
    },
    "out": {
-    "123491": "Porque me visto elegantemente para o amor",
-    "154822": "Pergunte às Estrelas",
-    "234765": "Todo va a estar bien",
-    "247453": "Todo Mundo Me Ama",
-    "249812": "As Variações de Grimm",
-    "29451": "O Rei De Porcelana",
-    "64840": "Signal",
-    "66776": "Love O2O",
-    "85958": "Resgate em Malibu: A Série"
+    "117023": "Sky Rojo",
+    "210818": "Sue Perkins: Tudo Dentro da Lei",
+    "213635": "Casos de Polícia: O Capítulo de Bihar",
+    "262375": "Long Story Short",
+    "278100": "A Nossa Cidade",
+    "296069": "SEC Football: Um Sábado Qualquer"
    }
   }
+ },
+ "pmp": {
+  "movies": {
+   "in": {},
+   "out": {
+    "1389255": "The Stranger in My Home"
+   }
+  },
+  "name": "Paramount Plus"
  },
  "prv": {
   "movies": {
    "in": {
-    "1081679": "A Primeira Neve do Verão",
-    "11469": "O Cavaleiro Negro",
-    "1284186": "Sacrifício",
-    "13573": "Os Estados Unidos de Leland",
-    "226672": "A Tumba do Dragão",
-    "24951": "Um Natal Mágico",
-    "253344": "Ensina-me o Amor",
-    "261392": "American Ultra: Agentes Improváveis",
-    "28308": "O Corpo",
-    "295964": "À Procura de Uma Estrela",
-    "36773": "O Terceiro Milagre",
-    "411144": "Os Segredos do Castelo",
-    "548392": "Espada de Deus - A Última Cruzada",
-    "59436": "Meia-Noite em Paris",
-    "743417": "Os Rebeldes",
-    "8325": "Na Ponta dos Pés",
-    "91322": "Homens em Conflito",
-    "999602": "Uma Surpresa de Natal"
+    "1035369": "It's Christmas Again",
+    "119278": "A Face da Morte - O Demônio Veste Sorriso",
+    "146541": "O Mistério de Robin Hood",
+    "174316": "Um Caso de Amor",
+    "35320": "Escola da Vida",
+    "429351": "12 Indomáveis",
+    "4612": "Absolon",
+    "52850": "Toast: A História de uma Criança com Fome",
+    "684308": "Era Uma Vez na Ucrânia",
+    "926889": "O Irmão Mais Novo"
    },
    "out": {
-    "1011911": "Molli e Max no Futuro",
-    "1022964": "A Batalha de Natal",
-    "1032194": "The Blind",
-    "1128377": "Na Frieza da Realidade",
-    "113294": "Miúdas a Abrir",
-    "1192396": "Christmas with The Chosen: Holy Night",
-    "12500": "O Regresso do Ninja Americano",
-    "1255192": "Funmilayo Ransome-Kuti",
-    "1269420": "SAVING ONOME",
-    "1450684": "Stigmatized Properties",
-    "146541": "O Mistério de Robin Hood",
-    "23047": "Época das Bruxas",
-    "293449": "Sobre Sete Ondas Verdes Espumantes",
-    "470897": "Estranho Mas Verdade",
-    "549514": "Perdas e Danos",
-    "675327": "O Passageiro Oculto",
-    "842945": "Super Tornado",
-    "956682": "Sinais de Amor"
+    "1291397": "Brasil Visto do Alto",
+    "1824132": "O Irmão Mais Novo",
+    "43754": "Refém Assassino",
+    "590304": "Viver, Amar e Aprender",
+    "59392": "Contraluz",
+    "874705": "Na Mira dos Assassinos",
+    "957176": "Além Da Escuridão",
+    "982752": "Massacre Americano",
+    "991291": "#Sem_Filtro - Noite Sangrenta",
+    "999602": "Uma Surpresa de Natal"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "129437": "Esconde-Esconde Bebê Tubarão",
-    "129855": "Signal",
-    "43200": "Princesas do Mar"
+    "4386": "S.O.S. Malibu",
+    "47711": "O Segredo de Feriha",
+    "90524": "Holey Moley"
    },
    "out": {
-    "113248": "Tom o Caminhão de Reboque",
-    "120667": "Princesas do Mar",
-    "290219": "Esconde-Esconde Bebê Tubarão",
-    "64840": "Signal"
+    "248172": "S.O.S. Malibu",
+    "345259": "Holey Moley",
+    "62137": "Uma Família Real"
    }
   }
+ },
+ "ptv": {
+  "movies": {
+   "in": {
+    "700522": "Deep Web – Desejos Ocultos"
+   },
+   "out": {
+    "1307921": "Deep Web – Desejos Ocultos"
+   }
+  },
+  "name": "Pluto TV"
  }
 }
