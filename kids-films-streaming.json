@@ -1109,10 +1109,7 @@
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.56bf57bc-6f3b-4cec-9d30-6ab7b71f977b"
-    },
-    "verified": [
-      "Amazon Prime Video"
-    ]
+    }
   },
   "127585": {
     "providers": [
@@ -3060,7 +3057,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ES419",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     },
     "verified": [
@@ -4355,11 +4352,7 @@
       "Looke": "https://www.looke.com.br/detalhes/339372",
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.35463d1c-0e54-4d7a-929c-4dfe1f6a0edc",
       "NetMovies": "https://www.netmovies.com.br/filmes/339372"
-    },
-    "verified": [
-      "Looke",
-      "Looke Amazon Channel"
-    ]
+    }
   },
   "587311": {
     "providers": []
@@ -4998,7 +4991,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEQ523",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GX9UQGJ4Z",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7501adcf-3dff-4a06-95e0-f16b73b52406"
     },
     "verified": [
@@ -5737,7 +5730,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GJWU29952",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GG1U2440G",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -6068,7 +6061,6 @@
   "961": {
     "providers": [
       "Artiflix",
-      "Filmzie",
       "JustWatch TV Beta",
       "Looke",
       "NetMovies",
@@ -6076,7 +6068,6 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Filmzie": "https://filmzie.com/content/the-general-1926",
       "Looke": "https://www.looke.com.br/detalhes/43312",
       "NetMovies": "https://www.netmovies.com.br/filmes/43312",
       "Plex": "https://watch.plex.tv/movie/the-general-1926?catalog=1&autoplay=1",

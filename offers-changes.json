@@ -1,238 +1,165 @@
 {
- "_generated": "2026-12-26",
- "_previous": "2026-12-25",
+ "_generated": "2026-12-27",
+ "_previous": "2026-12-26",
  "aho": {
   "movies": {
    "in": {},
    "out": {
-    "1136867": "O Match Perfeito"
+    "522016": "355",
+    "628900": "The Contractor - Mercenário"
    }
   },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "130383": "90 Dias Para Casar:  Seguindo Michael e Juliana",
-    "236070": "Corridas ilegais",
-    "254999": "Hell on Earth: The Verónica Case"
+    "158352": "The Howard Stern Show"
    },
    "out": {
-    "261169": "90 Dias Para Casar:  Seguindo Michael e Juliana",
-    "61019": "Corridas ilegais"
+    "40227": "The Howard Stern Show"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "786193": "Adeus, Borboleta",
-    "926889": "O Irmão Mais Novo"
+    "617366": "Falso Testemunho"
    },
    "out": {
-    "1824132": "O Irmão Mais Novo",
-    "999602": "Uma Surpresa de Natal"
+    "1503187": "Matadores De Aliens Do Espaço Sideral"
    }
   },
   "name": "Looke Amazon Channel"
  },
- "amu": {
-  "movies": {
-   "in": {
-    "129882": "Amor Fantasma"
-   },
-   "out": {
-    "1185294": "Amor Fantasma"
-   }
-  },
-  "name": "MUBI Amazon Channel"
- },
  "cru": {
-  "movies": {
-   "in": {
-    "723343": "Date A Bullet: Nightmare or Queen"
-   },
-   "out": {}
-  },
-  "name": "Crunchyroll"
- },
- "dnp": {
-  "movies": {
-   "in": {
-    "1824966": "Disney Parks Magical Christmas Day Parade 2026",
-    "689244": "Pinguins",
-    "896834": "Happier Than Ever: Carta de Amor a Los Angeles"
-   },
-   "out": {
-    "508802": "Pinguins",
-    "853088": "Happier Than Ever: Carta de Amor a Los Angeles",
-    "942400": "Felinos da Tailândia"
-   }
-  },
-  "name": "Disney Plus",
+  "name": "Crunchyroll",
   "shows": {
    "in": {
-    "129925": "Tesouros Perdidos do Egito"
+    "132310": "Rikei ga Koi ni Ochita no de Shoumei Shite Mita."
    },
    "out": {
-    "87994": "Tesouros Perdidos do Egito"
+    "90999": "Rikei ga Koi ni Ochita no de Shoumei Shite Mita."
    }
   }
  },
- "gop": {
-  "movies": {
+ "dnp": {
+  "name": "Disney Plus",
+  "shows": {
    "in": {
-    "20504": "O Livro de Eli",
-    "969492": "Zona de Risco"
+    "343816": "Animais Excêntricos"
    },
-   "out": {
-    "1839689": "A Fala da Liberdade da Mulher Moçambicana"
-   }
-  },
+   "out": {}
+  }
+ },
+ "gop": {
   "name": "Globoplay",
   "shows": {
    "in": {
-    "88377": "Aquarela do Brasil"
+    "195518": "Saramandaia"
    },
-   "out": {}
+   "out": {
+    "72457": "Saramandaia"
+   }
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "1255788": "O Jardineiro e a Lista da Morte",
-    "33518": "Alligator - O Jacaré Gigante",
-    "372124": "Samba & Jazz",
-    "926889": "O Irmão Mais Novo"
+    "456483": "Violet no Mundo da Fantasia",
+    "9964": "Carne Humana Precisa-se"
    },
    "out": {
-    "1824132": "O Irmão Mais Novo",
-    "805473": "A Fenda",
-    "895957": "A Casa Entre Cactos",
-    "999602": "Uma Surpresa de Natal"
+    "885246": "Skunk - No Limite da Violência",
+    "891644": "Zero"
    }
   },
   "name": "Looke"
  },
- "mbi": {
+ "mxx": {
   "movies": {
    "in": {
-    "1437696": "A Terra do Meu Pai",
-    "209274": "Ida"
+    "887394": "Ghost Adventures: Goldfield Hotel"
    },
    "out": {}
   },
-  "name": "MUBI"
- },
- "mxx": {
-  "movies": {
-   "in": {},
-   "out": {
-    "1136867": "O Match Perfeito"
-   }
-  },
-  "name": "HBO Max",
-  "shows": {
-   "in": {
-    "130383": "90 Dias Para Casar:  Seguindo Michael e Juliana",
-    "236070": "Corridas ilegais",
-    "254999": "Hell on Earth: The Verónica Case"
-   },
-   "out": {
-    "261169": "90 Dias Para Casar:  Seguindo Michael e Juliana",
-    "61019": "Corridas ilegais"
-   }
-  }
+  "name": "HBO Max"
  },
  "nfx": {
   "movies": {
    "in": {
-    "1214558": "Poder Policial nos EUA",
-    "1322273": "Uma Estrela no Céu",
-    "1579433": "Um Agente de Trazer Por Casa 2"
+    "1179380": "Samson Cósmico",
+    "1843733": "The King's Trust: Um Legado Real",
+    "1890343": "NFL Netflix Gameday: Christmas, Bills vs. Broncos",
+    "38321": "Padre",
+    "622855": "Uma Invenção de Natal"
    },
    "out": {
-    "1395907": "Corações Incompletos",
-    "376228": "Audrie & Daisy",
-    "555850": "O Feitiço do Natal"
+    "1382447": "Nayanthara: Beyond the Fairy Tale",
+    "1596008": "A Cidade da Tramoia",
+    "1649887": "Barbara: Na Pele de Shirin David",
+    "564427": "Minha Vida em Marte",
+    "810731": "Porque Me Mataste?"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "126824": "O Show do Patrick Estrela",
-    "131532": "Escola de Monstros",
-    "247453": "Todo Mundo Me Ama",
-    "90180": "Jezabel",
-    "96162": "Itaewon Class"
+    "284169": "Podia ter sido amor",
+    "346893": "GROTESQQQUE",
+    "73265": "Eu Sou Franky"
    },
    "out": {
-    "117023": "Sky Rojo",
-    "210818": "Sue Perkins: Tudo Dentro da Lei",
-    "213635": "Casos de Polícia: O Capítulo de Bihar",
-    "262375": "Long Story Short",
-    "278100": "A Nossa Cidade",
-    "296069": "SEC Football: Um Sábado Qualquer"
+    "131532": "Escola de Monstros",
+    "204027": "Em Busca do Unicórnio",
+    "211664": "Rainhas para Sempre",
+    "86830": "O Sacerdote Impetuoso"
    }
   }
  },
  "pmp": {
-  "movies": {
-   "in": {},
+  "name": "Paramount Plus",
+  "shows": {
+   "in": {
+    "341792": "A Elite: Rangers do Exército Americano"
+   },
    "out": {
-    "1389255": "The Stranger in My Home"
+    "345067": "A Elite: Rangers do Exército Americano"
    }
-  },
-  "name": "Paramount Plus"
+  }
  },
  "prv": {
   "movies": {
    "in": {
-    "1035369": "It's Christmas Again",
+    "293449": "Sobre Sete Ondas Verdes Espumantes",
+    "548756": "Nós somos o calor",
+    "956682": "Sinais de Amor",
+    "957176": "Além Da Escuridão",
+    "991291": "#Sem_Filtro - Noite Sangrenta"
+   },
+   "out": {
+    "1108566": "Calor Mortífero",
     "119278": "A Face da Morte - O Demônio Veste Sorriso",
-    "146541": "O Mistério de Robin Hood",
     "174316": "Um Caso de Amor",
     "35320": "Escola da Vida",
-    "429351": "12 Indomáveis",
-    "4612": "Absolon",
-    "52850": "Toast: A História de uma Criança com Fome",
-    "684308": "Era Uma Vez na Ucrânia",
-    "926889": "O Irmão Mais Novo"
-   },
-   "out": {
-    "1291397": "Brasil Visto do Alto",
-    "1824132": "O Irmão Mais Novo",
-    "43754": "Refém Assassino",
-    "590304": "Viver, Amar e Aprender",
-    "59392": "Contraluz",
-    "874705": "Na Mira dos Assassinos",
-    "957176": "Além Da Escuridão",
-    "982752": "Massacre Americano",
-    "991291": "#Sem_Filtro - Noite Sangrenta",
-    "999602": "Uma Surpresa de Natal"
+    "91322": "Homens em Conflito"
    }
   },
-  "name": "Amazon Prime Video",
-  "shows": {
-   "in": {
-    "4386": "S.O.S. Malibu",
-    "47711": "O Segredo de Feriha",
-    "90524": "Holey Moley"
-   },
-   "out": {
-    "248172": "S.O.S. Malibu",
-    "345259": "Holey Moley",
-    "62137": "Uma Família Real"
-   }
-  }
+  "name": "Amazon Prime Video"
  },
  "ptv": {
   "movies": {
-   "in": {
-    "700522": "Deep Web – Desejos Ocultos"
-   },
+   "in": {},
    "out": {
-    "1307921": "Deep Web – Desejos Ocultos"
+    "29328": "Charlie Chan e o Castelo no Deserto"
    }
   },
-  "name": "Pluto TV"
+  "name": "Pluto TV",
+  "shows": {
+   "in": {
+    "132340": "The Lost Tapes"
+   },
+   "out": {
+    "75334": "The Lost Tapes"
+   }
+  }
  }
 }
