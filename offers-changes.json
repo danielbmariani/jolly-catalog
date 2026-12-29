@@ -1,31 +1,125 @@
 {
- "_generated": "2026-12-28",
- "_previous": "2026-12-27",
+ "_generated": "2026-12-29",
+ "_previous": "2026-12-28",
  "aho": {
   "movies": {
    "in": {
-    "522016": "355",
-    "628900": "The Contractor - Mercenário"
+    "1014950": "O Berçário de Tubarões-Martelo"
    },
    "out": {
-    "520318": "Fátima",
-    "738652": "Copshop - Não Fazemos Prisioneiros"
+    "1167763": "Desaparecidos: As Irmãs Bradley",
+    "628900": "The Contractor - Mercenário",
+    "632617": "Sempre em Frente"
    }
   },
-  "name": "HBO Max Amazon Channel"
+  "name": "HBO Max Amazon Channel",
+  "shows": {
+   "in": {
+    "134378": "Caçadores de Dinossauros",
+    "86777": "Como a Magia É Feita"
+   },
+   "out": {
+    "105881": "Caçadores de Dinossauros",
+    "243741": "Formula Dreams"
+   }
+  }
  },
  "alo": {
   "movies": {
    "in": {
-    "255551": "O Fim e o Princípio"
+    "18666": "Shaolin Contra os Filhos do Sol",
+    "551289": "Verão mortal",
+    "639514": "Tempos de Escuridão",
+    "9794": "Funcionário do Mês"
    },
    "out": {
-    "376166": "Um Instante de Amor"
+    "1010423": "Verão mortal",
+    "11223": "Coma",
+    "512954": "Deixando o Afeganistão",
+    "875487": "Tempos de Escuridão"
    }
   },
   "name": "Looke Amazon Channel"
  },
- "amu": {
+ "bac": {
+  "movies": {
+   "in": {
+    "1510325": "Meu Verão na Sicília",
+    "25566": "Ragtime"
+   },
+   "out": {}
+  },
+  "name": "Belas Artes à La Carte"
+ },
+ "cru": {
+  "name": "Crunchyroll",
+  "shows": {
+   "in": {},
+   "out": {
+    "69239": "ChäoS;Child"
+   }
+  }
+ },
+ "dnp": {
+  "movies": {
+   "in": {
+    "49073": "Igualzinha a Mim",
+    "942400": "Felinos da Tailândia"
+   },
+   "out": {
+    "71886": "O Filme da Minha Vida",
+    "972934": "Igualzinha a Mim"
+   }
+  },
+  "name": "Disney Plus",
+  "shows": {
+   "in": {
+    "134381": "Lost Treasures of the Maya",
+    "134483": "Segredos do Zoológico"
+   },
+   "out": {
+    "86596": "Segredos do Zoológico",
+    "89666": "Lost Treasures of the Maya"
+   }
+  }
+ },
+ "gop": {
+  "movies": {
+   "in": {
+    "1451130": "É Tempo de Amoras"
+   },
+   "out": {}
+  },
+  "name": "Globoplay",
+  "shows": {
+   "in": {},
+   "out": {
+    "121399": "Chapa Quente",
+    "295072": "Guard Dog e Bill Plympton no Brasil",
+    "315243": "Meu Professor, Meu Vício"
+   }
+  }
+ },
+ "lke": {
+  "movies": {
+   "in": {
+    "551289": "Verão mortal",
+    "595149": "Minha Morte",
+    "639514": "Tempos de Escuridão",
+    "684281": "O Matemático",
+    "836213": "Mormaço"
+   },
+   "out": {
+    "1010423": "Verão mortal",
+    "1053993": "A Espera",
+    "1255788": "O Jardineiro e a Lista da Morte",
+    "31657": "O Amargo Regresso",
+    "875487": "Tempos de Escuridão"
+   }
+  },
+  "name": "Looke"
+ },
+ "mbi": {
   "movies": {
    "in": {
     "808482": "The People's Joker",
@@ -33,275 +127,96 @@
    },
    "out": {}
   },
-  "name": "MUBI Amazon Channel"
- },
- "cru": {
-  "name": "Crunchyroll",
-  "shows": {
-   "in": {
-    "341099": "Spirit Circle"
-   },
-   "out": {}
-  }
- },
- "dnp": {
-  "name": "Disney Plus",
-  "shows": {
-   "in": {
-    "336301": "Bleach: Thousand-Year Blood War"
-   },
-   "out": {
-    "340620": "Bleach: Thousand-Year Blood War"
-   }
-  }
- },
- "gop": {
-  "name": "Globoplay",
-  "shows": {
-   "in": {
-    "282339": "Paraíso",
-    "44541": "Além do Horizonte"
-   },
-   "out": {
-    "98960": "Além do Horizonte"
-   }
-  }
- },
- "lke": {
-  "movies": {
-   "in": {
-    "600184": "O Ninho",
-    "692989": "Lorelei - Amores do Passado"
-   },
-   "out": {
-    "684281": "O Matemático",
-    "767350": "De Repente o Amor Acontece"
-   }
-  },
-  "name": "Looke"
+  "name": "MUBI"
  },
  "mxx": {
-  "name": "HBO Max",
-  "shows": {
+  "movies": {
    "in": {},
    "out": {
-    "297024": "Fear Factor - A Casa do Medo",
-    "47997": "The Intruder"
+    "635036": "Dr. Pimple Popper: The 12 Pops of Christmas"
+   }
+  },
+  "name": "HBO Max",
+  "shows": {
+   "in": {
+    "125573": "O Vínculo",
+    "134378": "Caçadores de Dinossauros",
+    "86777": "Como a Magia É Feita"
+   },
+   "out": {
+    "105881": "Caçadores de Dinossauros"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1006724": "Sociedade dos talentos mortos",
-    "1064450": "Cartas na Manga",
-    "1065426": "Metro.... In Dino",
-    "1071806": "Fome de Sucesso",
-    "1073659": "Homens e Pais",
-    "1127211": "O Rei dos Clones",
-    "1128505": "Zoe, Minha Amiga Morta",
-    "1152617": "Untold: A Vergonha do Doping",
-    "1181548": "O Coração do Caçador",
-    "1191611": "Acampamento com a Mamã",
-    "1199400": "Mike Birbiglia: The Old Man and the Pool",
-    "1202235": "O Rei Sem Reino",
-    "1213997": "Criptofraude",
-    "1230407": "Buddy",
-    "1241592": "Khel Khel Mein",
-    "1272166": "Balada de um Pequeno Jogador",
-    "1307078": "O Meu Ano em Oxford",
-    "1310259": "O Preço da Noiva",
-    "1321139": "Doente de Amor",
-    "1321380": "Meu Amor Vai Fazer Você Desaparecer",
-    "1323880": "Alimento de Família",
-    "1382447": "Nayanthara: Beyond the Fairy Tale",
-    "1423024": "The New Yorker: Cem Anos em Revista",
-    "1547050": "Lali: La que le gana al tiempo",
-    "1589248": "O Meu Melhor Amigo, a Namorada Dele e Eu",
-    "1596008": "A Cidade da Tramoia",
-    "1649887": "Barbara: Na Pele de Shirin David",
-    "1751826": "The Best Pares on the Face of the Earth",
-    "227493": "Tatuagem",
-    "376228": "Audrie & Daisy",
-    "406990": "Sete Irmãs",
-    "41109": "Don 2",
-    "467980": "El Hubiera Sí Existe",
-    "474155": "Marc Maron: Too Real",
-    "477187": "The Inhabitant",
-    "533514": "Violet Evergarden - O Filme",
-    "547144": "2,215",
-    "564427": "Minha Vida em Marte",
-    "581361": "Vingança",
-    "610461": "Veinteañera, divorciada y fantástica",
-    "626393": "Uma Noite de Loucos",
-    "634496": "Bate Coração",
-    "634541": "Dança dos Pássaros",
-    "668461": "Slumberland: O Reino dos Sonhos",
-    "686002": "Buracos Negros: No Limite do Conhecimento",
-    "687156": "Secreto e Proibido",
-    "739547": "Telma, o Unicórnio",
-    "744876": "A Maldição do Poço",
-    "746957": "Teste de Paternidade",
-    "783461": "Um Looop Eterno",
-    "785516": "Rua da Humanidade, 8",
-    "785534": "Vidas de Papel",
-    "810731": "Porque Me Mataste?",
-    "868985": "Viva o México!",
-    "895001": "Segredos nas Paredes",
-    "936622": "Bade Miyan Chote Miyan",
-    "960875": "Jaula",
-    "975714": "Colisão",
-    "999087": "A Maldição da Ponte: Ritual"
+    "1601174": "Chelot",
+    "1766439": "Golfinhos Vistos de Perto",
+    "474433": "Cuba e o Cameraman",
+    "823491": "A Origem do Medo",
+    "951470": "Silverton: Cerco Fechado"
    },
    "out": {
-    "1114513": "Não Fales do Mal",
-    "1114926": "A Boa Metade",
-    "114478": "Starship Troopers: Invasion",
-    "1144911": "Despir a Pele",
-    "11509": "Silverado",
-    "11777": "O Génio do Amor",
-    "1217748": "Villains in the Metropolis",
-    "13183": "Watchmen: Os Guardiões",
-    "13279": "Vizinho Suspeito",
-    "14976": "O Casamento de Rachel",
-    "15071": "O Contratado",
-    "1593": "À Noite, no Museu",
-    "181533": "À Noite no Museu: O Segredo do Faraó",
-    "18360": "À Noite, no Museu 2",
-    "1890343": "NFL Netflix Gameday: Christmas, Bills vs. Broncos",
-    "2176": "Casa de vidro",
-    "22787": "Inferno Branco",
-    "228150": "Fúria",
-    "22897": "Amar... é Complicado!",
-    "239573": "Negócios de Ocasião",
-    "245703": "Midnight Special - Poderes Misteriosos",
-    "257445": "Goosebumps: Arrepios",
-    "268896": "Batalha do Pacífico: A Revolta",
-    "281957": "The Revenant: O Renascido",
-    "296099": "Férias",
-    "308453": "O Bronze",
-    "323676": "A Chefe",
-    "337170": "Barry Seal: Traficante Americano",
-    "338967": "Zombieland: Tiro Duplo",
-    "35690": "A Melodia do Adeus",
-    "37141": "Uma Babá Objeto do Desejo",
-    "38365": "Miúdos e Graúdos",
-    "416494": "Status Update: Perfil dos Sonhos",
-    "429617": "Homem-Aranha: Longe de Casa",
-    "438689": "Sibéria",
-    "453201": "15:17 Destino Paris",
-    "455980": "Jogo da Apanhada",
-    "473920": "S.M.A.R.T. Chase: Perseguição Explosiva",
-    "484468": "Le chant du loup - Ameaça em Alto Mar",
-    "4970": "Gothika",
-    "50456": "Hanna",
-    "529426": "Boonie Bears - The Big Shrink",
-    "59859": "Kick-Ass 2: Agora é a Doer",
-    "6114": "Drácula de Bram Stoker",
-    "616": "O Último Samurai",
-    "622855": "Uma Invenção de Natal",
-    "6519": "Os Três Duques",
-    "653522": "O Aplicativo",
-    "6957": "Virgem aos 40 Anos",
-    "6977": "Este País Não É Para Velhos",
-    "711": "Descobrir Forrester",
-    "72190": "WWZ: Guerra Mundial",
-    "811072": "Dois",
-    "892858": "Will You Marry?",
-    "9423": "Vírus",
-    "9522": "Os Fura-Casamentos",
-    "9598": "Um Porquinho Chamado Babe",
-    "9654": "Um Golpe em Itália",
-    "9899": "Os Produtores"
+    "1323880": "Alimento de Família",
+    "35696": "Juwanna Mann",
+    "580175": "Mais Uma Rodada",
+    "581726": "Infinito",
+    "960875": "Jaula"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "113457": "Match Imperfeito",
-    "117184": "Story of My Family!!!",
-    "131532": "Escola de Monstros",
-    "204027": "Em Busca do Unicórnio",
-    "210818": "Sue Perkins: Tudo Dentro da Lei",
-    "211664": "Rainhas para Sempre",
-    "213635": "Casos de Polícia: O Capítulo de Bihar",
-    "247833": "Eternos Rivais: Índia vs. Paquistão",
-    "277010": "Amor sem Idade",
-    "345849": "O Incrível Circo Digital",
-    "51001": "Nada é o que Parece Ser",
-    "57646": "Sol do Mestre",
-    "80793": "Crime Patrol",
-    "85958": "Resgate em Malibu: A Série",
-    "86830": "O Sacerdote Impetuoso"
+    "155795": "Devotion, a Story of Love and Desire",
+    "238843": "Fable",
+    "303214": "Six Kings Slam",
+    "343916": "Pokémon",
+    "63787": "Olhos angelicais"
    },
    "out": {
-    "134667": "Reincarnated as a Sword",
-    "135144": "JAPAN SINKS: People of Hope",
-    "2146": "Boa Sorte!!",
-    "261145": "O Incrível Circo Digital",
-    "284169": "Podia ter sido amor",
-    "346893": "GROTESQQQUE",
-    "60622": "Fargo",
-    "61864": "A Bruxa do Bem",
-    "66310": "StartUp",
-    "67202": "Eastsiders",
-    "68202": "Me Chama de Bruna",
-    "69090": "O Julgamento de Tóquio",
-    "79622": "A Caçada",
-    "87611": "Se eu não tivesse te conhecido",
-    "93522": "Zona de Separação"
+    "131532": "Escola de Monstros",
+    "238959": "Cirurgião do Mal",
+    "57646": "Sol do Mestre",
+    "60572": "Pokémon",
+    "80793": "Crime Patrol"
    }
   }
- },
- "pmp": {
-  "movies": {
-   "in": {},
-   "out": {
-    "1399732": "The iCarly Reunion"
-   }
-  },
-  "name": "Paramount Plus"
  },
  "prv": {
   "movies": {
    "in": {
-    "1450684": "Stigmatized Properties",
-    "456483": "Violet no Mundo da Fantasia",
-    "554972": "Desejo de Justiça",
-    "874705": "Na Mira dos Assassinos"
+    "1136867": "O Match Perfeito",
+    "240745": "Cymbeline",
+    "509585": "7500",
+    "77950": "Turbo",
+    "82992": "Velocidade Furiosa 6"
    },
    "out": {
-    "1068521": "Des-Igualdade: O Filme",
-    "1128505": "Zoe, Minha Amiga Morta",
-    "238215": "O Sapateiro Mágico",
-    "684308": "Era Uma Vez na Ucrânia"
+    "100241": "Eu, Frankenstein",
+    "1450684": "Stigmatized Properties",
+    "874705": "Na Mira dos Assassinos",
+    "956682": "Sinais de Amor",
+    "996154": "Black Lotus - O Caminho da Redenção"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "254730": "Os Octonautas"
+    "343916": "Pokémon"
    },
    "out": {
-    "309136": "Os Octonautas"
+    "60572": "Pokémon"
    }
   }
  },
  "ptv": {
   "movies": {
-   "in": {
-    "480465": "A Batalha das Ardenas - A Última Ofensiva de Hitler"
-   },
-   "out": {
-    "755529": "A Batalha das Ardenas - A Última Ofensiva de Hitler"
-   }
-  },
-  "name": "Pluto TV",
-  "shows": {
    "in": {},
    "out": {
-    "47450": "Into the Badlands"
+    "44363": "Pânico na Neve"
    }
-  }
+  },
+  "name": "Pluto TV"
  }
 }
