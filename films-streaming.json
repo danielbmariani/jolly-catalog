@@ -9,11 +9,9 @@
   },
   "10020": {
     "providers": [
-      "Bloodstream",
       "Disney Plus"
     ],
     "urls": {
-      "Bloodstream": "https://bloodstreamtv.com/show-details/beauty-and-the-beast-1992?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-97babebc-7013-455a-b377-aa3d7a6e79c1"
     }
   },
@@ -85,18 +83,6 @@
     ],
     "urls": {
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f09e5333-12f7-45f2-860e-33f5ecfbc80a"
-    }
-  },
-  "1012201": {
-    "providers": [
-      "Crunchyroll Amazon Channel",
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ],
-    "urls": {
-      "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.467b800e-3262-4857-82b7-ed7a8634cb5b",
-      "HBO Max": "https://play.hbomax.com/show/d04a6306-6237-46a9-85e2-0748ac522036",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.467b800e-3262-4857-82b7-ed7a8634cb5b"
     }
   },
   "101299": {
@@ -2342,7 +2328,7 @@
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144ESES",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144ES419",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-b8b65a37-0205-4771-bd07-24b5c4406034",
       "HBO Max": "https://play.hbomax.com/show/291804e2-d281-4934-97f5-5d305fd845fc",
@@ -2774,7 +2760,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     }
   },
@@ -3041,10 +3027,12 @@
   },
   "1437396": {
     "providers": [
+      "Amazon Prime Video",
       "MGM Plus Amazon Channel",
       "MGM+ Apple TV Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.87e44924-cc77-419f-b7fe-26ae2196cd7a",
       "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.87e44924-cc77-419f-b7fe-26ae2196cd7a"
     }
   },
@@ -3098,7 +3086,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-24ff6801-575d-45d4-a157-e95f4499e161"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-7534d4ac-d936-41cc-a2fb-37af15694964"
     }
   },
   "145": {
@@ -3780,6 +3768,9 @@
     "urls": {
       "Netflix": "https://www.netflix.com/title/82792555"
     }
+  },
+  "1599230": {
+    "providers": []
   },
   "15999": {
     "providers": []
@@ -7924,7 +7915,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ITIT",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     }
   },
@@ -9295,11 +9286,13 @@
   "49026": {
     "providers": [
       "HBO Max",
-      "HBO Max Amazon Channel"
+      "HBO Max Amazon Channel",
+      "Universal+ Amazon Channel"
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/6ce5965d-cdb2-4f9c-b22b-ae7a091d95a8",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6f7-7781-df4e-60bf-d24b8365b375"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6f7-7781-df4e-60bf-d24b8365b375",
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9a2629b2-e572-4f4d-b2bf-ff2766c82132"
     }
   },
   "49047": {
@@ -11951,7 +11944,12 @@
     }
   },
   "74689": {
-    "providers": []
+    "providers": [
+      "Filmzie"
+    ],
+    "urls": {
+      "Filmzie": "https://filmzie.com/content/mon-oncle-antoine"
+    }
   },
   "747": {
     "providers": [
@@ -12097,7 +12095,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-154b2e5c-fbe7-49b7-b6be-fd0e6c75651f"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-e6ef640e-787e-4477-aba4-9e05925ebac2"
     }
   },
   "767": {
@@ -13662,7 +13660,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUE5537",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GEVUZXXKX",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -14197,7 +14195,6 @@
   "961": {
     "providers": [
       "Artiflix",
-      "Filmzie",
       "JustWatch TV Beta",
       "Looke",
       "NetMovies",
@@ -14205,7 +14202,6 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Filmzie": "https://filmzie.com/content/the-general-1926",
       "Looke": "https://www.looke.com.br/detalhes/43312",
       "NetMovies": "https://www.netmovies.com.br/filmes/43312",
       "Plex": "https://watch.plex.tv/movie/the-general-1926?catalog=1&autoplay=1",

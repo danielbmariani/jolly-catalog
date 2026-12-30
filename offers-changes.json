@@ -1,42 +1,72 @@
 {
- "_generated": "2026-12-29",
- "_previous": "2026-12-28",
+ "_generated": "2026-12-30",
+ "_previous": "2026-12-29",
  "aho": {
   "movies": {
    "in": {
-    "1014950": "O Berçário de Tubarões-Martelo"
+    "11237": "Anacondas: Em Busca da Orquídea Maldita",
+    "1315100": "O Berçário de Tubarões-Martelo",
+    "13279": "Vizinho Suspeito",
+    "1422682": "Teoria do Caos",
+    "43959": "Soul Surfer - Coragem de Viver",
+    "520318": "Fátima",
+    "62838": "Ano Novo, Vida Nova!",
+    "628900": "The Contractor - Mercenário",
+    "632065": "Uma Festa de Arromba",
+    "641940": "Lockout - Máxima Segurança",
+    "738652": "Copshop - Não Fazemos Prisioneiros",
+    "938553": "Khun Pan 3",
+    "94329": "The Raid: Redenção"
    },
    "out": {
-    "1167763": "Desaparecidos: As Irmãs Bradley",
-    "628900": "The Contractor - Mercenário",
-    "632617": "Sempre em Frente"
+    "1014950": "O Berçário de Tubarões-Martelo",
+    "1058588": "O Hóspede Oculto",
+    "1075175": "How to Have Sex - A Primeira Vez",
+    "12912": "Teoria do Caos",
+    "1518193": "Lively vs Baldoni: Escândalo em Hollywood",
+    "626735": "Dog: A Aventura de Uma Vida"
    }
   },
   "name": "HBO Max Amazon Channel",
   "shows": {
    "in": {
-    "134378": "Caçadores de Dinossauros",
-    "86777": "Como a Magia É Feita"
+    "220039": "Batalha dos Cozinheiros"
    },
    "out": {
-    "105881": "Caçadores de Dinossauros",
-    "243741": "Formula Dreams"
+    "107233": "Invasor de Sonhos",
+    "131892": "Quem Está a Teu Lado",
+    "156059": "Odo",
+    "201596": "A Produtora",
+    "215385": "Horóscopo do Amor",
+    "243691": "Influencer Por Acidente",
+    "249822": "Malditos",
+    "253832": "Taylor Swift vs Scooter Braun: Bad Blood",
+    "254999": "Hell on Earth: The Verónica Case",
+    "270897": "Batalha dos Cozinheiros",
+    "272393": "A Mente do Poder",
+    "282925": "Naked and Afraid Spain",
+    "283393": "Paul American",
+    "286702": "O Inferno das Mulheres",
+    "286960": "A Rabina",
+    "292171": "Agora ou Nunca: FC Montfermeil",
+    "295144": "Rubiales vs Hermoso: O Beijo da Copa do Mundo",
+    "300926": "Anatomia do Caos",
+    "306355": "Jasmine",
+    "312073": "Banksters",
+    "323979": "Os Topuria",
+    "64608": "Kim vs Kanye: O Divórcio do Século"
    }
   }
  },
  "alo": {
   "movies": {
    "in": {
-    "18666": "Shaolin Contra os Filhos do Sol",
-    "551289": "Verão mortal",
-    "639514": "Tempos de Escuridão",
-    "9794": "Funcionário do Mês"
+    "1035057": "O Assalto de Nossas Vidas",
+    "1149137": "Lampo: O Cão Viajante"
    },
    "out": {
-    "1010423": "Verão mortal",
-    "11223": "Coma",
-    "512954": "Deixando o Afeganistão",
-    "875487": "Tempos de Escuridão"
+    "18666": "Shaolin Contra os Filhos do Sol",
+    "835767": "Minha Arma Era a Lei"
    }
   },
   "name": "Looke Amazon Channel"
@@ -44,179 +74,192 @@
  "bac": {
   "movies": {
    "in": {
-    "1510325": "Meu Verão na Sicília",
-    "25566": "Ragtime"
+    "2264": "Lola (1981)"
    },
    "out": {}
   },
   "name": "Belas Artes à La Carte"
  },
- "cru": {
-  "name": "Crunchyroll",
-  "shows": {
-   "in": {},
-   "out": {
-    "69239": "ChäoS;Child"
-   }
-  }
- },
  "dnp": {
   "movies": {
    "in": {
-    "49073": "Igualzinha a Mim",
-    "942400": "Felinos da Tailândia"
+    "1516232": "The Radiator Springs 500½",
+    "6589": "Underdog — O Super-Cão"
    },
    "out": {
-    "71886": "O Filme da Minha Vida",
-    "972934": "Igualzinha a Mim"
+    "286189": "The Radiator Springs 500½",
+    "983631": "Underdog — O Super-Cão"
    }
   },
   "name": "Disney Plus",
   "shows": {
    "in": {
-    "134381": "Lost Treasures of the Maya",
-    "134483": "Segredos do Zoológico"
+    "135379": "Segredos do Zoológico",
+    "135922": "OS SEGREDOS POR TRÁS DA SEGUNDA GUERRA MUNDIAL",
+    "341667": "Os Sonhos e Memórias de Lilas",
+    "61740": "A Abelha Maia (3D)"
    },
    "out": {
-    "86596": "Segredos do Zoológico",
-    "89666": "Lost Treasures of the Maya"
+    "134483": "Segredos do Zoológico",
+    "93191": "OS SEGREDOS POR TRÁS DA SEGUNDA GUERRA MUNDIAL"
    }
   }
  },
  "gop": {
-  "movies": {
-   "in": {
-    "1451130": "É Tempo de Amoras"
-   },
-   "out": {}
-  },
   "name": "Globoplay",
   "shows": {
-   "in": {},
+   "in": {
+    "135394": "A Corrida das Vacinas",
+    "137164": "As Fabulosas Aventuras dos Freak Brothers",
+    "45759": "Renascer"
+   },
    "out": {
-    "121399": "Chapa Quente",
-    "295072": "Guard Dog e Bill Plympton no Brasil",
-    "315243": "Meu Professor, Meu Vício"
+    "122884": "A Corrida das Vacinas",
+    "222829": "Enciclopédia OFF",
+    "223365": "Renascer"
    }
   }
  },
  "lke": {
   "movies": {
    "in": {
-    "551289": "Verão mortal",
-    "595149": "Minha Morte",
-    "639514": "Tempos de Escuridão",
-    "684281": "O Matemático",
-    "836213": "Mormaço"
+    "1035057": "O Assalto de Nossas Vidas",
+    "1149137": "Lampo: O Cão Viajante",
+    "517024": "Pânico nas Alturas"
    },
    "out": {
-    "1010423": "Verão mortal",
-    "1053993": "A Espera",
-    "1255788": "O Jardineiro e a Lista da Morte",
-    "31657": "O Amargo Regresso",
-    "875487": "Tempos de Escuridão"
+    "1170574": "Borderline - Relação Obsessiva",
+    "595149": "Minha Morte",
+    "684281": "O Matemático"
    }
   },
   "name": "Looke"
  },
  "mbi": {
   "movies": {
-   "in": {
-    "808482": "The People's Joker",
-    "832189": "The Year of the Everlasting Storm"
-   },
-   "out": {}
+   "in": {},
+   "out": {
+    "914206": "A Besta"
+   }
   },
   "name": "MUBI"
  },
  "mxx": {
   "movies": {
-   "in": {},
+   "in": {
+    "11237": "Anacondas: Em Busca da Orquídea Maldita",
+    "1315100": "O Berçário de Tubarões-Martelo",
+    "13279": "Vizinho Suspeito",
+    "1422682": "Teoria do Caos",
+    "43959": "Soul Surfer - Coragem de Viver",
+    "62838": "Ano Novo, Vida Nova!",
+    "632065": "Uma Festa de Arromba",
+    "641940": "Lockout - Máxima Segurança"
+   },
    "out": {
-    "635036": "Dr. Pimple Popper: The 12 Pops of Christmas"
+    "1058588": "O Hóspede Oculto",
+    "1075175": "How to Have Sex - A Primeira Vez",
+    "1167763": "Desaparecidos: As Irmãs Bradley",
+    "12912": "Teoria do Caos",
+    "1518193": "Lively vs Baldoni: Escândalo em Hollywood",
+    "938553": "Khun Pan 3"
    }
   },
   "name": "HBO Max",
   "shows": {
    "in": {
-    "125573": "O Vínculo",
-    "134378": "Caçadores de Dinossauros",
-    "86777": "Como a Magia É Feita"
+    "220039": "Batalha dos Cozinheiros"
    },
    "out": {
-    "105881": "Caçadores de Dinossauros"
+    "107233": "Invasor de Sonhos",
+    "125118": "García!",
+    "125573": "O Vínculo",
+    "131892": "Quem Está a Teu Lado",
+    "156059": "Odo",
+    "201596": "A Produtora",
+    "202246": "Como Mandar Tudo à Merda",
+    "202247": "FBOY Island Espanha",
+    "215385": "Horóscopo do Amor",
+    "219600": "Espião/Mestre",
+    "222322": "Frangos sem Cabeça",
+    "222892": "Bring Back Alice",
+    "236809": "O Aroma do Tempo",
+    "243691": "Influencer Por Acidente",
+    "243741": "Formula Dreams",
+    "249822": "Malditos",
+    "253832": "Taylor Swift vs Scooter Braun: Bad Blood",
+    "254999": "Hell on Earth: The Verónica Case",
+    "270897": "Batalha dos Cozinheiros",
+    "272393": "A Mente do Poder",
+    "282925": "Naked and Afraid Spain",
+    "283393": "Paul American",
+    "286702": "O Inferno das Mulheres",
+    "286960": "A Rabina",
+    "292171": "Agora ou Nunca: FC Montfermeil",
+    "295144": "Rubiales vs Hermoso: O Beijo da Copa do Mundo",
+    "300926": "Anatomia do Caos",
+    "306355": "Jasmine",
+    "312073": "Banksters",
+    "323979": "Os Topuria",
+    "64608": "Kim vs Kanye: O Divórcio do Século",
+    "83090": "Folclore"
    }
   }
  },
  "nfx": {
   "movies": {
    "in": {
-    "1601174": "Chelot",
-    "1766439": "Golfinhos Vistos de Perto",
-    "474433": "Cuba e o Cameraman",
-    "823491": "A Origem do Medo",
-    "951470": "Silverton: Cerco Fechado"
+    "800937": "Finalmente, Finalista"
    },
    "out": {
-    "1323880": "Alimento de Família",
-    "35696": "Juwanna Mann",
-    "580175": "Mais Uma Rodada",
-    "581726": "Infinito",
-    "960875": "Jaula"
+    "581361": "Vingança"
    }
   },
   "name": "Netflix",
   "shows": {
    "in": {
-    "155795": "Devotion, a Story of Love and Desire",
-    "238843": "Fable",
-    "303214": "Six Kings Slam",
-    "343916": "Pokémon",
-    "63787": "Olhos angelicais"
+    "240942": "A traição vem de casa",
+    "262375": "Long Story Short",
+    "344317": "Sob Influência: A Coreia das Drogas",
+    "346893": "GROTESQQQUE",
+    "84896": "AJ and the Queen",
+    "93781": "Sombras da Guerra"
    },
    "out": {
-    "131532": "Escola de Monstros",
-    "238959": "Cirurgião do Mal",
-    "57646": "Sol do Mestre",
-    "60572": "Pokémon",
-    "80793": "Crime Patrol"
+    "155795": "Devotion, a Story of Love and Desire",
+    "214994": "Bitch X Rich",
+    "247670": "Coração de Vidro",
+    "36327": "A MULHER IDEAL",
+    "63787": "Olhos angelicais",
+    "97009": "The Disastrous Life of Saiki K.: Reawakened"
    }
   }
  },
  "prv": {
   "movies": {
    "in": {
-    "1136867": "O Match Perfeito",
-    "240745": "Cymbeline",
-    "509585": "7500",
-    "77950": "Turbo",
-    "82992": "Velocidade Furiosa 6"
+    "1035057": "O Assalto de Nossas Vidas",
+    "1149137": "Lampo: O Cão Viajante",
+    "1437396": "Sua Mãe, Sua Mãe, Sua Mãe",
+    "1587351": "Verão da Lata",
+    "874705": "Na Mira dos Assassinos"
    },
    "out": {
-    "100241": "Eu, Frankenstein",
-    "1450684": "Stigmatized Properties",
-    "874705": "Na Mira dos Assassinos",
-    "956682": "Sinais de Amor",
-    "996154": "Black Lotus - O Caminho da Redenção"
+    "1649758": "Vale-Refeição",
+    "222936": "Aloha",
+    "253344": "Ensina-me o Amor",
+    "509585": "7500",
+    "8997": "O Homem Sem Sombra 2"
    }
   },
   "name": "Amazon Prime Video",
   "shows": {
    "in": {
-    "343916": "Pokémon"
+    "70824": "A Menina",
+    "73640": "La Esclava Blanca",
+    "97755": "La nocturna"
    },
-   "out": {
-    "60572": "Pokémon"
-   }
+   "out": {}
   }
- },
- "ptv": {
-  "movies": {
-   "in": {},
-   "out": {
-    "44363": "Pânico na Neve"
-   }
-  },
-  "name": "Pluto TV"
  }
 }

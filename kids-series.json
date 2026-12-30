@@ -3995,33 +3995,8 @@
         "year": 2018
       }
     ],
-    "offers": [
-      {
-        "audio": [],
-        "audio_pt": null,
-        "channel": null,
-        "host": null,
-        "kind": "included",
-        "links": {
-          "android": "https://www.netflix.com/watch/80052546",
-          "androidtv": "intent://www.netflix.com/watch/80049903#Intent;launchFlags=0x00800000;scheme=https;package=com.netflix.ninja;S.source=30;end",
-          "tvos": "nflx://www.netflix.com/watch/80049903?source=topshelf",
-          "web": "https://www.netflix.com/title/80049903"
-        },
-        "price": null,
-        "provider": "Netflix",
-        "quality": "SD",
-        "state": "verified",
-        "sub_pt": null,
-        "tech": "netflix",
-        "until": null
-      }
-    ],
     "poster": "/grFWAAeKAzJv0ofYNt8g2TcLwey.jpg",
     "providers": [
-      "Netflix"
-    ],
-    "providers_verified": [
       "Netflix"
     ],
     "status": "ended",
@@ -4988,30 +4963,6 @@
     ],
     "offers": [
       {
-        "audio": [
-          "en",
-          "es",
-          "pt"
-        ],
-        "audio_pt": true,
-        "channel": null,
-        "host": null,
-        "kind": "included",
-        "links": {
-          "android": "https://play.hbomax.com/video/watch/76a10f90-d68f-4ec1-9315-5e102a3089f9",
-          "androidtv": "intent://play.hbomax.com/video/watch/76a10f90-d68f-4ec1-9315-5e102a3089f9?utm_source=universal_search#Intent;launchFlags=0x00800000;scheme=https;end",
-          "tvos": "https://play.hbomax.com/video/watch/76a10f90-d68f-4ec1-9315-5e102a3089f9?utm_source=universal_search",
-          "web": "https://play.hbomax.com/video/watch/76a10f90-d68f-4ec1-9315-5e102a3089f9"
-        },
-        "price": null,
-        "provider": "HBO Max",
-        "quality": "HD",
-        "state": "verified",
-        "sub_pt": true,
-        "tech": "max",
-        "until": "2026-12-30"
-      },
-      {
         "audio": [],
         "audio_pt": null,
         "channel": null,
@@ -5030,41 +4981,11 @@
         "sub_pt": null,
         "tech": "shahidvip",
         "until": null
-      },
-      {
-        "audio": [
-          "en",
-          "es",
-          "pt"
-        ],
-        "audio_pt": true,
-        "channel": "HBO Max",
-        "host": "Prime Video",
-        "kind": "channel",
-        "links": {
-          "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.602c64d0-a563-480d-b3b2-df0996dac06d",
-          "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.602c64d0-a563-480d-b3b2-df0996dac06d&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-          "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.602c64d0-a563-480d-b3b2-df0996dac06d&territory=BR",
-          "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.602c64d0-a563-480d-b3b2-df0996dac06d"
-        },
-        "price": null,
-        "provider": "HBO Max Amazon Channel",
-        "quality": "HD",
-        "state": "verified",
-        "sub_pt": true,
-        "tech": "amazonhbomax",
-        "until": "2026-12-30"
       }
     ],
     "poster": "/o6Uom6mVkHJsghzMFuFA3W6Kc5l.jpg",
     "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel",
       "Shahid VIP"
-    ],
-    "providers_verified": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
     ],
     "status": "returning",
     "title": "Odo",
@@ -8785,10 +8706,10 @@
         "host": null,
         "kind": "included",
         "links": {
-          "android": "https://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7",
-          "androidtv": "intent://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7#Intent;launchFlags=0x00800000;scheme=https;end",
-          "tvos": "https://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7",
-          "web": "https://www.disneyplus.com/browse/entity-626e02ea-e139-4f45-995a-6856848d0f2f"
+          "android": "https://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0",
+          "androidtv": "intent://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0#Intent;launchFlags=0x00800000;scheme=https;end",
+          "tvos": "https://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0",
+          "web": "https://www.disneyplus.com/browse/entity-25405af5-cf5d-41fe-b5de-20c2f080571b"
         },
         "price": null,
         "provider": "Disney Plus",

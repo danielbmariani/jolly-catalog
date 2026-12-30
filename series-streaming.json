@@ -710,7 +710,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GK9U353V4",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GY79X321R",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd4b5aab-b901-4620-abc7-a476190a00ef"
     },
     "verified": [
@@ -3078,15 +3078,12 @@
   },
   "tt22325698": {
     "providers": [
-      "HBO Max",
       "HBO Max Amazon Channel"
     ],
     "urls": {
-      "HBO Max": "https://play.hbomax.com/video/watch/f25c5b60-0012-4976-893b-da717648d16a",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a01ef974-305d-4178-830a-b7d88c89ab78"
     },
     "verified": [
-      "HBO Max",
       "HBO Max Amazon Channel"
     ]
   },
@@ -3784,7 +3781,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GWDU7V1ZV",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G0DUMG7EX",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
@@ -4514,18 +4511,7 @@
     ]
   },
   "tt36217717": {
-    "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ],
-    "urls": {
-      "HBO Max": "https://play.hbomax.com/video/watch/c66b752a-237d-43b7-a4fc-13197392281d",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e3162c79-173f-40e1-a540-cd3d294cd9e1"
-    },
-    "verified": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ]
+    "providers": []
   },
   "tt36303968": {
     "providers": [
@@ -4559,18 +4545,7 @@
     "providers": []
   },
   "tt36774488": {
-    "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ],
-    "urls": {
-      "HBO Max": "https://play.hbomax.com/video/watch/76869e13-9b1a-441a-9eff-4dda0989f0ca",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5a551e15-41b4-4e88-a7ca-f02289fbf451"
-    },
-    "verified": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ]
+    "providers": []
   },
   "tt3697842": {
     "providers": []
@@ -4839,20 +4814,6 @@
   },
   "tt4378376": {
     "providers": []
-  },
-  "tt4406178": {
-    "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ],
-    "urls": {
-      "HBO Max": "https://play.hbomax.com/video/watch/d598abd3-d30a-4f46-83a5-4c70b8048908",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b7bf089b-0f11-4145-8092-7e28f6fd9290"
-    },
-    "verified": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ]
   },
   "tt4419214": {
     "providers": []
@@ -5391,7 +5352,7 @@
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/video/watch/e42d6291-6560-4528-b68e-a96a9c23b357",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f61dda2f-0f8b-4f5a-8d53-9db83d388de9"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fcb66d61-f959-1d30-7c8b-64824be29d19"
     },
     "verified": [
       "HBO Max",
@@ -5983,12 +5944,10 @@
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/video/watch/e2b274f6-e893-420e-b5de-d0679f6da70d",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f968ed59-8fa2-4525-bf28-830f08ab95ee",
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b39f22e5-aa78-4da6-90a9-a07750984ca9",
       "Netflix": "https://www.netflix.com/title/80198137"
     },
     "verified": [
-      "HBO Max",
-      "HBO Max Amazon Channel",
       "Netflix"
     ]
   },
