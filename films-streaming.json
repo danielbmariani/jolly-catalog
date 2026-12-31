@@ -85,6 +85,18 @@
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f09e5333-12f7-45f2-860e-33f5ecfbc80a"
     }
   },
+  "1012201": {
+    "providers": [
+      "Crunchyroll Amazon Channel",
+      "HBO Max",
+      "HBO Max Amazon Channel"
+    ],
+    "urls": {
+      "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.467b800e-3262-4857-82b7-ed7a8634cb5b",
+      "HBO Max": "https://play.hbomax.com/show/d04a6306-6237-46a9-85e2-0748ac522036",
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.467b800e-3262-4857-82b7-ed7a8634cb5b"
+    }
+  },
   "101299": {
     "providers": [
       "Amazon Prime Video",
@@ -2287,7 +2299,7 @@
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
     }
   },
   "1303336": {
@@ -2328,7 +2340,7 @@
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144ES419",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144FRFR",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-b8b65a37-0205-4771-bd07-24b5c4406034",
       "HBO Max": "https://play.hbomax.com/show/291804e2-d281-4934-97f5-5d305fd845fc",
@@ -2450,6 +2462,7 @@
   },
   "13475": {
     "providers": [
+      "Amazon Prime Video",
       "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
@@ -2457,6 +2470,7 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c4e3c748-4e10-469e-9ca7-495e0a68d105",
       "Netflix": "https://www.netflix.com/title/70101276",
       "Paramount Plus": "https://www.paramountplus.com/movies/star-trek/sAGyRO0VWcwjb4VEZ9MZSpQ43Dq4x2_U?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/star-trek/sAGyRO0VWcwjb4VEZ9MZSpQ43Dq4x2_U?amp%3Butm_source=publisher",
@@ -2760,7 +2774,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     }
   },
@@ -3212,14 +3226,7 @@
     }
   },
   "1464883": {
-    "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ],
-    "urls": {
-      "HBO Max": "https://play.hbomax.com/show/2453f59b-c9a1-49a1-8ed7-a78ba6547784",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.60729381-5765-4028-9ef1-a9e73b47a3af"
-    }
+    "providers": []
   },
   "1465063": {
     "providers": []
@@ -4310,12 +4317,14 @@
   },
   "180": {
     "providers": [
+      "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel",
       "Disney Plus",
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4947b37c-a722-4e64-8d8e-e399b3b61ec2",
       "Apple TV": "https://tv.apple.com/br/movie/minority-report---a-nova-lei/umc.cmc.4e8pvt0eezl2rnq71x4nx3atn?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
       "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cab96ec2-d16f-62b5-f6e6-aa10a07333a9",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-d7a33237-f308-4e2f-b453-2f2b85cea651",
@@ -4323,12 +4332,7 @@
     }
   },
   "1802": {
-    "providers": [
-      "Reserva Imovision Amazon Channel"
-    ],
-    "urls": {
-      "Reserva Imovision Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e1ab70cf-4422-448c-a534-7debd195da4a"
-    }
+    "providers": []
   },
   "18030": {
     "providers": [
@@ -5443,6 +5447,7 @@
   },
   "238": {
     "providers": [
+      "Amazon Prime Video",
       "Arte Amazon Channel",
       "Oldflix",
       "Paramount Plus",
@@ -5450,6 +5455,7 @@
       "Paramount+ Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.468f8466-d958-4e43-82bd-4375149d48a8",
       "Arte Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.468f8466-d958-4e43-82bd-4375149d48a8",
       "Oldflix": "https://www.oldflix.com.br/title/play/58f67c6f7b472126a880ae03",
       "Paramount Plus": "https://www.paramountplus.com/movies/godfather/gUufhVPlJy5i5HLTbS8li1LruEeMH_3x?amp%3Butm_source=publisher",
@@ -5496,18 +5502,25 @@
   },
   "240": {
     "providers": [
+      "Amazon Prime Video",
       "Paramount Plus",
       "Paramount Plus Premium",
       "Paramount+ Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c4a9f6db-167c-7b3a-b6cc-870ac83848d3",
       "Paramount Plus": "https://www.paramountplus.com/movies/godfather-part-ii/FG3ZeSyi6NHEwpuwxqWgrdIGqGemzxNI?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/godfather-part-ii/FG3ZeSyi6NHEwpuwxqWgrdIGqGemzxNI?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c4a9f6db-167c-7b3a-b6cc-870ac83848d3"
     }
   },
   "241": {
-    "providers": []
+    "providers": [
+      "Amazon Prime Video"
+    ],
+    "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fea9f789-03d9-924e-157f-05b8e08164e0"
+    }
   },
   "24106": {
     "providers": []
@@ -5907,9 +5920,11 @@
   },
   "262": {
     "providers": [
+      "Amazon Prime Video",
       "Telecine Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.51a4d537-f38e-4319-a4e8-ea081f439f62",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.51a4d537-f38e-4319-a4e8-ea081f439f62"
     }
   },
@@ -6979,13 +6994,11 @@
   },
   "309809": {
     "providers": [
-      "Amazon Prime Video",
       "Globoplay",
       "Netflix",
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.babbb5aa-4e40-c5b9-bbc9-c1cf320b696b",
       "Globoplay": "https://globoplay.globo.com/o-pequeno-principe-o-filme/t/gtktqxS9h1/",
       "Netflix": "https://www.netflix.com/title/80057578",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.babbb5aa-4e40-c5b9-bbc9-c1cf320b696b"
@@ -7670,6 +7683,7 @@
   },
   "361743": {
     "providers": [
+      "Disney Plus",
       "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
@@ -7677,6 +7691,7 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-85a3d59f-247f-45aa-9647-7c4a03bbbb25",
       "Netflix": "https://www.netflix.com/title/81198910",
       "Paramount Plus": "https://www.paramountplus.com/movies/top-gun-maverick/jOoM3HucCACLyhwV_WxUGuUzZFVeZIqZ?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/top-gun-maverick/jOoM3HucCACLyhwV_WxUGuUzZFVeZIqZ?amp%3Butm_source=publisher",
@@ -7915,7 +7930,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ITIT",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     }
   },
@@ -8501,9 +8516,6 @@
       "NetMovies": "https://www.netmovies.com.br/filmes/43275",
       "Plex": "https://watch.plex.tv/movie/gullivers-travels-1939?catalog=1&autoplay=1"
     }
-  },
-  "42522": {
-    "providers": []
   },
   "42536": {
     "providers": [
@@ -9109,12 +9121,10 @@
   },
   "47104": {
     "providers": [
-      "Reserva Imovision",
-      "Reserva Imovision Amazon Channel"
+      "Reserva Imovision"
     ],
     "urls": {
-      "Reserva Imovision": "https://reservaimovision.com.br/programs/atraves-das-oliveiras",
-      "Reserva Imovision Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bf2c54b-9da4-48a1-976a-9480363c6673"
+      "Reserva Imovision": "https://reservaimovision.com.br/programs/atraves-das-oliveiras"
     }
   },
   "471880": {
@@ -9439,11 +9449,9 @@
   },
   "499": {
     "providers": [
-      "Reserva Imovision Amazon Channel",
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Reserva Imovision Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.00f81c4a-3211-4478-8b09-e540ec559b37",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.00f81c4a-3211-4478-8b09-e540ec559b37"
     }
   },
@@ -9785,9 +9793,6 @@
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.50bb2002-7170-bcad-afe5-e733c94d80a5",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.50bb2002-7170-bcad-afe5-e733c94d80a5"
     }
-  },
-  "530": {
-    "providers": []
   },
   "530079": {
     "providers": []
@@ -10617,7 +10622,7 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.18020ca2-6414-4515-a842-b5c68ba79e51"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3504672f-1070-400f-a088-26c496b02b3b"
     }
   },
   "59990": {
@@ -10768,12 +10773,7 @@
     "providers": []
   },
   "614587": {
-    "providers": [
-      "Amazon Prime Video"
-    ],
-    "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ba13a945-f10e-4e0f-b71d-0d26ef54fc3a"
-    }
+    "providers": []
   },
   "614930": {
     "providers": [
@@ -10848,9 +10848,11 @@
   },
   "621": {
     "providers": [
+      "Amazon Prime Video",
       "Oldflix"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.349b8bb8-b58a-4851-a802-1c191956d704",
       "Oldflix": "https://www.oldflix.com.br/title/play/58ed36b7d5a0d11a848b5db3"
     }
   },
@@ -11052,9 +11054,11 @@
   },
   "644": {
     "providers": [
+      "Amazon Prime Video",
       "Netflix"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bea9f74c-955d-9d62-4b8f-bffbd1017d09",
       "Netflix": "https://www.netflix.com/title/60020748"
     }
   },
@@ -11309,11 +11313,13 @@
   },
   "667538": {
     "providers": [
+      "Amazon Prime Video",
       "Paramount Plus",
       "Paramount Plus Premium",
       "Paramount+ Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.efd4fe0d-f2ed-445d-b220-ff3fa792a565",
       "Paramount Plus": "https://www.paramountplus.com/movies/transformers-rise-of-the-beasts/_M3L00j_6hKtfNx0uNFwNKrP8K_2ydeJ?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/transformers-rise-of-the-beasts/_M3L00j_6hKtfNx0uNFwNKrP8K_2ydeJ?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.efd4fe0d-f2ed-445d-b220-ff3fa792a565"
@@ -11845,7 +11851,7 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b5b20e43-0ea9-4246-ad32-821f6c7f4240",
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e328e53c-1ff5-4ff6-8136-5115fcd422ef",
       "HBO Max": "https://play.hbomax.com/show/c95090ba-cc58-4371-b427-c10a86a08859",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b5b20e43-0ea9-4246-ad32-821f6c7f4240",
       "Netflix": "https://www.netflix.com/title/70100721",
@@ -12611,8 +12617,6 @@
       "Crunchyroll",
       "Crunchyroll Amazon Channel",
       "Disney Plus",
-      "HBO Max",
-      "HBO Max Amazon Channel",
       "Netflix"
     ],
     "urls": {
@@ -12620,8 +12624,6 @@
       "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00194450PLPL",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ac388135-ac50-4c7b-9116-df2bf4a0b2f3",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-7c74ce17-ce8d-42d7-b2b5-afc0db501194",
-      "HBO Max": "https://play.hbomax.com/show/da7272bf-89a9-4eab-80ef-88c4b6ba705c",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ac388135-ac50-4c7b-9116-df2bf4a0b2f3",
       "Netflix": "https://www.netflix.com/title/81602834"
     }
   },
@@ -13169,11 +13171,13 @@
   },
   "857": {
     "providers": [
+      "Disney Plus",
       "Paramount Plus",
       "Paramount Plus Premium",
       "Paramount+ Amazon Channel"
     ],
     "urls": {
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-140e577e-315b-47d4-9caa-7419b79c3b80",
       "Paramount Plus": "https://www.paramountplus.com/movies/saving-private-ryan/cA6RHYSln7H018wfcs_dtX0iOKatacNr?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/saving-private-ryan/cA6RHYSln7H018wfcs_dtX0iOKatacNr?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9b56b999-8e52-4354-9915-03d43db4ffd5"
@@ -13660,7 +13664,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GEVUZXXKX",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4992E",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -13941,14 +13945,6 @@
     ],
     "urls": {
       "Diamond Films Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9642817d-51e3-4af9-bea1-1d846650f2b1"
-    }
-  },
-  "9443": {
-    "providers": [
-      "Disney Plus"
-    ],
-    "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-7ce2bfcc-0c8b-491d-8644-36c947568cec"
     }
   },
   "9444": {

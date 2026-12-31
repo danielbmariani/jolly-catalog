@@ -1,12 +1,84 @@
 {
   "_raw": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
       "title": "Dune: Part Three",
       "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
+    },
+    {
+      "date": "2026-12-31",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "To Hold a Mountain",
+      "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
+    },
+    {
+      "date": "2026-12-31",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "Clarissa",
+      "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
+    },
+    {
+      "date": "2026-12-31",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "La Gradiva",
+      "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
+    },
+    {
+      "date": "2026-12-31",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "4★",
+      "title": "Artificial",
+      "url": "https://www.rogerebert.com/reviews/artificial-andrew-garfield-luca-guadagnino-sam-altman-open-ai-film-review-2026"
+    },
+    {
+      "date": "2026-12-31",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Werwulf",
+      "url": "https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026"
+    },
+    {
+      "date": "2026-12-31",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Coward",
+      "url": "https://www.rogerebert.com/reviews/coward-lukas-dhont-film-review-2026"
+    },
+    {
+      "date": "2026-12-31",
+      "media_type": "movie",
+      "outlet": "The Guardian",
+      "rating": "4★",
+      "title": "Rehearsals for a Revolution",
+      "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran"
+    },
+    {
+      "date": "2026-12-31",
+      "media_type": "tv",
+      "outlet": "The Guardian",
+      "rating": "4★",
+      "title": "The Day",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver"
+    },
+    {
+      "date": "2026-12-31",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Look Back (2026)",
+      "url": "https://www.rogerebert.com/reviews/look-back-hirokazu-kore-eda-live-action-film-review-2026"
     },
     {
       "date": "2026-12-30",
@@ -15,54 +87,6 @@
       "rating": "3.5★",
       "title": "The Debut (2026)",
       "url": "https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026"
-    },
-    {
-      "date": "2026-12-30",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "To Hold a Mountain",
-      "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
-    },
-    {
-      "date": "2026-12-30",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "Clarissa",
-      "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
-    },
-    {
-      "date": "2026-12-30",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "La Gradiva",
-      "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
-    },
-    {
-      "date": "2026-12-30",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "4★",
-      "title": "Artificial",
-      "url": "https://www.rogerebert.com/reviews/artificial-andrew-garfield-luca-guadagnino-sam-altman-open-ai-film-review-2026"
-    },
-    {
-      "date": "2026-12-30",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "Werwulf",
-      "url": "https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026"
-    },
-    {
-      "date": "2026-12-30",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "Coward",
-      "url": "https://www.rogerebert.com/reviews/coward-lukas-dhont-film-review-2026"
     },
     {
       "date": "2026-12-29",
@@ -12730,7 +12754,7 @@
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "recs": [
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
@@ -14524,17 +14548,31 @@
         },
         {
           "audio": [
-            "pt"
+            "cs",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "hu",
+            "it",
+            "ms",
+            "pl",
+            "pt",
+            "ru",
+            "sk",
+            "th",
+            "tr",
+            "uk"
           ],
           "audio_pt": true,
           "channel": "HBO Max",
           "host": "Prime Video",
           "kind": "channel",
           "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
           },
           "price": null,
           "provider": "HBO Max Amazon Channel",
@@ -14669,7 +14707,7 @@
       ],
       "urls": {
         "HBO Max": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43",
-        "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
+        "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
       }
     },
     "media_type": "movie",
@@ -14900,14 +14938,9 @@
       "offers": [
         {
           "audio": [
-            "bg",
-            "da",
             "en",
             "es",
-            "nb",
-            "pt",
-            "ro",
-            "sv"
+            "pt"
           ],
           "audio_pt": true,
           "channel": null,
@@ -14952,14 +14985,9 @@
         },
         {
           "audio": [
-            "bg",
-            "da",
             "en",
             "es",
-            "nb",
-            "pt",
-            "ro",
-            "sv"
+            "pt"
           ],
           "audio_pt": true,
           "channel": null,
@@ -15599,7 +15627,7 @@
     "poster": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
     "recs": [
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
@@ -17606,7 +17634,7 @@
     "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
     "recs": [
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026"
@@ -18635,7 +18663,7 @@
     "poster": "/hiIIvVlOuTpyLbKdeuGg5OmQoA0.jpg",
     "recs": [
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
@@ -19966,7 +19994,7 @@
     "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
     "recs": [
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/artificial-andrew-garfield-luca-guadagnino-sam-altman-open-ai-film-review-2026"
@@ -21839,6 +21867,12 @@
     "poster": "/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
     "recs": [
       {
+        "date": "2026-12-31",
+        "outlet": "RogerEbert.com",
+        "rating": "3.5★",
+        "url": "https://www.rogerebert.com/reviews/look-back-hirokazu-kore-eda-live-action-film-review-2026"
+      },
+      {
         "date": "2026-10-16",
         "outlet": "The Guardian",
         "rating": "4★",
@@ -22110,7 +22144,7 @@
     "poster": "/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
     "recs": [
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
@@ -22483,7 +22517,7 @@
     "poster": "/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
     "recs": [
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/coward-lukas-dhont-film-review-2026"
@@ -23688,6 +23722,29 @@
     "tmdb_id": 1666787,
     "year": 2026
   },
+  "tt41593500": {
+    "age": {
+      "classind": "14",
+      "source": "US"
+    },
+    "genres": [
+      99
+    ],
+    "media_type": "movie",
+    "original_title": "تمرین‌هایی برای یک انقلاب",
+    "poster": "/fzkcnBjMLYDlL37kZIdWM6KAiSx.jpg",
+    "recs": [
+      {
+        "date": "2026-12-31",
+        "outlet": "The Guardian",
+        "rating": "4★",
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran"
+      }
+    ],
+    "title": "Rehearsals for a Revolution",
+    "tmdb_id": 1666864,
+    "year": 2026
+  },
   "tt41776981": {
     "age": null,
     "genres": [
@@ -24256,6 +24313,63 @@
     ],
     "title": "The Last Picture Shows",
     "tmdb_id": 1630504,
+    "year": 2026
+  },
+  "tt43630561": {
+    "age": null,
+    "genres": [
+      18,
+      80
+    ],
+    "media_type": "tv",
+    "original_title": "The Day",
+    "poster": "/hufdi1NnrWe64GZTx9CdKNuTjax.jpg",
+    "recs": [
+      {
+        "date": "2026-12-31",
+        "outlet": "The Guardian",
+        "rating": "4★",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver"
+      }
+    ],
+    "title": "The Day",
+    "tmdb_id": 339650,
+    "watch": {
+      "offers": [
+        {
+          "audio": [
+            "en",
+            "es",
+            "fr",
+            "it",
+            "pt"
+          ],
+          "audio_pt": true,
+          "channel": "Paramount+",
+          "host": "Prime Video",
+          "kind": "channel",
+          "links": {
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.93fed13e-b8ed-4d6f-842d-27d6c597fa06",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.93fed13e-b8ed-4d6f-842d-27d6c597fa06&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.93fed13e-b8ed-4d6f-842d-27d6c597fa06&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.93fed13e-b8ed-4d6f-842d-27d6c597fa06"
+          },
+          "price": null,
+          "provider": "Paramount+ Amazon Channel",
+          "quality": "HD",
+          "state": "verified",
+          "sub_pt": true,
+          "tech": "amazonparamountplus",
+          "until": null
+        }
+      ],
+      "providers": [
+        "Paramount+ Amazon Channel"
+      ],
+      "urls": {
+        "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.93fed13e-b8ed-4d6f-842d-27d6c597fa06"
+      }
+    },
     "year": 2026
   },
   "tt43637896": {

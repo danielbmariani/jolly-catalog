@@ -92,6 +92,23 @@
       "Universal+ Amazon Channel"
     ]
   },
+  "1012201": {
+    "providers": [
+      "Crunchyroll Amazon Channel",
+      "HBO Max",
+      "HBO Max Amazon Channel"
+    ],
+    "urls": {
+      "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.467b800e-3262-4857-82b7-ed7a8634cb5b",
+      "HBO Max": "https://play.hbomax.com/show/d04a6306-6237-46a9-85e2-0748ac522036",
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.467b800e-3262-4857-82b7-ed7a8634cb5b"
+    },
+    "verified": [
+      "Crunchyroll Amazon Channel",
+      "HBO Max",
+      "HBO Max Amazon Channel"
+    ]
+  },
   "101299": {
     "providers": [
       "Amazon Prime Video",
@@ -1174,6 +1191,7 @@
   },
   "13475": {
     "providers": [
+      "Amazon Prime Video",
       "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
@@ -1181,6 +1199,7 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c4e3c748-4e10-469e-9ca7-495e0a68d105",
       "Netflix": "https://www.netflix.com/title/70101276",
       "Paramount Plus": "https://www.paramountplus.com/movies/star-trek/sAGyRO0VWcwjb4VEZ9MZSpQ43Dq4x2_U?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/star-trek/sAGyRO0VWcwjb4VEZ9MZSpQ43Dq4x2_U?amp%3Butm_source=publisher",
@@ -1188,6 +1207,7 @@
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c4e3c748-4e10-469e-9ca7-495e0a68d105"
     },
     "verified": [
+      "Amazon Prime Video",
       "Netflix",
       "Paramount+ Amazon Channel",
       "Universal+ Amazon Channel"
@@ -1295,7 +1315,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     },
     "verified": [
@@ -1793,18 +1813,21 @@
   },
   "180": {
     "providers": [
+      "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel",
       "Disney Plus",
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4947b37c-a722-4e64-8d8e-e399b3b61ec2",
       "Apple TV": "https://tv.apple.com/br/movie/minority-report---a-nova-lei/umc.cmc.4e8pvt0eezl2rnq71x4nx3atn?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
       "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cab96ec2-d16f-62b5-f6e6-aa10a07333a9",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-d7a33237-f308-4e2f-b453-2f2b85cea651",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cab96ec2-d16f-62b5-f6e6-aa10a07333a9"
     },
     "verified": [
+      "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel",
       "Disney Plus",
@@ -2554,19 +2577,16 @@
   },
   "309809": {
     "providers": [
-      "Amazon Prime Video",
       "Globoplay",
       "Netflix",
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.babbb5aa-4e40-c5b9-bbc9-c1cf320b696b",
       "Globoplay": "https://globoplay.globo.com/o-pequeno-principe-o-filme/t/gtktqxS9h1/",
       "Netflix": "https://www.netflix.com/title/80057578",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.babbb5aa-4e40-c5b9-bbc9-c1cf320b696b"
     },
     "verified": [
-      "Amazon Prime Video",
       "Globoplay",
       "Netflix",
       "Telecine Amazon Channel"
@@ -2932,6 +2952,7 @@
   },
   "361743": {
     "providers": [
+      "Disney Plus",
       "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
@@ -2939,6 +2960,7 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-85a3d59f-247f-45aa-9647-7c4a03bbbb25",
       "Netflix": "https://www.netflix.com/title/81198910",
       "Paramount Plus": "https://www.paramountplus.com/movies/top-gun-maverick/jOoM3HucCACLyhwV_WxUGuUzZFVeZIqZ?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/top-gun-maverick/jOoM3HucCACLyhwV_WxUGuUzZFVeZIqZ?amp%3Butm_source=publisher",
@@ -2946,6 +2968,7 @@
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.874d1f8d-4abf-4c1a-af2b-ae6680aee4b0"
     },
     "verified": [
+      "Disney Plus",
       "Netflix",
       "Paramount+ Amazon Channel",
       "Universal+ Amazon Channel"
@@ -3038,7 +3061,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ITIT",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     },
     "verified": [
@@ -3969,9 +3992,6 @@
       "Universal+ Amazon Channel"
     ]
   },
-  "530": {
-    "providers": []
-  },
   "530079": {
     "providers": []
   },
@@ -4431,15 +4451,7 @@
     "providers": []
   },
   "614587": {
-    "providers": [
-      "Amazon Prime Video"
-    ],
-    "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ba13a945-f10e-4e0f-b71d-0d26ef54fc3a"
-    },
-    "verified": [
-      "Amazon Prime Video"
-    ]
+    "providers": []
   },
   "614930": {
     "providers": [
@@ -4683,16 +4695,19 @@
   },
   "667538": {
     "providers": [
+      "Amazon Prime Video",
       "Paramount Plus",
       "Paramount Plus Premium",
       "Paramount+ Amazon Channel"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.efd4fe0d-f2ed-445d-b220-ff3fa792a565",
       "Paramount Plus": "https://www.paramountplus.com/movies/transformers-rise-of-the-beasts/_M3L00j_6hKtfNx0uNFwNKrP8K_2ydeJ?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/transformers-rise-of-the-beasts/_M3L00j_6hKtfNx0uNFwNKrP8K_2ydeJ?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.efd4fe0d-f2ed-445d-b220-ff3fa792a565"
     },
     "verified": [
+      "Amazon Prime Video",
       "Paramount+ Amazon Channel"
     ]
   },
@@ -5305,8 +5320,6 @@
       "Crunchyroll",
       "Crunchyroll Amazon Channel",
       "Disney Plus",
-      "HBO Max",
-      "HBO Max Amazon Channel",
       "Netflix"
     ],
     "urls": {
@@ -5314,8 +5327,6 @@
       "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00194450PLPL",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ac388135-ac50-4c7b-9116-df2bf4a0b2f3",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-7c74ce17-ce8d-42d7-b2b5-afc0db501194",
-      "HBO Max": "https://play.hbomax.com/show/da7272bf-89a9-4eab-80ef-88c4b6ba705c",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ac388135-ac50-4c7b-9116-df2bf4a0b2f3",
       "Netflix": "https://www.netflix.com/title/81602834"
     },
     "verified": [
@@ -5323,8 +5334,6 @@
       "Crunchyroll",
       "Crunchyroll Amazon Channel",
       "Disney Plus",
-      "HBO Max",
-      "HBO Max Amazon Channel",
       "Netflix"
     ]
   },
@@ -5714,7 +5723,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GEVUZXXKX",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4992E",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
