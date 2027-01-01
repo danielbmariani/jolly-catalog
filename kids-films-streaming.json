@@ -34,7 +34,6 @@
   },
   "10098": {
     "providers": [
-      "Cindie Amazon Channel",
       "JustWatch TV Beta",
       "Looke",
       "NetMovies",
@@ -42,32 +41,30 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f32ccc3d-1b28-4902-9478-cca8b5ad45ff",
       "Looke": "https://www.looke.com.br/detalhes/127006",
       "NetMovies": "https://www.netmovies.com.br/filmes/127006",
       "Pluto TV": "https://pluto.tv/on-demand/movies/charlie-chaplin-o-garoto-br-1920-1-1",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f32ccc3d-1b28-4902-9478-cca8b5ad45ff"
     },
     "verified": [
-      "Cindie Amazon Channel",
       "Telecine Amazon Channel"
     ]
   },
   "101": {
     "providers": [
+      "Filmelier Plus Amazon Channel",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Universal+ Amazon Channel"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
+      "Filmelier Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bde75884-9c73-4e55-afb3-991e757b170d",
       "HBO Max": "https://play.hbomax.com/show/7b9ff861-3b46-4f13-a222-1bb1a5a65a94",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ca9f7c5-88e7-989a-2b95-bba96eecfcb8",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ca9f7c5-88e7-989a-2b95-bba96eecfcb8"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ca9f7c5-88e7-989a-2b95-bba96eecfcb8"
     },
     "verified": [
+      "Filmelier Plus Amazon Channel",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Universal+ Amazon Channel"
+      "HBO Max Amazon Channel"
     ]
   },
   "10112": {
@@ -267,15 +264,12 @@
   },
   "105": {
     "providers": [
-      "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30a9f73b-becf-e11e-b945-01fc05bd6430",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30a9f73b-becf-e11e-b945-01fc05bd6430"
     },
     "verified": [
-      "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ]
   },
@@ -1006,15 +1000,12 @@
   },
   "122917": {
     "providers": [
-      "Amazon Prime Video",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.36a9f6ce-5fb5-389b-e172-da7a4d4e1865",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.36a9f6ce-5fb5-389b-e172-da7a4d4e1865"
     },
     "verified": [
-      "Amazon Prime Video",
       "Universal+ Amazon Channel"
     ]
   },
@@ -1234,17 +1225,14 @@
   "1368": {
     "providers": [
       "Oldflix",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ],
     "urls": {
       "Oldflix": "https://www.oldflix.com.br/title/play/60d3dd6c12129a45e25797ca",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bdbc85c6-436f-4d27-a540-180787105c70",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d4ba28bb-caaa-50ec-0e1c-3ead25e8b2e9"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bdbc85c6-436f-4d27-a540-180787105c70"
     },
     "verified": [
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ]
   },
   "1368337": {
@@ -1315,7 +1303,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     },
     "verified": [
@@ -1462,17 +1450,6 @@
     },
     "verified": [
       "Disney Plus"
-    ]
-  },
-  "15080": {
-    "providers": [
-      "Netflix"
-    ],
-    "urls": {
-      "Netflix": "https://www.netflix.com/title/80092922"
-    },
-    "verified": [
-      "Netflix"
     ]
   },
   "15121": {
@@ -1772,7 +1749,6 @@
   },
   "177677": {
     "providers": [
-      "Disney Plus",
       "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
@@ -1780,7 +1756,6 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-ecd3ec82-2c70-462e-ba69-8c1988930196",
       "Netflix": "https://www.netflix.com/title/80038359",
       "Paramount Plus": "https://www.paramountplus.com/movies/mission-impossible-rogue-nation/jYFW8I7w9TZBzFEl4aZgHhwlxSavc4tm?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/mission-impossible-rogue-nation/jYFW8I7w9TZBzFEl4aZgHhwlxSavc4tm?amp%3Butm_source=publisher",
@@ -1788,7 +1763,6 @@
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e2fc6111-fae4-42be-bdaf-c58f19cc710b"
     },
     "verified": [
-      "Disney Plus",
       "Netflix",
       "Paramount+ Amazon Channel",
       "Universal+ Amazon Channel"
@@ -2138,13 +2112,15 @@
   },
   "239": {
     "providers": [
-      "Amazon Prime Video"
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e02be4f0-2fb0-440e-963d-9435063e86c1"
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e02be4f0-2fb0-440e-963d-9435063e86c1"
     },
     "verified": [
-      "Amazon Prime Video"
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel"
     ]
   },
   "24238": {
@@ -2194,16 +2170,13 @@
   },
   "2501": {
     "providers": [
-      "Amazon Prime Video",
-      "Universal+ Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8a9f682-6eee-ebba-2ed8-6f520068c709",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8a9f682-6eee-ebba-2ed8-6f520068c709"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8a9f682-6eee-ebba-2ed8-6f520068c709"
     },
     "verified": [
-      "Amazon Prime Video",
-      "Universal+ Amazon Channel"
+      "Amazon Prime Video"
     ]
   },
   "250480": {
@@ -2277,28 +2250,17 @@
     ]
   },
   "263109": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5acaecd4-bbba-4b7a-bb30-9c5291f405f8"
-    },
-    "verified": [
-      "Telecine Amazon Channel"
-    ]
+    "providers": []
   },
   "268531": {
     "providers": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8b0a846-c139-8fea-c1c1-975422cd12ac",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8b0a846-c139-8fea-c1c1-975422cd12ac"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8b0a846-c139-8fea-c1c1-975422cd12ac"
     },
     "verified": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ]
   },
   "269149": {
@@ -2374,15 +2336,7 @@
     ]
   },
   "280": {
-    "providers": [
-      "Universal+ Amazon Channel"
-    ],
-    "urls": {
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4a560bbd-84e3-410f-8d7b-de4617258f4d"
-    },
-    "verified": [
-      "Universal+ Amazon Channel"
-    ]
+    "providers": []
   },
   "283161": {
     "providers": []
@@ -2505,16 +2459,13 @@
   },
   "297": {
     "providers": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6a9f7a4-47ee-3022-8e15-df36398a917c",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6a9f7a4-47ee-3022-8e15-df36398a917c"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6a9f7a4-47ee-3022-8e15-df36398a917c"
     },
     "verified": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ]
   },
   "297762": {
@@ -2694,18 +2645,15 @@
   "324849": {
     "providers": [
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Universal+ Amazon Channel"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/1042ce03-1313-4af5-9cea-329e9e0bf579",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c52cbba3-fd10-4ed8-b565-9f683be19774",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c52cbba3-fd10-4ed8-b565-9f683be19774"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c52cbba3-fd10-4ed8-b565-9f683be19774"
     },
     "verified": [
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Universal+ Amazon Channel"
+      "HBO Max Amazon Channel"
     ]
   },
   "324852": {
@@ -2736,16 +2684,13 @@
   },
   "324857": {
     "providers": [
-      "Disney Plus",
-      "Universal+ Amazon Channel"
+      "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-e4cd7619-7c84-4b4d-acf0-f53ca1b442a3",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8cb3d0d2-8276-69ba-e66b-f200871aacf7"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-e4cd7619-7c84-4b4d-acf0-f53ca1b442a3"
     },
     "verified": [
-      "Disney Plus",
-      "Universal+ Amazon Channel"
+      "Disney Plus"
     ]
   },
   "329": {
@@ -2903,7 +2848,6 @@
   },
   "353081": {
     "providers": [
-      "Disney Plus",
       "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
@@ -2911,7 +2855,6 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-ce251951-1503-4eee-8149-621c66e2b8c8",
       "Netflix": "https://www.netflix.com/title/80236314",
       "Paramount Plus": "https://www.paramountplus.com/movies/mission-impossible-fallout/4_fidVBLydX2A6XccwhB4_zk0JACgvQi?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/mission-impossible-fallout/4_fidVBLydX2A6XccwhB4_zk0JACgvQi?amp%3Butm_source=publisher",
@@ -2919,7 +2862,6 @@
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b41cd88f-2b57-42a0-97b1-b125a497aad4"
     },
     "verified": [
-      "Disney Plus",
       "Netflix",
       "Paramount+ Amazon Channel",
       "Universal+ Amazon Channel"
@@ -2990,15 +2932,17 @@
   },
   "36557": {
     "providers": [
-      "Amazon Prime Video",
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.67d67132-66a8-46fb-9b4d-3ebe25602945",
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.67d67132-66a8-46fb-9b4d-3ebe25602945",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.67d67132-66a8-46fb-9b4d-3ebe25602945"
     },
     "verified": [
-      "Amazon Prime Video",
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel",
       "Universal+ Amazon Channel"
     ]
   },
@@ -3007,15 +2951,17 @@
   },
   "370172": {
     "providers": [
-      "Amazon Prime Video",
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bfe2fd05-01b0-4209-b2ff-2b1db2e96e14",
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bfe2fd05-01b0-4209-b2ff-2b1db2e96e14",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bfe2fd05-01b0-4209-b2ff-2b1db2e96e14"
     },
     "verified": [
-      "Amazon Prime Video",
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel",
       "Universal+ Amazon Channel"
     ]
   },
@@ -3061,7 +3007,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ITIT",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     },
     "verified": [
@@ -3103,34 +3049,23 @@
     ]
   },
   "38": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ea9f799-61a1-0498-97e6-0aecca75d7e8"
-    },
-    "verified": [
-      "Telecine Amazon Channel"
-    ]
+    "providers": []
   },
   "38055": {
     "providers": [
       "Amazon Prime Video",
       "HBO Max Amazon Channel",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6b0a844-77ee-4d10-c817-aef0ac8c5d6e",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6b0a844-77ee-4d10-c817-aef0ac8c5d6e",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6b0a844-77ee-4d10-c817-aef0ac8c5d6e",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6b0a844-77ee-4d10-c817-aef0ac8c5d6e"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6b0a844-77ee-4d10-c817-aef0ac8c5d6e"
     },
     "verified": [
       "Amazon Prime Video",
       "HBO Max Amazon Channel",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ]
   },
   "38757": {
@@ -3151,20 +3086,17 @@
     "providers": [
       "HBO Max",
       "HBO Max Amazon Channel",
-      "Netflix",
-      "Universal+ Amazon Channel"
+      "Netflix"
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/d28771bd-73ed-49a7-9259-bdb33a115cbc",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ca9f769-6fa0-a249-576d-127a5f1e5be7",
-      "Netflix": "https://www.netflix.com/title/70032593",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ca9f769-6fa0-a249-576d-127a5f1e5be7"
+      "Netflix": "https://www.netflix.com/title/70032593"
     },
     "verified": [
       "HBO Max",
       "HBO Max Amazon Channel",
-      "Netflix",
-      "Universal+ Amazon Channel"
+      "Netflix"
     ]
   },
   "393559": {
@@ -3645,15 +3577,12 @@
   },
   "49051": {
     "providers": [
-      "Amazon Prime Video",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8a9f6fd-58c9-64dd-15d0-365bdf846db4",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ffcbe39-5f99-492a-936a-eb286832b9f3"
     },
     "verified": [
-      "Amazon Prime Video",
       "Universal+ Amazon Channel"
     ]
   },
@@ -3717,18 +3646,15 @@
   "49519": {
     "providers": [
       "Amazon Prime Video",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a"
     },
     "verified": [
       "Amazon Prime Video",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ]
   },
   "497": {
@@ -3793,16 +3719,13 @@
   },
   "501929": {
     "providers": [
-      "Netflix",
-      "Universal+ Amazon Channel"
+      "Netflix"
     ],
     "urls": {
-      "Netflix": "https://www.netflix.com/title/81399614",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2a71b204-d1fb-4f3c-9c13-748fd4ba858b"
+      "Netflix": "https://www.netflix.com/title/81399614"
     },
     "verified": [
-      "Netflix",
-      "Universal+ Amazon Channel"
+      "Netflix"
     ]
   },
   "502356": {
@@ -3889,15 +3812,7 @@
     ]
   },
   "51052": {
-    "providers": [
-      "Universal+ Amazon Channel"
-    ],
-    "urls": {
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c0d07906-5bf5-47cc-b7bd-c7842e86945f"
-    },
-    "verified": [
-      "Universal+ Amazon Channel"
-    ]
+    "providers": []
   },
   "51137": {
     "providers": []
@@ -3978,18 +3893,15 @@
   "529203": {
     "providers": [
       "Amazon Prime Video",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.50bb2002-7170-bcad-afe5-e733c94d80a5",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.50bb2002-7170-bcad-afe5-e733c94d80a5",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.50bb2002-7170-bcad-afe5-e733c94d80a5"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.50bb2002-7170-bcad-afe5-e733c94d80a5"
     },
     "verified": [
       "Amazon Prime Video",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ]
   },
   "530079": {
@@ -4002,15 +3914,7 @@
     "providers": []
   },
   "533": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.08b0a846-c879-5e32-b882-587aa7bfebb0"
-    },
-    "verified": [
-      "Telecine Amazon Channel"
-    ]
+    "providers": []
   },
   "537655": {
     "providers": []
@@ -4179,7 +4083,6 @@
   },
   "56292": {
     "providers": [
-      "Disney Plus",
       "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
@@ -4187,7 +4090,6 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-9484b30d-926f-4f39-955a-65d8810d31d6",
       "Netflix": "https://www.netflix.com/title/70173048",
       "Paramount Plus": "https://www.paramountplus.com/movies/mission-impossible-ghost-protocol/zucnZ1vN14Z_Zpucydq9K5ZGf5Hxv7kt?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/mission-impossible-ghost-protocol/zucnZ1vN14Z_Zpucydq9K5ZGf5Hxv7kt?amp%3Butm_source=publisher",
@@ -4195,7 +4097,6 @@
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.62a9f6c5-31f7-f8f8-0cd6-06ed29621c2d"
     },
     "verified": [
-      "Disney Plus",
       "Netflix",
       "Paramount+ Amazon Channel",
       "Universal+ Amazon Channel"
@@ -4242,15 +4143,12 @@
   },
   "57158": {
     "providers": [
-      "Amazon Prime Video",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96a9f6e0-1128-c70c-e520-1986b41e8a1d",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96a9f6e0-1128-c70c-e520-1986b41e8a1d"
     },
     "verified": [
-      "Amazon Prime Video",
       "Universal+ Amazon Channel"
     ]
   },
@@ -4388,15 +4286,7 @@
     "providers": []
   },
   "601": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ea9f78a-fd51-d9b7-c114-58f511f74d79"
-    },
-    "verified": [
-      "Telecine Amazon Channel"
-    ]
+    "providers": []
   },
   "603": {
     "providers": [
@@ -4564,16 +4454,13 @@
   },
   "634649": {
     "providers": [
-      "Disney Plus",
-      "Universal+ Amazon Channel"
+      "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-295fb45a-c8bb-477e-816f-b0706b4d9984",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53065791-4335-46ce-bc1b-5c5ebbb21073"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-295fb45a-c8bb-477e-816f-b0706b4d9984"
     },
     "verified": [
-      "Disney Plus",
-      "Universal+ Amazon Channel"
+      "Disney Plus"
     ]
   },
   "635302": {
@@ -4719,8 +4606,7 @@
       "Paramount Plus",
       "Paramount Plus Premium",
       "Paramount+ Amazon Channel",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c1c8e64f-bcc9-4f17-81f7-39159828f649",
@@ -4729,16 +4615,14 @@
       "Paramount Plus": "https://www.paramountplus.com/movies/creator/ALVE01M5N5HCJWE2CA4ZSWMMSBBRR3?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/creator/ALVE01M5N5HCJWE2CA4ZSWMMSBBRR3?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c1c8e64f-bcc9-4f17-81f7-39159828f649",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c1c8e64f-bcc9-4f17-81f7-39159828f649",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c1c8e64f-bcc9-4f17-81f7-39159828f649"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c1c8e64f-bcc9-4f17-81f7-39159828f649"
     },
     "verified": [
       "Amazon Prime Video",
       "Globoplay",
       "Netflix",
       "Paramount+ Amazon Channel",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ]
   },
   "671": {
@@ -4963,15 +4847,7 @@
     ]
   },
   "72197": {
-    "providers": [
-      "Universal+ Amazon Channel"
-    ],
-    "urls": {
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d4a9f7b8-ac94-a06d-6b86-88bc4cb6e968"
-    },
-    "verified": [
-      "Universal+ Amazon Channel"
-    ]
+    "providers": []
   },
   "726152": {
     "providers": [
@@ -4990,7 +4866,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEQ523",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GX9UQGJ4Z",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7501adcf-3dff-4a06-95e0-f16b73b52406"
     },
     "verified": [
@@ -5017,15 +4893,7 @@
     ]
   },
   "7443": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a6b0a964-e16a-223f-085a-258486de8ec7"
-    },
-    "verified": [
-      "Telecine Amazon Channel"
-    ]
+    "providers": []
   },
   "7450": {
     "providers": []
@@ -5079,7 +4947,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-e6ef640e-787e-4477-aba4-9e05925ebac2"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-154b2e5c-fbe7-49b7-b6be-fd0e6c75651f"
     },
     "verified": [
       "Disney Plus"
@@ -5226,16 +5094,13 @@
   },
   "80321": {
     "providers": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0cb0abee-fba2-3a85-3fb5-b761e6defef6",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0cb0abee-fba2-3a85-3fb5-b761e6defef6"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0cb0abee-fba2-3a85-3fb5-b761e6defef6"
     },
     "verified": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ]
   },
   "803796": {
@@ -5339,16 +5204,13 @@
   },
   "81188": {
     "providers": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32b0a83f-e0d1-371f-d8e8-2bda692740dd",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32b0a83f-e0d1-371f-d8e8-2bda692740dd"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32b0a83f-e0d1-371f-d8e8-2bda692740dd"
     },
     "verified": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ]
   },
   "812": {
@@ -5406,19 +5268,16 @@
   },
   "82702": {
     "providers": [
-      "Amazon Prime Video",
       "Netflix",
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76b0a844-78e7-9cf2-d089-6a515e189384",
       "Netflix": "https://www.netflix.com/title/70298991",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76b0a844-78e7-9cf2-d089-6a515e189384",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76b0a844-78e7-9cf2-d089-6a515e189384"
     },
     "verified": [
-      "Amazon Prime Video",
       "Netflix",
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
@@ -5675,15 +5534,7 @@
     ]
   },
   "9023": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8b0a842-31a8-229c-b42f-00b7e0687112"
-    },
-    "verified": [
-      "Telecine Amazon Channel"
-    ]
+    "providers": []
   },
   "9081": {
     "providers": []
@@ -5723,7 +5574,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4992E",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUE5537",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -5761,18 +5612,7 @@
     ]
   },
   "9297": {
-    "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ],
-    "urls": {
-      "HBO Max": "https://play.hbomax.com/show/9d88d2d0-7321-442c-b4dd-2e76d271862c",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.eca9f66e-7562-d8c7-5484-75f50880e1a3"
-    },
-    "verified": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ]
+    "providers": []
   },
   "9323": {
     "providers": [
@@ -5995,24 +5835,17 @@
   },
   "953": {
     "providers": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d7-0fe4-d16b-9452-752dfb36af8d",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d7-0fe4-d16b-9452-752dfb36af8d",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d7-0fe4-d16b-9452-752dfb36af8d"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d7-0fe4-d16b-9452-752dfb36af8d"
     },
     "verified": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Amazon Prime Video"
     ]
   },
   "954": {
     "providers": [
-      "Disney Plus",
       "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
@@ -6020,7 +5853,6 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-fc306151-7cbc-4237-b64a-3b2635c87369",
       "Netflix": "https://www.netflix.com/title/765912",
       "Paramount Plus": "https://www.paramountplus.com/movies/mission-impossible/KKCfDcK2Tv6lZ6NtJCF_S_oSs_5YUBbz?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/mission-impossible/KKCfDcK2Tv6lZ6NtJCF_S_oSs_5YUBbz?amp%3Butm_source=publisher",
@@ -6028,7 +5860,6 @@
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.66244fcc-ad8b-411f-8386-ea353000b341"
     },
     "verified": [
-      "Disney Plus",
       "Netflix",
       "Paramount+ Amazon Channel",
       "Universal+ Amazon Channel"
@@ -6038,15 +5869,7 @@
     "providers": []
   },
   "9598": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.52a9f77e-f808-fe79-7895-330da7f19ba3"
-    },
-    "verified": [
-      "Telecine Amazon Channel"
-    ]
+    "providers": []
   },
   "9606": {
     "providers": []
@@ -6054,6 +5877,7 @@
   "961": {
     "providers": [
       "Artiflix",
+      "Filmzie",
       "JustWatch TV Beta",
       "Looke",
       "NetMovies",
@@ -6061,6 +5885,7 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
+      "Filmzie": "https://filmzie.com/content/the-general-1926",
       "Looke": "https://www.looke.com.br/detalhes/43312",
       "NetMovies": "https://www.netmovies.com.br/filmes/43312",
       "Plex": "https://watch.plex.tv/movie/the-general-1926?catalog=1&autoplay=1",

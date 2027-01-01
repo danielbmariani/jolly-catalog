@@ -168,7 +168,7 @@
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/video/watch/aa17324f-9477-4107-91ee-06e09d90c83c",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2543350f-1686-4e15-bc70-2401b3c7e12a"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90b683d5-c12b-24c6-1a47-d3eae47bd6b1"
     },
     "verified": [
       "HBO Max",
@@ -375,7 +375,6 @@
   },
   "tt0417299": {
     "providers": [
-      "Netflix",
       "Paramount Plus",
       "Paramount Plus Apple TV channel",
       "Paramount Plus Premium",
@@ -383,14 +382,12 @@
       "Pluto TV"
     ],
     "urls": {
-      "Netflix": "https://www.netflix.com/title/70142405",
       "Paramount Plus": "https://www.paramountplus.com/shows/avatar-the-last-airbender/video/rsVykHlYOMBMbqy_IFzsy_4KVnwxBlEy/avatar-the-last-airbender-the-boy-in-the-iceberg-the-avatar-returns-part-1-?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/shows/avatar-the-last-airbender/video/rsVykHlYOMBMbqy_IFzsy_4KVnwxBlEy/avatar-the-last-airbender-the-boy-in-the-iceberg-the-avatar-returns-part-1-?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44a9f602-9cc3-13b3-d736-047284ca9187",
       "Pluto TV": "https://pluto.tv/on-demand/series/avatar-the-last-airbender-br/season/1/episode/o-garoto-no-iceberg-2004-1-1"
     },
     "verified": [
-      "Netflix",
       "Paramount Plus Apple TV channel",
       "Paramount+ Amazon Channel"
     ]
@@ -710,7 +707,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZ7D00",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GK9U353V4",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd4b5aab-b901-4620-abc7-a476190a00ef"
     },
     "verified": [
@@ -1061,17 +1058,14 @@
   },
   "tt11280740": {
     "providers": [
-      "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92c7e5ed-9cf4-4e34-93a8-3beb40f7b279",
       "Apple TV": "https://tv.apple.com/br/episode/boas-noticias-sobre-o-inferno/umc.cmc.s80mx1ic96pu6ewupz8pfasf?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AVSEVR0560101&showId=umc.cmc.1srk2goyh2q2zdxcx605w8vtx",
       "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92c7e5ed-9cf4-4e34-93a8-3beb40f7b279"
     },
     "verified": [
-      "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel"
     ]
@@ -3061,17 +3055,14 @@
   },
   "tt22202452": {
     "providers": [
-      "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4ed8e28-5afd-4318-bc40-3b3f4db06fbd",
       "Apple TV": "https://tv.apple.com/br/episode/nos-somos-nos/umc.cmc.3qfbkp7tcby9ylcjpx2km05p7?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AA0152501001&showId=umc.cmc.37axgovs2yozlyh3c2cmwzlza",
       "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4ed8e28-5afd-4318-bc40-3b3f4db06fbd"
     },
     "verified": [
-      "Amazon Prime Video",
       "Apple TV",
       "Apple TV Amazon Channel"
     ]
@@ -3781,7 +3772,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GVWU8NKGQ",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G0DUMG7EX",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
@@ -4848,7 +4839,7 @@
       "Netflix"
     ],
     "urls": {
-      "Netflix": "https://www.netflix.com/title/80057281"
+      "Netflix": "https://www.netflix.com/title/82939566"
     },
     "verified": [
       "Netflix"
@@ -4955,9 +4946,6 @@
     "verified": [
       "Netflix"
     ]
-  },
-  "tt4792480": {
-    "providers": []
   },
   "tt4834206": {
     "providers": [

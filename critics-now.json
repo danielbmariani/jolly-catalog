@@ -1,7 +1,7 @@
 {
   "_raw": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -9,7 +9,7 @@
       "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -17,7 +17,7 @@
       "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -25,7 +25,7 @@
       "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -33,7 +33,7 @@
       "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "4★",
@@ -41,7 +41,7 @@
       "url": "https://www.rogerebert.com/reviews/artificial-andrew-garfield-luca-guadagnino-sam-altman-open-ai-film-review-2026"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
@@ -49,12 +49,28 @@
       "url": "https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "media_type": "movie",
       "outlet": "RogerEbert.com",
       "rating": "3.5★",
       "title": "Coward",
       "url": "https://www.rogerebert.com/reviews/coward-lukas-dhont-film-review-2026"
+    },
+    {
+      "date": "2027-01-01",
+      "media_type": "movie",
+      "outlet": "RogerEbert.com",
+      "rating": "3.5★",
+      "title": "Look Back (2026)",
+      "url": "https://www.rogerebert.com/reviews/look-back-hirokazu-kore-eda-live-action-film-review-2026"
+    },
+    {
+      "date": "2027-01-01",
+      "media_type": "tv",
+      "outlet": "The Guardian",
+      "rating": "4★",
+      "title": "The Twin",
+      "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-twin-review-double-jamie-dornan-makes-for-irresistible-fun"
     },
     {
       "date": "2026-12-31",
@@ -71,14 +87,6 @@
       "rating": "4★",
       "title": "The Day",
       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver"
-    },
-    {
-      "date": "2026-12-31",
-      "media_type": "movie",
-      "outlet": "RogerEbert.com",
-      "rating": "3.5★",
-      "title": "Look Back (2026)",
-      "url": "https://www.rogerebert.com/reviews/look-back-hirokazu-kore-eda-live-action-film-review-2026"
     },
     {
       "date": "2026-12-30",
@@ -10474,7 +10482,7 @@
           "state": "trusted",
           "sub_pt": true,
           "tech": "amazon",
-          "until": "2027-01-01"
+          "until": "2027-03-01"
         },
         {
           "audio": [
@@ -12236,6 +12244,35 @@
     },
     "year": 2026
   },
+  "tt30495117": {
+    "age": {
+      "classind": "14",
+      "source": "BR"
+    },
+    "genres": [
+      80,
+      18
+    ],
+    "media_type": "tv",
+    "original_title": "The Twin",
+    "poster": "/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+    "recs": [
+      {
+        "date": "2027-01-01",
+        "outlet": "The Guardian",
+        "rating": "4★",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-twin-review-double-jamie-dornan-makes-for-irresistible-fun"
+      }
+    ],
+    "title": "The Twin",
+    "tmdb_id": 249037,
+    "watch": {
+      "offers": [],
+      "providers": [],
+      "urls": {}
+    },
+    "year": 2027
+  },
   "tt30516366": {
     "age": null,
     "genres": [
@@ -12754,7 +12791,7 @@
     "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "recs": [
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026"
@@ -14548,31 +14585,17 @@
         },
         {
           "audio": [
-            "cs",
-            "de",
-            "en",
-            "es",
-            "fr",
-            "hu",
-            "it",
-            "ms",
-            "pl",
-            "pt",
-            "ru",
-            "sk",
-            "th",
-            "tr",
-            "uk"
+            "pt"
           ],
           "audio_pt": true,
           "channel": "HBO Max",
           "host": "Prime Video",
           "kind": "channel",
           "links": {
-            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41",
-            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
-            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41&territory=BR",
-            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
           },
           "price": null,
           "provider": "HBO Max Amazon Channel",
@@ -14707,7 +14730,7 @@
       ],
       "urls": {
         "HBO Max": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43",
-        "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
+        "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
       }
     },
     "media_type": "movie",
@@ -14943,6 +14966,30 @@
             "pt"
           ],
           "audio_pt": true,
+          "channel": "HBO Max",
+          "host": "Prime Video",
+          "kind": "channel",
+          "links": {
+            "android": "https://app.primevideo.com/watch?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0",
+            "androidtv": "intent://app.primevideo.com/watch?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0&time=0&territory=BR#Intent;package=com.amazon.amazonvideo.livingroom;scheme=https;end",
+            "tvos": "aiv://aiv/detail?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0&territory=BR",
+            "web": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0"
+          },
+          "price": null,
+          "provider": "HBO Max Amazon Channel",
+          "quality": "HD",
+          "state": "verified",
+          "sub_pt": true,
+          "tech": "amazonhbomax",
+          "until": null
+        },
+        {
+          "audio": [
+            "en",
+            "es",
+            "pt"
+          ],
+          "audio_pt": true,
           "channel": null,
           "host": null,
           "kind": "rent",
@@ -15031,8 +15078,12 @@
           "until": null
         }
       ],
-      "providers": [],
-      "urls": {}
+      "providers": [
+        "HBO Max Amazon Channel"
+      ],
+      "urls": {
+        "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0"
+      }
     },
     "media_type": "movie",
     "original_title": "Minions & Monsters",
@@ -15627,7 +15678,7 @@
     "poster": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
     "recs": [
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026"
@@ -17634,7 +17685,7 @@
     "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
     "recs": [
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026"
@@ -18663,7 +18714,7 @@
     "poster": "/hiIIvVlOuTpyLbKdeuGg5OmQoA0.jpg",
     "recs": [
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026"
@@ -19994,7 +20045,7 @@
     "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
     "recs": [
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/artificial-andrew-garfield-luca-guadagnino-sam-altman-open-ai-film-review-2026"
@@ -21867,7 +21918,7 @@
     "poster": "/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
     "recs": [
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/look-back-hirokazu-kore-eda-live-action-film-review-2026"
@@ -22144,7 +22195,7 @@
     "poster": "/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
     "recs": [
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "outlet": "RogerEbert.com",
         "rating": "4★",
         "url": "https://www.rogerebert.com/reviews/to-hold-a-mountain-documentary-film-review-2026"
@@ -22517,7 +22568,7 @@
     "poster": "/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
     "recs": [
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "outlet": "RogerEbert.com",
         "rating": "3.5★",
         "url": "https://www.rogerebert.com/reviews/coward-lukas-dhont-film-review-2026"
@@ -24337,6 +24388,66 @@
     "watch": {
       "offers": [
         {
+          "audio": [],
+          "audio_pt": null,
+          "channel": null,
+          "host": null,
+          "kind": "included",
+          "links": {
+            "android": "https://www.paramountplus.com/shows/the-day/video/ALVE01MAETN12TEXM9ZJM4853SZ0BM/the-day-episode-1?amp%3Butm_source=publisher",
+            "androidtv": "intent://www.paramountplus.com/shows/the-day/video/ALVE01MAETN12TEXM9ZJM4853SZ0BM/the-day-episode-1#Intent;scheme=pplusintl;S.browser_fallback_url=https%3A%2F%2Fwww.paramountplus.com%2Fshows%2Fthe-day%2Fvideo%2FALVE01MAETN12TEXM9ZJM4853SZ0BM%2Fthe-day-episode-1%3FsearchReferral%3D%26amp%3Butm_source%3Dpublisher;end",
+            "tvos": "pplusintl://www.paramountplus.com/shows/the-day/video/ALVE01MAETN12TEXM9ZJM4853SZ0BM/the-day-episode-1?searchReferral=&amp;utm_source=publisher",
+            "web": "https://www.paramountplus.com/shows/the-day/video/ALVE01MAETN12TEXM9ZJM4853SZ0BM/the-day-episode-1?amp%3Butm_source=publisher"
+          },
+          "price": null,
+          "provider": "Paramount Plus",
+          "quality": "HD",
+          "state": "trusted",
+          "sub_pt": null,
+          "tech": "paramountplus",
+          "until": null
+        },
+        {
+          "audio": [],
+          "audio_pt": null,
+          "channel": null,
+          "host": null,
+          "kind": "included",
+          "links": {
+            "android": "https://www.paramountplus.com/shows/the-day/video/ALVE01MAETN12TEXM9ZJM4853SZ0BM/the-day-episode-1?amp%3Butm_source=publisher",
+            "androidtv": "intent://www.paramountplus.com/shows/the-day/video/ALVE01MAETN12TEXM9ZJM4853SZ0BM/the-day-episode-1#Intent;scheme=pplusintl;S.browser_fallback_url=https%3A%2F%2Fwww.paramountplus.com%2Fshows%2Fthe-day%2Fvideo%2FALVE01MAETN12TEXM9ZJM4853SZ0BM%2Fthe-day-episode-1%3FsearchReferral%3D%26amp%3Butm_source%3Dpublisher;end",
+            "tvos": "pplusintl://www.paramountplus.com/shows/the-day/video/ALVE01MAETN12TEXM9ZJM4853SZ0BM/the-day-episode-1?searchReferral=&amp;utm_source=publisher",
+            "web": "https://www.paramountplus.com/shows/the-day/video/ALVE01MAETN12TEXM9ZJM4853SZ0BM/the-day-episode-1?amp%3Butm_source=publisher"
+          },
+          "price": null,
+          "provider": "Paramount Plus Premium",
+          "quality": "HD",
+          "state": "trusted",
+          "sub_pt": null,
+          "tech": "paramountpluspremium",
+          "until": null
+        },
+        {
+          "audio": [],
+          "audio_pt": null,
+          "channel": "Paramount Plus",
+          "host": "Apple TV",
+          "kind": "channel",
+          "links": {
+            "android": null,
+            "androidtv": null,
+            "tvos": null,
+            "web": null
+          },
+          "price": null,
+          "provider": "Paramount Plus Apple TV channel",
+          "quality": "HD",
+          "state": "verified",
+          "sub_pt": null,
+          "tech": "appletvparamountplus",
+          "until": null
+        },
+        {
           "audio": [
             "en",
             "es",
@@ -24364,9 +24475,14 @@
         }
       ],
       "providers": [
+        "Paramount Plus",
+        "Paramount Plus Apple TV channel",
+        "Paramount Plus Premium",
         "Paramount+ Amazon Channel"
       ],
       "urls": {
+        "Paramount Plus": "https://www.paramountplus.com/shows/the-day/video/ALVE01MAETN12TEXM9ZJM4853SZ0BM/the-day-episode-1?amp%3Butm_source=publisher",
+        "Paramount Plus Premium": "https://www.paramountplus.com/shows/the-day/video/ALVE01MAETN12TEXM9ZJM4853SZ0BM/the-day-episode-1?amp%3Butm_source=publisher",
         "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.93fed13e-b8ed-4d6f-842d-27d6c597fa06"
       }
     },

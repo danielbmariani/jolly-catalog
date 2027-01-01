@@ -563,7 +563,7 @@
         "state": "verified",
         "sub_pt": true,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-29"
       }
     ],
     "poster": "/fJXzwxCVr2TEkhhKRKcih9o5DYK.jpg",
@@ -688,26 +688,6 @@
         "state": "verified",
         "sub_pt": false,
         "tech": "max",
-        "until": null
-      },
-      {
-        "audio": [],
-        "audio_pt": null,
-        "channel": null,
-        "host": null,
-        "kind": "included",
-        "links": {
-          "android": "https://www.netflix.com/watch/80173727",
-          "androidtv": "intent://www.netflix.com/watch/70155547#Intent;launchFlags=0x00800000;scheme=https;package=com.netflix.ninja;S.source=30;end",
-          "tvos": "nflx://www.netflix.com/watch/70155547?source=topshelf",
-          "web": "https://www.netflix.com/title/70155547"
-        },
-        "price": null,
-        "provider": "Netflix",
-        "quality": "SD",
-        "state": "verified",
-        "sub_pt": null,
-        "tech": "netflix",
         "until": null
       },
       {
@@ -865,7 +845,6 @@
     "providers": [
       "HBO Max",
       "HBO Max Amazon Channel",
-      "Netflix",
       "Oldflix",
       "Paramount Plus",
       "Paramount Plus Apple TV channel",
@@ -876,7 +855,6 @@
     "providers_verified": [
       "HBO Max",
       "HBO Max Amazon Channel",
-      "Netflix",
       "Paramount Plus Apple TV channel",
       "Paramount+ Amazon Channel"
     ],
@@ -1646,26 +1624,6 @@
         "host": null,
         "kind": "included",
         "links": {
-          "android": "https://www.netflix.com/watch/70116061",
-          "androidtv": "intent://www.netflix.com/watch/70142405#Intent;launchFlags=0x00800000;scheme=https;package=com.netflix.ninja;S.source=30;end",
-          "tvos": "nflx://www.netflix.com/watch/70142405?source=topshelf",
-          "web": "https://www.netflix.com/title/70142405"
-        },
-        "price": null,
-        "provider": "Netflix",
-        "quality": "SD",
-        "state": "verified",
-        "sub_pt": null,
-        "tech": "netflix",
-        "until": null
-      },
-      {
-        "audio": [],
-        "audio_pt": null,
-        "channel": null,
-        "host": null,
-        "kind": "included",
-        "links": {
           "android": "https://www.paramountplus.com/shows/avatar-the-last-airbender/video/rsVykHlYOMBMbqy_IFzsy_4KVnwxBlEy/avatar-the-last-airbender-the-boy-in-the-iceberg-the-avatar-returns-part-1-?amp%3Butm_source=publisher",
           "androidtv": "intent://www.paramountplus.com/shows/avatar-the-last-airbender/video/rsVykHlYOMBMbqy_IFzsy_4KVnwxBlEy/avatar-the-last-airbender-the-boy-in-the-iceberg-the-avatar-returns-part-1-#Intent;scheme=pplusintl;S.browser_fallback_url=https%3A%2F%2Fwww.paramountplus.com%2Fshows%2Favatar-the-last-airbender%2Fvideo%2FrsVykHlYOMBMbqy_IFzsy_4KVnwxBlEy%2Favatar-the-last-airbender-the-boy-in-the-iceberg-the-avatar-returns-part-1-%3FsearchReferral%3D%26amp%3Butm_source%3Dpublisher;end",
           "tvos": "pplusintl://www.paramountplus.com/shows/avatar-the-last-airbender/video/rsVykHlYOMBMbqy_IFzsy_4KVnwxBlEy/avatar-the-last-airbender-the-boy-in-the-iceberg-the-avatar-returns-part-1-?searchReferral=&amp;utm_source=publisher",
@@ -1772,7 +1730,6 @@
     ],
     "poster": "/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
     "providers": [
-      "Netflix",
       "Paramount Plus",
       "Paramount Plus Apple TV channel",
       "Paramount Plus Premium",
@@ -1780,7 +1737,6 @@
       "Pluto TV"
     ],
     "providers_verified": [
-      "Netflix",
       "Paramount Plus Apple TV channel",
       "Paramount+ Amazon Channel"
     ],
@@ -1845,7 +1801,7 @@
         "state": "verified",
         "sub_pt": null,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-30"
       }
     ],
     "poster": "/aerZJVODYwji4BnyWrHFmF3JxhX.jpg",
@@ -2838,7 +2794,7 @@
         "state": "verified",
         "sub_pt": false,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-30"
       }
     ],
     "poster": "/4H5diUE5bKp9dxcisJ3wbZzvAg7.jpg",
@@ -2943,7 +2899,7 @@
         "state": "verified",
         "sub_pt": null,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-30"
       }
     ],
     "poster": "/8dpk0bjBgX93ZkQxEI1daNSj3OW.jpg",
@@ -3413,7 +3369,7 @@
         "state": "verified",
         "sub_pt": true,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-30"
       }
     ],
     "poster": "/qk3eQ8jW4opJ48gFWYUXWaMT4l.jpg",
@@ -5281,7 +5237,7 @@
         "state": "verified",
         "sub_pt": true,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-30"
       }
     ],
     "poster": "/mS5SLxMYcKfUxA0utBSR5MOAWWr.jpg",
@@ -5753,7 +5709,7 @@
         "state": "verified",
         "sub_pt": true,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-30"
       }
     ],
     "poster": "/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
@@ -6097,8 +6053,61 @@
         "year": 2013
       }
     ],
+    "offers": [
+      {
+        "audio": [
+          "ar",
+          "cs",
+          "da",
+          "de",
+          "el",
+          "en",
+          "es",
+          "es-419",
+          "fi",
+          "fr",
+          "he",
+          "hu",
+          "id",
+          "it",
+          "ja",
+          "ko",
+          "ms",
+          "nl",
+          "no",
+          "pl",
+          "pt",
+          "pt-BR",
+          "ro",
+          "sk",
+          "sv",
+          "th",
+          "tr"
+        ],
+        "audio_pt": true,
+        "channel": null,
+        "host": null,
+        "kind": "included",
+        "links": {
+          "android": "https://www.disneyplus.com/play/1d879339-02e5-4051-9ce0-7874b64d9996",
+          "androidtv": "intent://www.disneyplus.com/play/1d879339-02e5-4051-9ce0-7874b64d9996#Intent;launchFlags=0x00800000;scheme=https;end",
+          "tvos": "https://www.disneyplus.com/play/1d879339-02e5-4051-9ce0-7874b64d9996",
+          "web": "https://www.disneyplus.com/browse/entity-158f0e51-8d09-44fe-852b-5c286767cc9a"
+        },
+        "price": null,
+        "provider": "Disney Plus",
+        "quality": "HD",
+        "state": "verified",
+        "sub_pt": false,
+        "tech": "disneyplus",
+        "until": null
+      }
+    ],
     "poster": "/eZHmUO1OQRpVkAOdj9VwYCCyQew.jpg",
     "providers": [
+      "Disney Plus"
+    ],
+    "providers_verified": [
       "Disney Plus"
     ],
     "status": "ended",
@@ -7607,7 +7616,7 @@
         "state": "verified",
         "sub_pt": true,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-30"
       }
     ],
     "poster": "/8zRstOgaipruJPlsHK2diMx4lPy.jpg",
@@ -7680,7 +7689,7 @@
         "state": "verified",
         "sub_pt": null,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-30"
       }
     ],
     "poster": "/qZkAyOlDAxHtQreQE4ZzGfrSQl8.jpg",
@@ -8380,7 +8389,7 @@
         "state": "verified",
         "sub_pt": null,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-30"
       }
     ],
     "poster": "/m3lU8n7WxzMecxKZcqhq5y5ESy.jpg",
@@ -8705,10 +8714,10 @@
         "host": null,
         "kind": "included",
         "links": {
-          "android": "https://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7",
-          "androidtv": "intent://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7#Intent;launchFlags=0x00800000;scheme=https;end",
-          "tvos": "https://www.disneyplus.com/play/78351308-049f-47f0-92e6-74bb327783e7",
-          "web": "https://www.disneyplus.com/browse/entity-626e02ea-e139-4f45-995a-6856848d0f2f"
+          "android": "https://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0",
+          "androidtv": "intent://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0#Intent;launchFlags=0x00800000;scheme=https;end",
+          "tvos": "https://www.disneyplus.com/play/f191fda7-cf62-41bb-8925-31b4deb9dda0",
+          "web": "https://www.disneyplus.com/browse/entity-25405af5-cf5d-41fe-b5de-20c2f080571b"
         },
         "price": null,
         "provider": "Disney Plus",
@@ -9226,7 +9235,7 @@
         "state": "verified",
         "sub_pt": true,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-30"
       }
     ],
     "poster": "/3xWzlLZ0kAD6SkVZTekFM9lxZyP.jpg",
@@ -9779,7 +9788,7 @@
         "state": "verified",
         "sub_pt": true,
         "tech": "amazonhbomax",
-        "until": null
+        "until": "2027-06-30"
       }
     ],
     "poster": "/3nwQQE7WlIfZg5VDLi5FLA6sGOU.jpg",

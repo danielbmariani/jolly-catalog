@@ -42,7 +42,6 @@
   },
   "10098": {
     "providers": [
-      "Cindie Amazon Channel",
       "JustWatch TV Beta",
       "Looke",
       "NetMovies",
@@ -50,7 +49,6 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
-      "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f32ccc3d-1b28-4902-9478-cca8b5ad45ff",
       "Looke": "https://www.looke.com.br/detalhes/127006",
       "NetMovies": "https://www.netmovies.com.br/filmes/127006",
       "Pluto TV": "https://pluto.tv/on-demand/movies/charlie-chaplin-o-garoto-br-1920-1-1",
@@ -59,14 +57,14 @@
   },
   "101": {
     "providers": [
+      "Filmelier Plus Amazon Channel",
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Universal+ Amazon Channel"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
+      "Filmelier Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bde75884-9c73-4e55-afb3-991e757b170d",
       "HBO Max": "https://play.hbomax.com/show/7b9ff861-3b46-4f13-a222-1bb1a5a65a94",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ca9f7c5-88e7-989a-2b95-bba96eecfcb8",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ca9f7c5-88e7-989a-2b95-bba96eecfcb8"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ca9f7c5-88e7-989a-2b95-bba96eecfcb8"
     }
   },
   "10112": {
@@ -224,14 +222,10 @@
   },
   "10238": {
     "providers": [
-      "Arte Amazon Channel",
-      "MUBI",
-      "MUBI Amazon Channel"
+      "Arte Amazon Channel"
     ],
     "urls": {
-      "Arte Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ce29d3b-7197-4955-8e15-374583071b19",
-      "MUBI": "https://mubi.com/films/cries-and-whispers",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ce29d3b-7197-4955-8e15-374583071b19"
+      "Arte Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ce29d3b-7197-4955-8e15-374583071b19"
     }
   },
   "1024": {
@@ -294,7 +288,6 @@
     "providers": [
       "Belas Artes à La Carte",
       "Bloodstream",
-      "Cindie Amazon Channel",
       "JustWatch TV Beta",
       "Libreflix",
       "Looke",
@@ -305,7 +298,6 @@
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Bloodstream": "https://bloodstreamtv.com/show-details/nightofthelivingdead?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-      "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20bc4553-b941-cf85-1b93-d39251f0cca2",
       "Libreflix": "https://libreflix.org/i/night-of-the-living-dead",
       "Looke": "https://www.looke.com.br/detalhes/127009",
       "NetMovies": "https://www.netmovies.com.br/filmes/127009",
@@ -396,11 +388,9 @@
   },
   "105": {
     "providers": [
-      "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30a9f73b-becf-e11e-b945-01fc05bd6430",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30a9f73b-becf-e11e-b945-01fc05bd6430"
     }
   },
@@ -419,7 +409,7 @@
     ],
     "urls": {
       "Apple TV": "https://tv.apple.com/br/movie/a-arte-de-ser-heumann/umc.cmc.5gf63v7zj97yiozkpj26lpy55?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
-      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb5bf8f-b2a8-4723-be31-8cb088507a4d"
+      "Apple TV Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6a1d9a1a-28a2-41bd-a040-307fe03a6405"
     }
   },
   "1051": {
@@ -673,13 +663,10 @@
   },
   "10774": {
     "providers": [
-      "MGM Plus Amazon Channel",
-      "MGM+ Apple TV Channel",
       "MUBI",
       "MUBI Amazon Channel"
     ],
     "urls": {
-      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ca9f772-6466-ed86-2a26-41aef9955abe",
       "MUBI": "https://mubi.com/films/network",
       "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ca9f772-6466-ed86-2a26-41aef9955abe"
     }
@@ -778,27 +765,18 @@
   },
   "10843": {
     "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel",
       "Looke",
       "Looke Amazon Channel",
       "NetMovies"
     ],
     "urls": {
-      "HBO Max": "https://play.hbomax.com/show/a151c5f3-8b95-4130-b0ab-fb964fe15880",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8a9f761-b562-16ae-be82-595e36f11642",
       "Looke": "https://www.looke.com.br/detalhes/348199",
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8a9f761-b562-16ae-be82-595e36f11642",
       "NetMovies": "https://www.netmovies.com.br/filmes/348199"
     }
   },
   "10849": {
-    "providers": [
-      "Amazon Prime Video"
-    ],
-    "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b4dfa673-3bdd-48b6-83f0-ac79b09ccc00"
-    }
+    "providers": []
   },
   "10857": {
     "providers": []
@@ -1038,12 +1016,10 @@
   },
   "111": {
     "providers": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.eea9f7a6-e811-aca8-d842-26763afc4336",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.eea9f7a6-e811-aca8-d842-26763afc4336"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.eea9f7a6-e811-aca8-d842-26763afc4336"
     }
   },
   "11104": {
@@ -1219,13 +1195,7 @@
     }
   },
   "11379": {
-    "providers": [
-      "MGM Plus Amazon Channel",
-      "MGM+ Apple TV Channel"
-    ],
-    "urls": {
-      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6cf809be-616d-4596-a325-e7b5d0e6b9a8"
-    }
+    "providers": []
   },
   "11386": {
     "providers": []
@@ -1240,10 +1210,12 @@
   },
   "114": {
     "providers": [
-      "Disney Plus"
+      "Disney Plus",
+      "Telecine Amazon Channel"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-d4cddf96-fc7c-4a1a-ab19-f70f51e66252"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-d4cddf96-fc7c-4a1a-ab19-f70f51e66252",
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d41a55a8-f485-48be-b7af-3e5de71eb1f5"
     }
   },
   "11400": {
@@ -1502,7 +1474,13 @@
     }
   },
   "11686": {
-    "providers": []
+    "providers": [
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel"
+    ],
+    "urls": {
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ac4c5de3-8559-42bc-963f-3e8f03e79e9b"
+    }
   },
   "1168719": {
     "providers": []
@@ -1731,12 +1709,10 @@
   },
   "11901": {
     "providers": [
-      "Looke",
-      "Telecine Amazon Channel"
+      "Looke"
     ],
     "urls": {
-      "Looke": "https://www.looke.com.br/detalhes/452585",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6a9f6fc-6490-1b6e-7230-793c5a4da987"
+      "Looke": "https://www.looke.com.br/detalhes/452585"
     }
   },
   "11902": {
@@ -1967,11 +1943,9 @@
   },
   "122917": {
     "providers": [
-      "Amazon Prime Video",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.36a9f6ce-5fb5-389b-e172-da7a4d4e1865",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.36a9f6ce-5fb5-389b-e172-da7a4d4e1865"
     }
   },
@@ -2299,7 +2273,7 @@
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/c0e46ef1-14b5-484b-b213-11c63a92ce43",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c31bd57-6ca1-4d79-9311-c7d5caa84b41"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6400d0f6-f084-4240-810a-353b45872b3d"
     }
   },
   "1303336": {
@@ -2340,7 +2314,7 @@
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144FRFR",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00351144TAIN",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-b8b65a37-0205-4771-bd07-24b5c4406034",
       "HBO Max": "https://play.hbomax.com/show/291804e2-d281-4934-97f5-5d305fd845fc",
@@ -2349,7 +2323,12 @@
     }
   },
   "1315772": {
-    "providers": []
+    "providers": [
+      "HBO Max Amazon Channel"
+    ],
+    "urls": {
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b8fc9ae6-5477-420f-ba4c-1f79b14071e0"
+    }
   },
   "1317149": {
     "providers": []
@@ -2558,11 +2537,9 @@
   },
   "1366": {
     "providers": [
-      "Amazon Prime Video",
       "Oldflix"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b051ef6a-6336-4a7a-a2aa-39e4ed092974",
       "Oldflix": "https://www.oldflix.com.br/title/play/5d9dcd50437c361034ec65ab"
     }
   },
@@ -2584,13 +2561,11 @@
   "1368": {
     "providers": [
       "Oldflix",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ],
     "urls": {
       "Oldflix": "https://www.oldflix.com.br/title/play/60d3dd6c12129a45e25797ca",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bdbc85c6-436f-4d27-a540-180787105c70",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d4ba28bb-caaa-50ec-0e1c-3ead25e8b2e9"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bdbc85c6-436f-4d27-a540-180787105c70"
     }
   },
   "1368314": {
@@ -2690,14 +2665,12 @@
     "providers": [
       "Looke",
       "Looke Amazon Channel",
-      "Oldflix",
-      "Telecine Amazon Channel"
+      "Oldflix"
     ],
     "urls": {
       "Looke": "https://www.looke.com.br/detalhes/243060",
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ff973e9-ba7c-4f97-9d39-6023921296f9",
-      "Oldflix": "https://www.oldflix.com.br/title/play/597abef419ac3913d83c9e2a",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2fb4887c-a93f-456f-aa22-f995a3b7ca6a"
+      "Oldflix": "https://www.oldflix.com.br/title/play/597abef419ac3913d83c9e2a"
     }
   },
   "1380316": {
@@ -2774,7 +2747,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     }
   },
@@ -2880,7 +2853,7 @@
     "urls": {
       "Paramount Plus": "https://www.paramountplus.com/movies/exit-8/ALVE01M5XNAEG2EMMAR2JQPYKJS7MZ?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/exit-8/ALVE01M5XNAEG2EMMAR2JQPYKJS7MZ?amp%3Butm_source=publisher",
-      "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4e8201cb-9842-46ac-9323-977d6f7ac262"
+      "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8f0733bc-f836-47e4-b5fb-ec762038af82"
     }
   },
   "140870": {
@@ -3100,7 +3073,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-7534d4ac-d936-41cc-a2fb-37af15694964"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-24ff6801-575d-45d4-a157-e95f4499e161"
     }
   },
   "145": {
@@ -3386,7 +3359,7 @@
       "Plex"
     ],
     "urls": {
-      "Plex": "https://watch.plex.tv/movie/mockbuster-2026?catalog=1&autoplay=1"
+      "Plex": "https://watch.plex.tv/movie/mockbuster-2025?catalog=1&autoplay=1"
     }
   },
   "149870": {
@@ -3408,14 +3381,10 @@
   "15": {
     "providers": [
       "Belas Artes à La Carte",
-      "HBO Max",
-      "HBO Max Amazon Channel",
       "Oldflix"
     ],
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "HBO Max": "https://play.hbomax.com/show/c22bc8a9-d92d-4a6c-9571-407cdf3244a6",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.469ab230-bc0d-489c-bbb1-8596126e343f",
       "Oldflix": "https://www.oldflix.com.br/title/play/626b1193df79705ee8df84af"
     }
   },
@@ -3428,14 +3397,6 @@
     ],
     "urls": {
       "Disney Plus": "https://www.disneyplus.com/browse/entity-d4b87168-7d0b-49bc-b138-457ab7723feb"
-    }
-  },
-  "15080": {
-    "providers": [
-      "Netflix"
-    ],
-    "urls": {
-      "Netflix": "https://www.netflix.com/title/80092922"
     }
   },
   "15121": {
@@ -3648,14 +3609,10 @@
   "1578": {
     "providers": [
       "MGM Plus Amazon Channel",
-      "MGM+ Apple TV Channel",
-      "MUBI",
-      "MUBI Amazon Channel"
+      "MGM+ Apple TV Channel"
     ],
     "urls": {
-      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f470ce06-ae18-4c44-af5e-c0c83923e7dc",
-      "MUBI": "https://mubi.com/films/raging-bull",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f470ce06-ae18-4c44-af5e-c0c83923e7dc"
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f470ce06-ae18-4c44-af5e-c0c83923e7dc"
     }
   },
   "15789": {
@@ -3722,9 +3679,11 @@
   },
   "15919": {
     "providers": [
+      "Amazon Prime Video",
       "Belas Artes à La Carte"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f77d-affb-eaa4-d86d-ec11cb39ec23",
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/"
     }
   },
@@ -3797,7 +3756,6 @@
     "providers": [
       "Artiflix",
       "Bloodstream",
-      "Cindie Amazon Channel",
       "Cultpix",
       "JustWatch TV Beta",
       "Lionsgate+ Amazon Channel",
@@ -3806,7 +3764,6 @@
     ],
     "urls": {
       "Bloodstream": "https://bloodstreamtv.com/show-details/carnivalofsouls?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-      "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8f5a0c2-7eee-4c25-af61-116a42343383",
       "Cultpix": "https://www.cultpix.com/movie/carnival-of-souls/2350",
       "Lionsgate+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.93a127b3-457d-477a-9210-b468bd924a17",
       "Plex": "https://watch.plex.tv/movie/carnival-of-souls-1962?catalog=1&autoplay=1",
@@ -4061,12 +4018,10 @@
   "16869": {
     "providers": [
       "Amazon Prime Video",
-      "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.443db758-06aa-47ac-ac2d-ef6dfd2fd8d8",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.443db758-06aa-47ac-ac2d-ef6dfd2fd8d8",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.443db758-06aa-47ac-ac2d-ef6dfd2fd8d8"
     }
   },
@@ -4197,12 +4152,7 @@
     "providers": []
   },
   "17431": {
-    "providers": [
-      "Sony One Amazon Channel"
-    ],
-    "urls": {
-      "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9eb32035-5af6-73de-295b-f683811f0a87"
-    }
+    "providers": []
   },
   "175125": {
     "providers": []
@@ -4264,7 +4214,6 @@
   },
   "177677": {
     "providers": [
-      "Disney Plus",
       "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
@@ -4272,7 +4221,6 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-ecd3ec82-2c70-462e-ba69-8c1988930196",
       "Netflix": "https://www.netflix.com/title/80038359",
       "Paramount Plus": "https://www.paramountplus.com/movies/mission-impossible-rogue-nation/jYFW8I7w9TZBzFEl4aZgHhwlxSavc4tm?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/mission-impossible-rogue-nation/jYFW8I7w9TZBzFEl4aZgHhwlxSavc4tm?amp%3Butm_source=publisher",
@@ -4828,15 +4776,16 @@
   },
   "2039": {
     "providers": [
-      "Amazon Prime Video",
       "Looke",
       "Looke Amazon Channel",
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel",
       "NetMovies"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e3e44d56-d382-482d-a574-2917f64ae272",
       "Looke": "https://www.looke.com.br/detalhes/341666",
       "Looke Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e3e44d56-d382-482d-a574-2917f64ae272",
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e3e44d56-d382-482d-a574-2917f64ae272",
       "NetMovies": "https://www.netmovies.com.br/filmes/341666"
     }
   },
@@ -4956,12 +4905,7 @@
     "providers": []
   },
   "2108": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0dae0bfe-939f-4572-bda4-b0a876bd5707"
-    }
+    "providers": []
   },
   "21135": {
     "providers": [
@@ -5281,7 +5225,6 @@
     "providers": [
       "Artiflix",
       "Belas Artes à La Carte",
-      "Cindie Amazon Channel",
       "JustWatch TV Beta",
       "Looke",
       "NetMovies",
@@ -5291,7 +5234,6 @@
     ],
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9bd2f849-3459-4f87-8491-ec1dc29062fe",
       "Looke": "https://www.looke.com.br/detalhes/126306",
       "NetMovies": "https://www.netmovies.com.br/filmes/126306",
       "Oldflix": "https://www.oldflix.com.br/title/play/609e8cc4d06a989d53619db4",
@@ -5302,13 +5244,11 @@
   "227493": {
     "providers": [
       "Amazon Prime Video",
-      "Netflix",
-      "Reserva Imovision Amazon Channel"
+      "Netflix"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.08dde24b-5451-4f0c-82c9-fa654cd09518",
-      "Netflix": "https://www.netflix.com/title/81295580",
-      "Reserva Imovision Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.08dde24b-5451-4f0c-82c9-fa654cd09518"
+      "Netflix": "https://www.netflix.com/title/81295580"
     }
   },
   "22794": {
@@ -5478,10 +5418,11 @@
   },
   "239": {
     "providers": [
-      "Amazon Prime Video"
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e02be4f0-2fb0-440e-963d-9435063e86c1"
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e02be4f0-2fb0-440e-963d-9435063e86c1"
     }
   },
   "23954": {
@@ -5493,12 +5434,7 @@
     }
   },
   "24": {
-    "providers": [
-      "Universal+ Amazon Channel"
-    ],
-    "urls": {
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.59066230-7059-45f0-9536-8d219efbe44c"
-    }
+    "providers": []
   },
   "240": {
     "providers": [
@@ -5639,12 +5575,10 @@
   },
   "2501": {
     "providers": [
-      "Amazon Prime Video",
-      "Universal+ Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8a9f682-6eee-ebba-2ed8-6f520068c709",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8a9f682-6eee-ebba-2ed8-6f520068c709"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8a9f682-6eee-ebba-2ed8-6f520068c709"
     }
   },
   "25037": {
@@ -5945,22 +5879,10 @@
     }
   },
   "26302": {
-    "providers": [
-      "MUBI",
-      "MUBI Amazon Channel"
-    ],
-    "urls": {
-      "MUBI": "https://mubi.com/films/the-color-of-pomegranates",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f0b87dda-79ee-5df0-8c36-8216688d11f7"
-    }
+    "providers": []
   },
   "263109": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5acaecd4-bbba-4b7a-bb30-9c5291f405f8"
-    }
+    "providers": []
   },
   "26317": {
     "providers": [
@@ -6026,12 +5948,7 @@
     "providers": []
   },
   "2666": {
-    "providers": [
-      "Universal+ Amazon Channel"
-    ],
-    "urls": {
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.46a9f71d-5887-4f46-9af7-f7a2e5842eef"
-    }
+    "providers": []
   },
   "2667": {
     "providers": [
@@ -6060,7 +5977,12 @@
     }
   },
   "26719": {
-    "providers": []
+    "providers": [
+      "Amazon Prime Video"
+    ],
+    "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32b7fc35-5441-3a27-8b56-3662092c6b8d"
+    }
   },
   "26744": {
     "providers": [
@@ -6089,12 +6011,10 @@
   },
   "268531": {
     "providers": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8b0a846-c139-8fea-c1c1-975422cd12ac",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8b0a846-c139-8fea-c1c1-975422cd12ac"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8b0a846-c139-8fea-c1c1-975422cd12ac"
     }
   },
   "269": {
@@ -6374,12 +6294,7 @@
     }
   },
   "280": {
-    "providers": [
-      "Universal+ Amazon Channel"
-    ],
-    "urls": {
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4a560bbd-84e3-410f-8d7b-de4617258f4d"
-    }
+    "providers": []
   },
   "28043": {
     "providers": [
@@ -6677,12 +6592,10 @@
   },
   "297": {
     "providers": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6a9f7a4-47ee-3022-8e15-df36398a917c",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6a9f7a4-47ee-3022-8e15-df36398a917c"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6a9f7a4-47ee-3022-8e15-df36398a917c"
     }
   },
   "297762": {
@@ -7282,13 +7195,11 @@
   "324849": {
     "providers": [
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Universal+ Amazon Channel"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/1042ce03-1313-4af5-9cea-329e9e0bf579",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c52cbba3-fd10-4ed8-b565-9f683be19774",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c52cbba3-fd10-4ed8-b565-9f683be19774"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c52cbba3-fd10-4ed8-b565-9f683be19774"
     }
   },
   "324852": {
@@ -7311,12 +7222,10 @@
   },
   "324857": {
     "providers": [
-      "Disney Plus",
-      "Universal+ Amazon Channel"
+      "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-e4cd7619-7c84-4b4d-acf0-f53ca1b442a3",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8cb3d0d2-8276-69ba-e66b-f200871aacf7"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-e4cd7619-7c84-4b4d-acf0-f53ca1b442a3"
     }
   },
   "32499": {
@@ -7566,11 +7475,9 @@
   },
   "34689": {
     "providers": [
-      "Amazon Prime Video",
       "Belas Artes à La Carte"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.18a9f677-c8fd-d86e-ae10-179cc300c963",
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/"
     }
   },
@@ -7606,7 +7513,6 @@
   },
   "353081": {
     "providers": [
-      "Disney Plus",
       "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
@@ -7614,7 +7520,6 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-ce251951-1503-4eee-8149-621c66e2b8c8",
       "Netflix": "https://www.netflix.com/title/80236314",
       "Paramount Plus": "https://www.paramountplus.com/movies/mission-impossible-fallout/4_fidVBLydX2A6XccwhB4_zk0JACgvQi?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/mission-impossible-fallout/4_fidVBLydX2A6XccwhB4_zk0JACgvQi?amp%3Butm_source=publisher",
@@ -7711,11 +7616,12 @@
   },
   "36557": {
     "providers": [
-      "Amazon Prime Video",
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.67d67132-66a8-46fb-9b4d-3ebe25602945",
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.67d67132-66a8-46fb-9b4d-3ebe25602945",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.67d67132-66a8-46fb-9b4d-3ebe25602945"
     }
   },
@@ -7732,11 +7638,12 @@
   },
   "370172": {
     "providers": [
-      "Amazon Prime Video",
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bfe2fd05-01b0-4209-b2ff-2b1db2e96e14",
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bfe2fd05-01b0-4209-b2ff-2b1db2e96e14",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bfe2fd05-01b0-4209-b2ff-2b1db2e96e14"
     }
   },
@@ -7869,14 +7776,12 @@
     "providers": [
       "HBO Max",
       "HBO Max Amazon Channel",
-      "Oldflix",
-      "Universal+ Amazon Channel"
+      "Oldflix"
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/2d0cd140-c9cc-4c3b-8010-f930ef077379",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1826fd01-cb5c-48b6-b913-f2c8a69eb247",
-      "Oldflix": "https://www.oldflix.com.br/title/play/62715c2f865a58134792e32d",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1826fd01-cb5c-48b6-b913-f2c8a69eb247"
+      "Oldflix": "https://www.oldflix.com.br/title/play/62715c2f865a58134792e32d"
     }
   },
   "37719": {
@@ -7930,7 +7835,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ITIT",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     }
   },
@@ -7977,12 +7882,7 @@
     }
   },
   "38": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ea9f799-61a1-0498-97e6-0aecca75d7e8"
-    }
+    "providers": []
   },
   "380": {
     "providers": [
@@ -7997,14 +7897,12 @@
     "providers": [
       "Amazon Prime Video",
       "HBO Max Amazon Channel",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6b0a844-77ee-4d10-c817-aef0ac8c5d6e",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6b0a844-77ee-4d10-c817-aef0ac8c5d6e",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6b0a844-77ee-4d10-c817-aef0ac8c5d6e",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6b0a844-77ee-4d10-c817-aef0ac8c5d6e"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6b0a844-77ee-4d10-c817-aef0ac8c5d6e"
     }
   },
   "38360": {
@@ -8057,34 +7955,26 @@
   },
   "389": {
     "providers": [
-      "Amazon Prime Video"
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c8b6b788-95ee-1a10-9b93-672cd7835109"
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c8b6b788-95ee-1a10-9b93-672cd7835109"
     }
   },
   "391713": {
-    "providers": [
-      "MUBI",
-      "MUBI Amazon Channel"
-    ],
-    "urls": {
-      "MUBI": "https://mubi.com/films/lady-bird",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44c5044f-5e1b-44e6-afc5-03695b112902"
-    }
+    "providers": []
   },
   "3933": {
     "providers": [
       "HBO Max",
       "HBO Max Amazon Channel",
-      "Netflix",
-      "Universal+ Amazon Channel"
+      "Netflix"
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/d28771bd-73ed-49a7-9259-bdb33a115cbc",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ca9f769-6fa0-a249-576d-127a5f1e5be7",
-      "Netflix": "https://www.netflix.com/title/70032593",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ca9f769-6fa0-a249-576d-127a5f1e5be7"
+      "Netflix": "https://www.netflix.com/title/70032593"
     }
   },
   "393559": {
@@ -8305,22 +8195,22 @@
   },
   "419430": {
     "providers": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.34ad9d89-2a6b-11a1-c5c3-27569d5ee969",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.34ad9d89-2a6b-11a1-c5c3-27569d5ee969"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.34ad9d89-2a6b-11a1-c5c3-27569d5ee969"
     }
   },
   "4203": {
     "providers": [
       "Belas Artes à La Carte",
-      "Pluto TV"
+      "Pluto TV",
+      "Reserva Imovision Amazon Channel"
     ],
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "Pluto TV": "https://pluto.tv/on-demand/movies/mulheres-a-beira-de-um-ataque-de-nervos-2021-1-1"
+      "Pluto TV": "https://pluto.tv/on-demand/movies/mulheres-a-beira-de-um-ataque-de-nervos-2021-1-1",
+      "Reserva Imovision Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.38a9f7c6-eb09-85cd-321c-5cd18289b343"
     }
   },
   "42031": {
@@ -8473,11 +8363,9 @@
   },
   "424": {
     "providers": [
-      "Telecine Amazon Channel",
       "Univer Video"
     ],
     "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40a9f71f-f0bd-7bc6-0201-334a2157c92b",
       "Univer Video": "https://www.univervideo.com/pt/watch/movie/a-lista-de-schindler"
     }
   },
@@ -9275,14 +9163,10 @@
   },
   "490": {
     "providers": [
-      "Arte Amazon Channel",
-      "MUBI",
-      "MUBI Amazon Channel"
+      "Arte Amazon Channel"
     ],
     "urls": {
-      "Arte Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b69d8359-fef5-48c5-a1f8-442b8a27e5bf",
-      "MUBI": "https://mubi.com/films/the-seventh-seal",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b69d8359-fef5-48c5-a1f8-442b8a27e5bf"
+      "Arte Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b69d8359-fef5-48c5-a1f8-442b8a27e5bf"
     }
   },
   "49013": {
@@ -9315,11 +9199,9 @@
   },
   "49051": {
     "providers": [
-      "Amazon Prime Video",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8a9f6fd-58c9-64dd-15d0-365bdf846db4",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ffcbe39-5f99-492a-936a-eb286832b9f3"
     }
   },
@@ -9384,13 +9266,11 @@
   "49519": {
     "providers": [
       "Amazon Prime Video",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a"
     }
   },
   "496": {
@@ -9464,14 +9344,7 @@
     }
   },
   "4995": {
-    "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ],
-    "urls": {
-      "HBO Max": "https://play.hbomax.com/show/4d61189c-e2f0-400c-9c8d-99fee67b1abe",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8ca9f67e-ca06-8ced-a24f-edd49d75dc98"
-    }
+    "providers": []
   },
   "49953": {
     "providers": [
@@ -9505,14 +9378,12 @@
     "providers": [
       "Belas Artes à La Carte",
       "Cindie Amazon Channel",
-      "Lionsgate+ Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Lionsgate+ Amazon Channel"
     ],
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aea9f6e2-15a5-2d18-6ef1-15b4e69cf089",
-      "Lionsgate+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aea9f6e2-15a5-2d18-6ef1-15b4e69cf089",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aea9f6e2-15a5-2d18-6ef1-15b4e69cf089"
+      "Lionsgate+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aea9f6e2-15a5-2d18-6ef1-15b4e69cf089"
     }
   },
   "5000": {
@@ -9528,12 +9399,10 @@
   },
   "501929": {
     "providers": [
-      "Netflix",
-      "Universal+ Amazon Channel"
+      "Netflix"
     ],
     "urls": {
-      "Netflix": "https://www.netflix.com/title/81399614",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2a71b204-d1fb-4f3c-9c13-748fd4ba858b"
+      "Netflix": "https://www.netflix.com/title/81399614"
     }
   },
   "502356": {
@@ -9567,12 +9436,10 @@
   },
   "505600": {
     "providers": [
-      "Amazon Prime Video",
-      "Universal+ Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bab5f62a-cf81-c015-7883-3b5aafa26d8e",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bab5f62a-cf81-c015-7883-3b5aafa26d8e"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bab5f62a-cf81-c015-7883-3b5aafa26d8e"
     }
   },
   "506": {
@@ -9641,12 +9508,7 @@
     "providers": []
   },
   "51052": {
-    "providers": [
-      "Universal+ Amazon Channel"
-    ],
-    "urls": {
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c0d07906-5bf5-47cc-b7bd-c7842e86945f"
-    }
+    "providers": []
   },
   "51137": {
     "providers": []
@@ -9669,10 +9531,11 @@
   },
   "5143": {
     "providers": [
-      "Amazon Prime Video"
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ccadf3a7-d08f-8843-e616-0dfb9a626db3"
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ccadf3a7-d08f-8843-e616-0dfb9a626db3"
     }
   },
   "5153": {
@@ -9785,13 +9648,11 @@
   "529203": {
     "providers": [
       "Amazon Prime Video",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.50bb2002-7170-bcad-afe5-e733c94d80a5",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.50bb2002-7170-bcad-afe5-e733c94d80a5",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.50bb2002-7170-bcad-afe5-e733c94d80a5"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.50bb2002-7170-bcad-afe5-e733c94d80a5"
     }
   },
   "530079": {
@@ -9825,12 +9686,7 @@
     "providers": []
   },
   "533": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.08b0a846-c879-5e32-b882-587aa7bfebb0"
-    }
+    "providers": []
   },
   "5336": {
     "providers": []
@@ -10011,16 +9867,15 @@
   },
   "5548": {
     "providers": [
+      "Amazon Prime Video",
       "Looke",
-      "MGM Plus Amazon Channel",
-      "MGM+ Apple TV Channel",
       "MUBI",
       "MUBI Amazon Channel",
       "NetMovies"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.09438c17-af86-4bac-a5a3-3a344101fcd9",
       "Looke": "https://www.looke.com.br/detalhes/43007",
-      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.09438c17-af86-4bac-a5a3-3a344101fcd9",
       "MUBI": "https://mubi.com/films/robocop",
       "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.09438c17-af86-4bac-a5a3-3a344101fcd9",
       "NetMovies": "https://www.netmovies.com.br/filmes/43007"
@@ -10116,7 +9971,6 @@
   },
   "56292": {
     "providers": [
-      "Disney Plus",
       "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
@@ -10124,7 +9978,6 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-9484b30d-926f-4f39-955a-65d8810d31d6",
       "Netflix": "https://www.netflix.com/title/70173048",
       "Paramount Plus": "https://www.paramountplus.com/movies/mission-impossible-ghost-protocol/zucnZ1vN14Z_Zpucydq9K5ZGf5Hxv7kt?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/mission-impossible-ghost-protocol/zucnZ1vN14Z_Zpucydq9K5ZGf5Hxv7kt?amp%3Butm_source=publisher",
@@ -10213,11 +10066,9 @@
   },
   "57158": {
     "providers": [
-      "Amazon Prime Video",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96a9f6e0-1128-c70c-e520-1986b41e8a1d",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96a9f6e0-1128-c70c-e520-1986b41e8a1d"
     }
   },
@@ -10322,12 +10173,7 @@
     }
   },
   "578": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ea9f78d-717c-d675-f5d5-2163986b8c3a"
-    }
+    "providers": []
   },
   "57811": {
     "providers": [
@@ -10577,10 +10423,12 @@
   },
   "597": {
     "providers": [
-      "Disney Plus"
+      "Disney Plus",
+      "Telecine Amazon Channel"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-ed94de01-f394-4d37-9888-1186bd143ec8"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-ed94de01-f394-4d37-9888-1186bd143ec8",
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6a9f69d-e7a0-eb6c-e4db-c3687f8cdcee"
     }
   },
   "597398": {
@@ -10588,13 +10436,11 @@
   },
   "598": {
     "providers": [
-      "Globoplay",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Netflix"
     ],
     "urls": {
-      "Globoplay": "https://globoplay.globo.com/cidade-de-deus/t/5vXVkLJN1R/",
       "HBO Max": "https://play.hbomax.com/show/393610f8-0cdb-4de2-acd3-b3f602ad57eb",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c3b057df-c1d1-4b9e-877d-8c8713e03ff9",
       "Netflix": "https://www.netflix.com/title/60026106"
@@ -10654,12 +10500,7 @@
     }
   },
   "601": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ea9f78a-fd51-d9b7-c114-58f511f74d79"
-    }
+    "providers": []
   },
   "60141": {
     "providers": [
@@ -10834,13 +10675,11 @@
   "620": {
     "providers": [
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Universal+ Amazon Channel"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/56592450-70ff-4eb0-918b-f00737394d0d",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20a9f6bd-c02b-2730-0262-f6d548d689d7",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20a9f6bd-c02b-2730-0262-f6d548d689d7"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20a9f6bd-c02b-2730-0262-f6d548d689d7"
     }
   },
   "620249": {
@@ -10892,11 +10731,10 @@
   },
   "623": {
     "providers": [
-      "MGM Plus Amazon Channel",
-      "MGM+ Apple TV Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.31ffd1fa-bf40-4287-904a-0f2a3cd1c1dc"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.31ffd1fa-bf40-4287-904a-0f2a3cd1c1dc"
     }
   },
   "624": {
@@ -10963,12 +10801,10 @@
   },
   "634649": {
     "providers": [
-      "Disney Plus",
-      "Universal+ Amazon Channel"
+      "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-295fb45a-c8bb-477e-816f-b0706b4d9984",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53065791-4335-46ce-bc1b-5c5ebbb21073"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-295fb45a-c8bb-477e-816f-b0706b4d9984"
     }
   },
   "63498": {
@@ -11142,7 +10978,6 @@
       "Artiflix",
       "Belas Artes à La Carte",
       "Bloodstream",
-      "Cindie Amazon Channel",
       "Cultpix",
       "Filmicca",
       "JustWatch TV Beta",
@@ -11158,7 +10993,6 @@
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
       "Bloodstream": "https://bloodstreamtv.com/show-details/noseferatu?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-      "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3f00d61e-5f54-4e20-9a0c-3259b9a52891",
       "Cultpix": "https://www.cultpix.com/movie/nosferatu-eine-symphonie-des-grauens/2346",
       "Filmicca": "https://assista.filmicca.com.br/watch/f6864c15-7d5e-4c6f-83ea-7aadcdde4160",
       "Libreflix": "https://libreflix.org/i/nosferatu-1922",
@@ -11210,10 +11044,11 @@
   },
   "658": {
     "providers": [
-      "Amazon Prime Video"
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a79541a5-1cfe-4a3e-ac49-6e650f18fe60"
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a79541a5-1cfe-4a3e-ac49-6e650f18fe60"
     }
   },
   "659": {
@@ -11351,8 +11186,7 @@
       "Paramount Plus",
       "Paramount Plus Premium",
       "Paramount+ Amazon Channel",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c1c8e64f-bcc9-4f17-81f7-39159828f649",
@@ -11361,8 +11195,7 @@
       "Paramount Plus": "https://www.paramountplus.com/movies/creator/ALVE01M5N5HCJWE2CA4ZSWMMSBBRR3?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/creator/ALVE01M5N5HCJWE2CA4ZSWMMSBBRR3?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c1c8e64f-bcc9-4f17-81f7-39159828f649",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c1c8e64f-bcc9-4f17-81f7-39159828f649",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c1c8e64f-bcc9-4f17-81f7-39159828f649"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c1c8e64f-bcc9-4f17-81f7-39159828f649"
     }
   },
   "67062": {
@@ -11569,13 +11402,11 @@
   "694": {
     "providers": [
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Universal+ Amazon Channel"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/9370f169-89d8-48c6-912d-8b10590a4de2",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c7f0ed7a-2486-4013-a07d-c614a3622632",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c7f0ed7a-2486-4013-a07d-c614a3622632"
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c7f0ed7a-2486-4013-a07d-c614a3622632"
     }
   },
   "6949": {
@@ -11598,7 +11429,13 @@
     "providers": []
   },
   "696": {
-    "providers": []
+    "providers": [
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel"
+    ],
+    "urls": {
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29e4f84c-039e-451d-8931-48b85ca7c2db"
+    }
   },
   "69605": {
     "providers": [
@@ -11682,11 +11519,12 @@
   },
   "703": {
     "providers": [
-      "Amazon Prime Video",
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel",
       "Oldflix"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2b9e5b7-18d4-4596-9b50-638268ea1caa",
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2b9e5b7-18d4-4596-9b50-638268ea1caa",
       "Oldflix": "https://www.oldflix.com.br/title/play/58f655747b472126a87f9ce8"
     }
   },
@@ -11773,12 +11611,7 @@
     "providers": []
   },
   "72197": {
-    "providers": [
-      "Universal+ Amazon Channel"
-    ],
-    "urls": {
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d4a9f7b8-ac94-a06d-6b86-88bc4cb6e968"
-    }
+    "providers": []
   },
   "726152": {
     "providers": [
@@ -11816,10 +11649,11 @@
   },
   "7340": {
     "providers": [
-      "Amazon Prime Video"
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8f307ce3-ad92-4a89-a873-50c81766c649"
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8f307ce3-ad92-4a89-a873-50c81766c649"
     }
   },
   "734002": {
@@ -11848,14 +11682,16 @@
       "HBO Max",
       "HBO Max Amazon Channel",
       "Netflix",
+      "Sony One Amazon Channel",
       "Telecine Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e328e53c-1ff5-4ff6-8136-5115fcd422ef",
       "HBO Max": "https://play.hbomax.com/show/c95090ba-cc58-4371-b427-c10a86a08859",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b5b20e43-0ea9-4246-ad32-821f6c7f4240",
+      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e328e53c-1ff5-4ff6-8136-5115fcd422ef",
       "Netflix": "https://www.netflix.com/title/70100721",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b5b20e43-0ea9-4246-ad32-821f6c7f4240"
+      "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e328e53c-1ff5-4ff6-8136-5115fcd422ef",
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e328e53c-1ff5-4ff6-8136-5115fcd422ef"
     }
   },
   "74122": {
@@ -11880,7 +11716,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEQ523",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GX9UQGJ4Z",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7501adcf-3dff-4a06-95e0-f16b73b52406"
     }
   },
@@ -11910,12 +11746,7 @@
     }
   },
   "7443": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a6b0a964-e16a-223f-085a-258486de8ec7"
-    }
+    "providers": []
   },
   "74441": {
     "providers": []
@@ -12101,7 +11932,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-e6ef640e-787e-4477-aba4-9e05925ebac2"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-154b2e5c-fbe7-49b7-b6be-fd0e6c75651f"
     }
   },
   "767": {
@@ -12432,14 +12263,10 @@
     "providers": [
       "Arte Amazon Channel",
       "Artiflix",
-      "MUBI",
-      "MUBI Amazon Channel",
       "Oldflix"
     ],
     "urls": {
       "Arte Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3942a7ca-a2f7-4221-a26f-de4885894c2d",
-      "MUBI": "https://mubi.com/films/persona",
-      "MUBI Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3942a7ca-a2f7-4221-a26f-de4885894c2d",
       "Oldflix": "https://www.oldflix.com.br/title/play/5a0de275a9d3610c741b1b1b"
     }
   },
@@ -12508,12 +12335,10 @@
   },
   "80321": {
     "providers": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0cb0abee-fba2-3a85-3fb5-b761e6defef6",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0cb0abee-fba2-3a85-3fb5-b761e6defef6"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0cb0abee-fba2-3a85-3fb5-b761e6defef6"
     }
   },
   "803796": {
@@ -12557,8 +12382,7 @@
   "807": {
     "providers": [
       "HBO Max",
-      "HBO Max Amazon Channel",
-      "Universal+ Amazon Channel"
+      "HBO Max Amazon Channel"
     ],
     "urls": {
       "HBO Max": "https://play.hbomax.com/show/b2af0887-65de-4911-ba0d-b23d94dd37b7"
@@ -12632,12 +12456,10 @@
   },
   "81188": {
     "providers": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32b0a83f-e0d1-371f-d8e8-2bda692740dd",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32b0a83f-e0d1-371f-d8e8-2bda692740dd"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32b0a83f-e0d1-371f-d8e8-2bda692740dd"
     }
   },
   "812": {
@@ -12671,18 +12493,15 @@
     "providers": []
   },
   "820": {
-    "providers": [
-      "Cindie Amazon Channel"
-    ],
-    "urls": {
-      "Cindie Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ea9f70e-cc6c-b6ce-2dae-6356d06d8707"
-    }
+    "providers": []
   },
   "821": {
     "providers": [
+      "Amazon Prime Video",
       "Belas Artes à La Carte"
     ],
     "urls": {
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.39012872-c346-4264-b02e-c0b036ca743a",
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/"
     }
   },
@@ -12747,13 +12566,11 @@
   },
   "82702": {
     "providers": [
-      "Amazon Prime Video",
       "Netflix",
       "Telecine Amazon Channel",
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76b0a844-78e7-9cf2-d089-6a515e189384",
       "Netflix": "https://www.netflix.com/title/70298991",
       "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76b0a844-78e7-9cf2-d089-6a515e189384",
       "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76b0a844-78e7-9cf2-d089-6a515e189384"
@@ -12949,12 +12766,7 @@
     }
   },
   "840": {
-    "providers": [
-      "HBO Max"
-    ],
-    "urls": {
-      "HBO Max": "https://play.hbomax.com/show/0dfc5c45-19c1-419f-a491-88410525df71"
-    }
+    "providers": []
   },
   "8408": {
     "providers": [
@@ -13131,12 +12943,7 @@
     }
   },
   "85350": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.38c53a08-ea2b-4433-8fb7-e76992f8e977"
-    }
+    "providers": []
   },
   "85444": {
     "providers": []
@@ -13544,22 +13351,10 @@
     }
   },
   "9023": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8b0a842-31a8-229c-b42f-00b7e0687112"
-    }
+    "providers": []
   },
   "903": {
-    "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ],
-    "urls": {
-      "HBO Max": "https://play.hbomax.com/show/3a130122-47d0-4546-8a2e-ebc03282e947",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.68a9f6cc-8ac3-4264-cf22-f28f30873492"
-    }
+    "providers": []
   },
   "9040": {
     "providers": [
@@ -13664,7 +13459,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4992E",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUE5537",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -13725,14 +13520,7 @@
     }
   },
   "9297": {
-    "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ],
-    "urls": {
-      "HBO Max": "https://play.hbomax.com/show/9d88d2d0-7321-442c-b4dd-2e76d271862c",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.eca9f66e-7562-d8c7-5484-75f50880e1a3"
-    }
+    "providers": []
   },
   "93": {
     "providers": [
@@ -13972,12 +13760,7 @@
     "providers": []
   },
   "947": {
-    "providers": [
-      "Netflix"
-    ],
-    "urls": {
-      "Netflix": "https://www.netflix.com/title/70012020"
-    }
+    "providers": []
   },
   "947219": {
     "providers": []
@@ -14083,14 +13866,10 @@
   },
   "953": {
     "providers": [
-      "Amazon Prime Video",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Amazon Prime Video"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d7-0fe4-d16b-9452-752dfb36af8d",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d7-0fe4-d16b-9452-752dfb36af8d",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d7-0fe4-d16b-9452-752dfb36af8d"
+      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d7-0fe4-d16b-9452-752dfb36af8d"
     }
   },
   "95342": {
@@ -14103,7 +13882,6 @@
   },
   "954": {
     "providers": [
-      "Disney Plus",
       "Netflix",
       "Paramount Plus",
       "Paramount Plus Premium",
@@ -14111,7 +13889,6 @@
       "Universal+ Amazon Channel"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-fc306151-7cbc-4237-b64a-3b2635c87369",
       "Netflix": "https://www.netflix.com/title/765912",
       "Paramount Plus": "https://www.paramountplus.com/movies/mission-impossible/KKCfDcK2Tv6lZ6NtJCF_S_oSs_5YUBbz?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/movies/mission-impossible/KKCfDcK2Tv6lZ6NtJCF_S_oSs_5YUBbz?amp%3Butm_source=publisher",
@@ -14164,12 +13941,7 @@
     }
   },
   "9598": {
-    "providers": [
-      "Telecine Amazon Channel"
-    ],
-    "urls": {
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.52a9f77e-f808-fe79-7895-330da7f19ba3"
-    }
+    "providers": []
   },
   "9603": {
     "providers": [
@@ -14191,6 +13963,7 @@
   "961": {
     "providers": [
       "Artiflix",
+      "Filmzie",
       "JustWatch TV Beta",
       "Looke",
       "NetMovies",
@@ -14198,6 +13971,7 @@
       "Telecine Amazon Channel"
     ],
     "urls": {
+      "Filmzie": "https://filmzie.com/content/the-general-1926",
       "Looke": "https://www.looke.com.br/detalhes/43312",
       "NetMovies": "https://www.netmovies.com.br/filmes/43312",
       "Plex": "https://watch.plex.tv/movie/the-general-1926?catalog=1&autoplay=1",
@@ -14230,14 +14004,7 @@
     }
   },
   "963": {
-    "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-    ],
-    "urls": {
-      "HBO Max": "https://play.hbomax.com/show/83ef3b36-ac54-4510-b345-d21d2e1641a4",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c4a9f663-bf77-842b-e1a3-b118a6f6037e"
-    }
+    "providers": []
   },
   "9638": {
     "providers": []
@@ -14257,16 +14024,12 @@
   "965": {
     "providers": [
       "Belas Artes à La Carte",
-      "HBO Max",
-      "HBO Max Amazon Channel",
       "Looke",
       "NetMovies",
       "Plex"
     ],
     "urls": {
       "Belas Artes à La Carte": "https://www.belasartesalacarte.com.br/",
-      "HBO Max": "https://play.hbomax.com/show/b0e08d4a-94e4-48cf-affb-00c1d4cb4799",
-      "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bf234d5a-1b85-4095-ac3f-9260c4fa24ed",
       "Looke": "https://www.looke.com.br/detalhes/8555",
       "NetMovies": "https://www.netmovies.com.br/filmes/8555",
       "Plex": "https://watch.plex.tv/movie/the-magnificent-ambersons-1942?catalog=1&autoplay=1"
@@ -14447,12 +14210,7 @@
     }
   },
   "9800": {
-    "providers": [
-      "Sony One Amazon Channel"
-    ],
-    "urls": {
-      "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1aa9f728-b96b-5620-d939-c28d0f5140bf"
-    }
+    "providers": []
   },
   "980431": {
     "providers": [
@@ -14506,10 +14264,11 @@
   },
   "982": {
     "providers": [
-      "Amazon Prime Video"
+      "MGM Plus Amazon Channel",
+      "MGM+ Apple TV Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ad6f5bb6-a4c2-4d4b-a588-35d9f33e91d2"
+      "MGM Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.08242e13-878b-4d85-b62a-bdf6bcd81dfa"
     }
   },
   "9820": {
