@@ -57,7 +57,7 @@
       "Paramount Plus Premium"
     ],
     "urls": {
-      "HBO Max": "https://play.hbomax.com/video/watch/f4f4f29e-c5e8-4e03-a0bf-741f7cca48a8",
+      "HBO Max": "https://play.hbomax.com/video/watch/a22c9047-af88-44ef-be21-5a1cdb800801",
       "Paramount Plus": "https://www.paramountplus.com/shows/south-park/video/Qj3i7Ne_et1UXVtU66Vy_e6II6aofrEg/south-park-cartman-gets-an-anal-probe?amp%3Butm_source=publisher",
       "Paramount Plus Premium": "https://www.paramountplus.com/shows/south-park/video/Qj3i7Ne_et1UXVtU66Vy_e6II6aofrEg/south-park-cartman-gets-an-anal-probe?amp%3Butm_source=publisher"
     },
@@ -538,7 +538,7 @@
       "HBO Max Amazon Channel"
     ],
     "urls": {
-      "HBO Max": "https://play.hbomax.com/video/watch/80cc2664-c9d3-40fe-9651-bd4f8fedac05",
+      "HBO Max": "https://play.hbomax.com/video/watch/b9a84244-7898-49bf-a629-f34d07684222",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e2b683d9-58ef-d6e4-3822-729f7847d5b0"
     },
     "verified": [
@@ -707,7 +707,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GK9U353V4",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZ7D00",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd4b5aab-b901-4620-abc7-a476190a00ef"
     },
     "verified": [
@@ -1665,7 +1665,7 @@
       "Paramount Plus Premium": "https://www.paramountplus.com/shows/rupauls-drag-race/video/moYKZo8bTgcdGPuwfRJM9x9_824Hpa47/rupaul-s-drag-race-drag-on-a-dime?amp%3Butm_source=publisher",
       "Paramount+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f162756e-ffa3-4b33-9043-f5a75474bf05",
       "Pluto TV": "https://pluto.tv/on-demand/series/rupauls-drag-race-br/season/1/episode/drag-de-um-centavo-2008-1-1",
-      "WOW Presents Plus": "https://www.wowpresentsplus.com/rupaul-s-drag-race-2"
+      "WOW Presents Plus": "https://www.wowpresentsplus.com/rupaul-s-drag-race-untucked"
     },
     "verified": [
       "Paramount Plus Apple TV channel",
@@ -1751,6 +1751,9 @@
     "providers": [
       "Netflix"
     ],
+    "urls": {
+      "Netflix": "https://www.netflix.com/title/81139973"
+    },
     "verified": [
       "Netflix"
     ]
@@ -3772,7 +3775,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G0DUMG7EX",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GWDU7V1ZV",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",
       "HBO Max": "https://play.hbomax.com/video/watch/61e42cc7-30a8-454a-9c92-236712db9130",
       "HBO Max Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1a19e76-fae0-4f0d-a341-232f287c7b98",

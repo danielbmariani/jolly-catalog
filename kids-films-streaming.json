@@ -154,17 +154,20 @@
     "providers": [
       "Amazon Prime Video",
       "Netflix",
-      "Telecine Amazon Channel"
+      "Telecine Amazon Channel",
+      "Universal+ Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76a9f6df-ba74-693c-4b43-07067f71094d",
       "Netflix": "https://www.netflix.com/title/70109893",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76a9f6df-ba74-693c-4b43-07067f71094d"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76a9f6df-ba74-693c-4b43-07067f71094d",
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76a9f6df-ba74-693c-4b43-07067f71094d"
     },
     "verified": [
       "Amazon Prime Video",
       "Netflix",
-      "Telecine Amazon Channel"
+      "Telecine Amazon Channel",
+      "Universal+ Amazon Channel"
     ]
   },
   "10193": {
@@ -1303,7 +1306,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3583b831-3ad5-4bf2-9be1-fda81ca8f0e9"
     },
     "verified": [
@@ -1611,17 +1614,20 @@
     "providers": [
       "Amazon Prime Video",
       "Netflix",
-      "Telecine Amazon Channel"
+      "Telecine Amazon Channel",
+      "Universal+ Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48b47767-e4bd-0366-8f06-636b685510ba",
       "Netflix": "https://www.netflix.com/title/81021806",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48b47767-e4bd-0366-8f06-636b685510ba"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48b47767-e4bd-0366-8f06-636b685510ba",
+      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48b47767-e4bd-0366-8f06-636b685510ba"
     },
     "verified": [
       "Amazon Prime Video",
       "Netflix",
-      "Telecine Amazon Channel"
+      "Telecine Amazon Channel",
+      "Universal+ Amazon Channel"
     ]
   },
   "168259": {
@@ -2754,20 +2760,17 @@
     "providers": [
       "Amazon Prime Video",
       "Netflix",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ],
     "urls": {
       "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02ac577a-2d2f-5258-32c6-77748549e3c3",
       "Netflix": "https://www.netflix.com/title/80117526",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02ac577a-2d2f-5258-32c6-77748549e3c3",
-      "Universal+ Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02ac577a-2d2f-5258-32c6-77748549e3c3"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02ac577a-2d2f-5258-32c6-77748549e3c3"
     },
     "verified": [
       "Amazon Prime Video",
       "Netflix",
-      "Telecine Amazon Channel",
-      "Universal+ Amazon Channel"
+      "Telecine Amazon Channel"
     ]
   },
   "335984": {
@@ -3007,7 +3010,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886DEDE",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GMEE00111886ESES",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5482d2e9-157c-411c-b5c3-7f3210286c90"
     },
     "verified": [
@@ -3758,13 +3761,16 @@
   },
   "508442": {
     "providers": [
-      "Disney Plus"
+      "Disney Plus",
+      "Netflix"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-5f055dc5-cc07-43f2-839e-bf073b16a823"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-5f055dc5-cc07-43f2-839e-bf073b16a823",
+      "Netflix": "https://www.netflix.com/title/81198908"
     },
     "verified": [
-      "Disney Plus"
+      "Disney Plus",
+      "Netflix"
     ]
   },
   "508883": {
@@ -4866,7 +4872,7 @@
       "Crunchyroll Amazon Channel"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/GX9UQGJ4Z",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEQ523",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7501adcf-3dff-4a06-95e0-f16b73b52406"
     },
     "verified": [
@@ -4947,7 +4953,7 @@
       "Disney Plus"
     ],
     "urls": {
-      "Disney Plus": "https://www.disneyplus.com/browse/entity-154b2e5c-fbe7-49b7-b6be-fd0e6c75651f"
+      "Disney Plus": "https://www.disneyplus.com/browse/entity-e6ef640e-787e-4477-aba4-9e05925ebac2"
     },
     "verified": [
       "Disney Plus"
@@ -5397,17 +5403,14 @@
   },
   "855": {
     "providers": [
-      "Amazon Prime Video",
       "Filmelier Plus Amazon Channel",
       "Sony One Amazon Channel"
     ],
     "urls": {
-      "Amazon Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.60a9f6f6-0c15-59a7-7bcf-975e1188af76",
       "Filmelier Plus Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bad97890-2346-40ca-bf82-7837e257401a",
       "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.60a9f6f6-0c15-59a7-7bcf-975e1188af76"
     },
     "verified": [
-      "Amazon Prime Video",
       "Filmelier Plus Amazon Channel",
       "Sony One Amazon Channel"
     ]
@@ -5574,7 +5577,7 @@
       "Netflix"
     ],
     "urls": {
-      "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUE5537",
+      "Crunchyroll": "https://www.crunchyroll.com/watch/GEVUZXXKX",
       "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29328f26-ef83-4bfc-983e-2eb64a0696c8",
       "Disney Plus": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506",
       "Netflix": "https://www.netflix.com/title/81696498"
@@ -6039,13 +6042,11 @@
   "9837": {
     "providers": [
       "Sony One Amazon Channel",
-      "Telecine Amazon Channel",
-      "Univer Video"
+      "Telecine Amazon Channel"
     ],
     "urls": {
       "Sony One Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.712f0be0-6eff-449a-b7d1-a99a10b436b2",
-      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44b4ce8e-4093-a196-ad1d-24ecf26178a1",
-      "Univer Video": "https://www.univervideo.com/pt/watch/movie/the-prince-of-egypt"
+      "Telecine Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44b4ce8e-4093-a196-ad1d-24ecf26178a1"
     },
     "verified": [
       "Sony One Amazon Channel",
